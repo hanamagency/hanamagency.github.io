@@ -4,6 +4,18 @@ Ghi mới nhất ở trên cùng. Mỗi lần sửa web thêm một mục gồm:
 
 Phiên bản CSS và JS hiện tại: `site.css?v=8`, `site.js?v=8` (biến `asset_v` trong `_config.yml` dùng cho mục Kiến thức).
 
+## 2026-12-20: Nhãn hotline và nội dung báo cáo
+
+Nam duyệt trong chat ngày 20/12/2026, đẩy thẳng lên `main`.
+
+- `index.html`, `facebook-ads.html`, `shopee-ads.html`, `_includes/chan-trang.html`: nhãn của số 0356 256 128 đổi từ "Điện thoại" thành "Hotline hỗ trợ" ở chân trang và khung liên hệ. Dòng "Zalo, điện thoại: 0986 219 360" giữ nguyên.
+- `index.html`: mô tả báo cáo thứ Hai đổi "và việc tuần tới" thành "và tiền còn lại".
+- `facebook-ads.html`: bỏ dòng "Tuần tới" trong báo cáo mẫu; mục đối soát đổi "kèm việc sẽ làm tuần tới và lý do" thành "kèm chi phí mỗi kết quả".
+- `shopee-ads.html`: bỏ dòng "Tuần tới" trong báo cáo mẫu và đoạn "kèm việc sẽ làm tuần tới và lý do".
+- Bảng báo cáo mẫu ở 2 trang: thêm khoảng trống dưới bảng để con dấu "Đã duyệt" không che số cuối.
+- Lý do: báo cáo chỉ nêu tiền đã chi, kết quả, chi phí mỗi kết quả và tiền còn lại.
+- Kiểm thử: chụp 360, 390, 900, 1280, 1440px; soát từ cấm. Không đổi CSS, JS, `?v=`.
+
 ## 2026-11-14 (11:00): Chính sách thêm Pages API và hướng dẫn xóa dữ liệu
 
 Nam đồng ý sửa và đẩy lên GitHub lúc 10:42 (trong chat dự án AutoPost).
