@@ -1,6 +1,6 @@
 # Trạng thái triển khai
 
-Cập nhật: 16/10/2026. Đợt 16/10 (nhánh `claude/xac-nhan-lead-va-noi-dung-2026-10-16`) Nam giao toàn quyền, Claude tự kiểm thử và xuất bản. PR số 3 đã gộp ngày 13/10/2026.
+Cập nhật: 20/12/2026 (nhãn hotline, nội dung báo cáo mẫu, xem `CHANGELOG.md`). Đợt 16/10 (nhánh `claude/xac-nhan-lead-va-noi-dung-2026-10-16`) Nam giao toàn quyền, Claude tự kiểm thử và xuất bản. PR số 3 đã gộp ngày 13/10/2026.
 
 Ý nghĩa trạng thái: Đã kiểm tra (đã đọc mã, đối chiếu), Đã sửa (đã đổi mã), Đã kiểm thử (đã chạy thử và đạt), Chờ xác nhận (chờ Nam quyết), Chờ quyền truy cập (cần tài khoản Nam), Chưa triển khai.
 
@@ -20,6 +20,8 @@ Cập nhật: 16/10/2026. Đợt 16/10 (nhánh `claude/xac-nhan-lead-va-noi-dung
 | Menu Dịch vụ (máy tính, điện thoại) | Đã kiểm thử | |
 | Đầu trang Checklist đủ mục | Đã kiểm thử | Lượt 4 |
 | Thêm số điện thoại 0356 256 128 | Đã kiểm thử | Nút Zalo, mã QR vẫn dùng số 0986 cho tới khi Nam chuyển |
+| Nhãn "Hotline hỗ trợ" cho số 0356 256 128 | Đã xuất bản | 20/12/2026, commit 9a8b0a2. Đã đọc lại trên web thật 4 trang |
+| Báo cáo mẫu gọn: tiền đã chi, kết quả, chi phí mỗi kết quả, tiền còn lại | Đã xuất bản | 20/12/2026, commit 9a8b0a2 |
 | Nút liên hệ nổi | Đã kiểm thử | |
 | Đo lượt bấm menu (`select_content` service_menu) | Đã kiểm thử trên máy chủ thử | Chờ quyền truy cập: kiểm bằng GTM Preview |
 | Mục Kiến thức và 3 bài đầu | Đã kiểm thử | Nam tạm coi nội dung là ổn, sửa sau nếu cần |
