@@ -771,10 +771,10 @@
   }
 
   // ===== Checklist 30 mục (trang quà tặng): mỗi nền tảng một tab, link #facebook, #shopee mở thẳng tab =====
-  // Mỗi tab lưu dấu tick riêng trong trình duyệt. Tab Facebook giữ khóa cũ hn_checklist để không mất tick đã có.
+  // Mỗi tab lưu dấu tick riêng trong trình duyệt. Khóa v2 từ 12/2026: nội dung 30 mục đã đổi, tick cũ (hn_checklist) không còn đúng mục.
   function initChecklist(root) {
     var platform = root.getAttribute('data-checklist') || 'facebook';
-    var key = platform === 'facebook' ? 'hn_checklist' : 'hn_checklist_' + platform;
+    var key = 'hn_checklist_v2_' + platform;
     var boxes = Array.prototype.slice.call(root.querySelectorAll('input[type="checkbox"]'));
     var bar = document.querySelector('[data-progress-bar]');
     var label = document.querySelector('[data-progress-label]');
@@ -793,16 +793,65 @@
       if (root.hidden) return; // thanh tiến độ chỉ theo tab đang mở
       var p = boxes.length ? Math.round(done / boxes.length * 100) : 0;
       if (bar) bar.style.width = p + '%';
-      if (label) label.textContent = done + '/' + boxes.length + ' mục đã sẵn sàng';
+      if (label) label.textContent = done + '/' + boxes.length + ' mục đã đạt';
       if (verdict) {
-        verdict.textContent = done >= 26 ? (root.getAttribute('data-verdict-high') || 'Tài khoản khá sẵn sàng') :
-          done >= 18 ? (root.getAttribute('data-verdict-mid') || 'Còn vài mục cần hoàn thiện') :
+        verdict.textContent = done === 0 ? 'Bắt đầu từ nhóm 1' : done >= 24 ? (root.getAttribute('data-verdict-high') || 'Tài khoản khá sẵn sàng') :
+          done >= 16 ? (root.getAttribute('data-verdict-mid') || 'Còn vài mục cần hoàn thiện') :
           (root.getAttribute('data-verdict-low') || 'Nên sửa trước khi tăng ngân sách');
       }
     }
     root.addEventListener('change', function () { render(true); });
     render(false);
+    initCopyTodo(root, boxes, platform);
     return { platform: platform, root: root, render: render };
+  }
+  // Nút "Chép việc chưa xong": gom các mục chưa tick kèm câu lệnh để dán vào AI
+  function initCopyTodo(root, boxes, platform) {
+    var btn = root.querySelector('[data-ck-copy]');
+    var note = root.querySelector('[data-ck-copied]');
+    if (!btn) return;
+    function txt(el) { return el ? el.textContent.replace(/\s+/g, ' ').trim() : ''; }
+    btn.addEventListener('click', function () {
+      var todo = [];
+      boxes.forEach(function (b, i) {
+        if (b.checked) return;
+        var item = b.parentNode;
+        todo.push((i + 1) + '. ' + txt(item.querySelector('b')) + '\n   ' + txt(item.querySelector('.fix')));
+      });
+      if (!todo.length) { note.textContent = 'Bạn đã tick đủ ' + boxes.length + ' mục, không còn việc nào để chép.'; return; }
+      var name = platform === 'shopee' ? 'Shopee' : 'Facebook';
+      var out = 'Shop tôi vừa tự chấm Checklist 30 mục cho quảng cáo ' + name + ' của HÀ NAM AGENCY, đạt ' + (boxes.length - todo.length) + '/' + boxes.length + '. Các mục chưa đạt:\n\n' + todo.join('\n') +
+        '\n\nHãy giúp tôi:\n1. Hỏi tôi những con số còn thiếu (giá bán, giá vốn, tỷ lệ hoàn, chi phí quảng cáo) trước khi lập kế hoạch, không tự bịa số.\n2. Xếp các mục trên theo thứ tự nên làm trước, kèm lý do ngắn.\n3. Chia thành kế hoạch 7 ngày, mỗi ngày tối đa 2 việc, mỗi việc ghi mở mục nào và làm xong thì thấy gì.';
+      copyText(out).then(function () { note.textContent = 'Đã chép ' + todo.length + ' mục. Mở ứng dụng AI bạn hay dùng rồi dán vào.'; },
+        function () { note.textContent = 'Trình duyệt chưa cho chép. Bạn mở trang này bằng Chrome hoặc Safari rồi bấm lại.'; });
+    });
+  }
+  function copyText(s) {
+    function old() {
+      return new Promise(function (ok, no) {
+        var t = document.createElement('textarea');
+        t.value = s; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+        document.body.appendChild(t); t.select();
+        var done = false; try { done = document.execCommand('copy'); } catch (e) { done = false; }
+        t.remove(); if (done) ok(); else no();
+      });
+    }
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(s).catch(old);
+    return old();
+  }
+  // Bài viết: mỗi khối câu lệnh (```) có nút chép để dán vào AI hoặc tin nhắn
+  function initCopyPre() {
+    each('.prose pre', function (pre) {
+      var row = document.createElement('div'); row.className = 'copy-row';
+      var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'btn btn-ghost btn-sm'; btn.textContent = 'Chép đoạn này';
+      var note = document.createElement('p'); note.setAttribute('role', 'status');
+      row.appendChild(btn); row.appendChild(note);
+      pre.parentNode.insertBefore(row, pre.nextSibling);
+      btn.addEventListener('click', function () {
+        copyText(pre.textContent.trim()).then(function () { note.textContent = 'Đã chép. Dán vào nơi cần dùng rồi sửa số cho đúng với shop.'; },
+          function () { note.textContent = 'Trình duyệt chưa cho chép. Bạn bấm giữ vào đoạn chữ để chọn và chép.'; });
+      });
+    });
   }
   function initChecklists() {
     var lists = {}, order = [];
@@ -916,6 +965,7 @@
     initNav();
     initMore();
     initChecklists();
+    initCopyPre();
     each('[data-thanks]', initThanks);
     each('[data-year]', function (el) { el.textContent = new Date().getFullYear(); });
   }

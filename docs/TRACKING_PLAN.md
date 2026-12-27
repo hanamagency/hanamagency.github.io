@@ -77,9 +77,9 @@ Mỗi trang đẩy `content_group` và `page_type` vào `dataLayer` trước mã
 | `contact` | Bấm Zalo, chép số Zalo, Messenger, gọi điện, email | `method` (`zalo`, `zalo_copy`, `messenger`, `phone`, `email`), `click_location`, `link_url` | khung liên hệ `buildSheet()`, `initContactLinks()` | GA4; Meta: Contact; ChatGPT Ads: contact (qua GTM) |
 | `contact_panel_open` | Mở khung liên hệ (bấm link Zalo bất kỳ hoặc nút nổi) | `click_location` | `openSheet()` | GA4 |
 | `select_content` | Bấm chọn gói giá; bấm một mục trong menu Dịch vụ | `content_type` (`pricing_plan` hoặc `service_menu`), `content_id` | `initPrefillLinks()`, `initNav()` | GA4 |
-| `self_check_complete` | Hoàn thành tự kiểm tra 5 câu (trang Facebook) | `score`, `unsure_count` | `initQuiz()` | GA4 |
+| `self_check_complete` | Hoàn thành tự kiểm tra 5 câu (trang Facebook, Shopee). Từ 27/12/2026 bộ câu hỏi đổi sang câu về lãi lỗ, nên không so điểm trước và sau ngày này với nhau | `score`, `unsure_count` | `initQuiz()` | GA4 |
 | `fee_calculator_use` | Dùng ô tính thử phí | `budget_million` | `initCalc()` | GA4 |
-| `checklist_progress` | Checklist đạt mốc số mục đã tick | `checked_count`, `checklist_platform` | `initChecklists()` | GA4 |
+| `checklist_progress` | Checklist đạt mốc 10, 20, 30 mục đã tick. Từ 27/12/2026 là bộ 60 mục mới, dấu tick cũ trên máy khách không chuyển sang | `checked_count`, `checklist_platform` | `initChecklists()` | GA4 |
 
 `click_location` gồm: `floating_button`, `mobile_bar`, `header`, `footer`, `hero` hoặc `id` của mục chứa nút.
 
@@ -93,6 +93,7 @@ Không có dữ liệu cá nhân (tên, số điện thoại, email, nội dung 
 | `generate_lead` | Có | Chỉ đẩy khi gửi form thành công về mặt mạng |
 | `self_check_start` | Chưa có | Muốn thêm thì cần tạo trình kích hoạt trong GTM. Đề xuất, chưa làm |
 | `self_check_complete` | Có | |
+| Nút "Chép việc chưa xong", "Chép đoạn này" | Chưa đo | Thêm 27/12/2026, chưa có sự kiện. Muốn đo thì cần thêm trình kích hoạt trong GTM. Đề xuất, chưa làm |
 | `checklist_download` | Không áp dụng | Checklist không có nút tải. Đang đo `checklist_progress` |
 | `platform_nav_click` | Dùng `select_content` với `content_type: service_menu` | Dùng lại sự kiện đã có thẻ GA4 trong GTM, không cần thẻ mới |
 

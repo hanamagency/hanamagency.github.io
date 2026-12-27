@@ -24,7 +24,7 @@ Repo công khai trên GitHub, Nam quyết định giữ công khai (13/10/2026).
 1. Đọc mã thật trước khi kết luận. Không mặc định bản trên máy giống bản trên web.
 2. Đề xuất trước với thay đổi lớn (kiến trúc, CMS, thiết kế lại, quy trình thanh toán thật).
 3. Làm trên nhánh riêng, mở PR nháp vào `main`, gửi ảnh chụp các phần đã sửa.
-4. Chỉ gộp vào `main` khi Nam trả lời đúng chữ "duyệt" (ngoại lệ: phiên ngày 16/10/2026 Nam giao toàn quyền tự kiểm thử và xuất bản; phiên khác vẫn hỏi).
+4. Chỉ gộp vào `main` khi Nam trả lời đúng chữ "duyệt" (ngoại lệ đã dùng: phiên ngày 16/10/2026 và đợt làm lại web 27/12/2026, Nam đồng ý trong chat cho tự kiểm thử và xuất bản; phiên khác vẫn hỏi).
 5. Cập nhật `docs/CHANGELOG.md` và `docs/IMPLEMENTATION_STATUS.md` sau mỗi đợt sửa.
 
 Trước khi sửa luôn `git fetch` và xem nhánh mới nhất, vì có hơn một phiên Claude cùng làm trên repo này. Không ghi đè việc của phiên khác.
@@ -38,11 +38,13 @@ Cách trả lời Nam: tiếng Việt, không dùng ký tự markdown (dấu sao
 - Không dùng: cam kết, đảm bảo, bảo đảm, 100%, tốt nhất, số 1, hàng đầu, duy nhất, tuyệt đối, chắc chắn, ngay lập tức và các lời hứa kết quả tương tự.
 - Không bịa con số, lời chứng thực, logo khách. Số liệu mẫu ghi "Ví dụ minh họa".
 - Tránh từ suồng sã ("nói chuyện", "chuyện", "hở", "đội lên", "gánh"). Dùng "trao đổi", "trường hợp", "tăng đột biến", "không như kỳ vọng".
-- Người sáng lập: "Lê Nam, người sáng lập HÀ NAM AGENCY", dòng nhỏ "Người trực tiếp đồng hành cùng bạn". Câu văn gọi ngắn là "Nam". Không dùng "CEO", "founder", "giám đốc", "nhà sáng lập".
+- Người sáng lập: "Lê Nam, người sáng lập HÀ NAM AGENCY", dòng nhỏ "Người trực tiếp đồng hành cùng bạn". Câu văn gọi ngắn là "Nam". Tác giả bài viết ở mục Kiến thức ghi "Lê Nam, HÀ NAM AGENCY". Không dùng "CEO", "founder", "giám đốc", "nhà sáng lập".
 - Trang nào cũng giữ đủ mục điều hướng ở đầu trang (Nam không muốn thanh trên cùng bị thu gọn).
 - Số điện thoại: 0986 219 360 (Zalo, số chính hiện tại) và 0356 256 128. Nam sẽ chuyển dần sang số 0356. Các bước đổi số chính ở `docs/HA_NAM_AGENCY_CONTEXT.md`.
 - Thanh toán tiền quảng cáo luôn có 2 lựa chọn ngang nhau (thẻ của khách, hoặc thẻ của HÀ NAM AGENCY), phí dịch vụ ghi tách riêng. Không tự đổi khi chưa hỏi Nam.
-- Tài khoản agency: có kênh hỗ trợ riêng của nền tảng, xử lý tùy trường hợp và chính sách nền tảng. Không hứa thời gian xử lý.
+- Tài khoản agency: có kênh hỗ trợ riêng của Facebook nên khi có sự cố có thể được xử lý nhanh hơn tài khoản cá nhân (Nam xác nhận 27/12/2026). Luôn kèm ý thời gian và kết quả do Facebook quyết định, không hứa thời gian xử lý.
+- Pixel theo tình huống: shop đã có thì shop giữ và cấp quyền; chưa có thì HÀ NAM AGENCY tạo và quản lý khi chạy quảng cáo; shop chỉ chốt đơn qua tin nhắn thì chưa cần Pixel.
+- Checklist và bài viết phải thực tế: mỗi mục nêu xem ở đâu, số nào là ổn, chưa đạt thì sửa gì. Không khuyên điều ai cũng biết, không bắt chủ shop ghi chép mỗi ngày.
 - Thương hiệu viết `HÀ&nbsp;NAM&nbsp;AGENCY` trong HTML.
 
 ## Giao diện và mã

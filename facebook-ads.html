@@ -34,7 +34,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16.png">
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<link rel="stylesheet" href="assets/site.css?v=8">
+<link rel="stylesheet" href="assets/site.css?v=9">
 </head>
 <body data-platform="facebook">
 <!-- Google Tag Manager (noscript) -->
@@ -58,7 +58,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <a data-menu="tiktok" class="dd-item pf-tiktok" href="https://zalo.me/0986219360" target="_blank" rel="noopener"><b>TikTok</b><span>Trang chi tiết sắp có, hỏi qua Zalo</span></a>
           <a data-menu="google" class="dd-item pf-google" href="https://zalo.me/0986219360" target="_blank" rel="noopener"><b>Google</b><span>Trang chi tiết sắp có, hỏi qua Zalo</span></a>
           <div class="dd-sep" aria-hidden="true"></div>
-          <a data-menu="checklist" class="dd-item dd-plain" href="qua-tang.html"><b>Checklist 30 mục miễn phí</b><span>Tự chấm trước khi chạy quảng cáo</span></a>
+          <a data-menu="checklist" class="dd-item dd-plain" href="qua-tang.html"><b>Checklist 30 mục miễn phí</b><span>Xem ở đâu, số nào là ổn, sửa gì</span></a>
           <a data-menu="kien_thuc" class="dd-item dd-plain" href="kien-thuc/"><b>Kiến thức</b><span>Bài viết về quảng cáo cho chủ shop</span></a>
           <a data-menu="all_services" class="dd-item dd-plain" href="index.html#nen-tang"><b>Xem tất cả dịch vụ</b><span>So sánh các nền tảng trên trang chủ</span></a>
         </div>
@@ -177,7 +177,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </article>
         <article class="card pain">
           <p class="problem">"Quảng cáo bị từ chối, tài khoản bị hạn chế."</p>
-          <p class="answer"><b>Chạy trên tài khoản agency, nội dung soát 2 lần.</b> Tài khoản agency có kênh hỗ trợ riêng của nền tảng. Khi có sự cố ngoài ý muốn, HÀ&nbsp;NAM&nbsp;AGENCY làm việc qua kênh này để phối hợp xử lý, thường kịp thời hơn tài khoản cá nhân, tùy từng trường hợp. Nội dung được soát theo quy định quảng cáo của Facebook và quy định từng ngành trước khi chạy.</p>
+          <p class="answer"><b>Chạy trên tài khoản agency, nội dung soát 2 lần.</b> Tài khoản agency thường có kênh hỗ trợ riêng của Facebook, nên khi có sự cố, yêu cầu gửi qua kênh này có thể được xử lý nhanh hơn tài khoản cá nhân. Mất bao lâu và kết quả thế nào vẫn do Facebook quyết định. Vì vậy nội dung được soát theo quy định của Facebook và của từng ngành trước khi chạy, để bớt lỗi ngay từ đầu.</p>
         </article>
         <article class="card pain">
           <p class="problem">"Giao cho người chạy rồi không biết tiền đi đâu."</p>
@@ -192,69 +192,70 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">Tự kiểm tra trong 1 phút</p>
-        <h2 id="quiz-title">Quảng cáo của bạn đã được đo đủ chưa?</h2>
-        <p class="lead">Không có công cụ đo, Facebook chỉ biết ai bấm vào quảng cáo chứ không biết ai mua. Lượt bấm trông rẻ nhưng đơn lại ít. Trả lời 5 câu để biết bạn đang thiếu phần nào, không cần biết tên kỹ thuật.</p>
+        <h2 id="quiz-title">Quảng cáo đang lãi hay lỗ, bạn trả lời được ngay không?</h2>
+        <p class="lead">Năm câu này không hỏi kỹ thuật. Trả lời được cả 5 là bạn biết tiền quảng cáo đang đem về lãi hay lỗ. Câu nào chưa trả lời được thì đó là chỗ nên làm trước khi tăng ngân sách.</p>
       </div>
-      <div class="quiz" data-quiz>
+      <div class="quiz" data-quiz data-text-full="Bạn có đủ con số để tăng ngân sách từng bước. Việc tiếp theo là ghi sẵn điểm dừng cho mỗi lần tăng." data-text-mid="Còn thiếu {n} con số. Bổ sung trước khi tăng ngân sách, vì lúc này khó biết mẫu nào đang có lãi." data-text-low="Còn thiếu {n} con số. Làm nhóm 1 của Checklist 30 mục trước, có số rồi mới biết nên tăng, giữ hay dừng.">
         <ol class="quiz-list">
           <li class="q" data-q>
-            <span class="term">Mã theo dõi Facebook (Pixel)</span>
-            <h3>Khách vào web xem hàng, đặt hàng, Facebook có biết không?</h3>
-            <p>Cần gắn một đoạn mã của Facebook lên web. Mã này báo cho Facebook biết khách đã xem sản phẩm nào, thêm vào giỏ, đặt hàng.</p>
+            <span class="term">Mức chi tối đa mỗi đơn</span>
+            <h3>Bạn có biết mỗi đơn được tốn tối đa bao nhiêu tiền quảng cáo không?</h3>
+            <p>Lấy tiền thực thu trừ giá vốn, đóng gói, phí ship shop chịu. Ví dụ bán 300.000đ, trừ hết còn 120.000đ thì quảng cáo quá 120.000đ là lỗ.</p>
             <div class="choices" role="radiogroup" aria-label="Câu 1">
-              <label class="choice"><input type="radio" name="q1" value="yes"><span>Có rồi</span></label>
-              <label class="choice"><input type="radio" name="q1" value="no"><span>Chưa có</span></label>
+              <label class="choice"><input type="radio" name="q1" value="yes"><span>Có</span></label>
+              <label class="choice"><input type="radio" name="q1" value="no"><span>Chưa</span></label>
               <label class="choice"><input type="radio" name="q1" value="unsure"><span>Không rõ</span></label>
             </div>
           </li>
           <li class="q" data-q>
-            <span class="term">Gửi đơn thẳng cho Facebook (CAPI)</span>
-            <h3>Đơn hàng có được gửi thẳng cho Facebook, kể cả khi trình duyệt của khách chặn mã theo dõi?</h3>
-            <p>Một số trình duyệt và iPhone chặn mã theo dõi, nên Facebook hay đếm thiếu đơn. Cách khắc phục là gửi thông tin đơn hàng thẳng từ hệ thống web cho Facebook.</p>
+            <span class="term">Đơn bom, đơn hoàn</span>
+            <h3>Khi tính lãi, bạn đã trừ đơn bom, đơn hoàn chưa?</h3>
+            <p>Ví dụ 100 đơn hoàn 15, mỗi đơn hoàn mất 40.000đ thì mức được chi từ 120.000đ chỉ còn 96.000đ mỗi đơn.</p>
             <div class="choices" role="radiogroup" aria-label="Câu 2">
-              <label class="choice"><input type="radio" name="q2" value="yes"><span>Có rồi</span></label>
-              <label class="choice"><input type="radio" name="q2" value="no"><span>Chưa có</span></label>
+              <label class="choice"><input type="radio" name="q2" value="yes"><span>Có</span></label>
+              <label class="choice"><input type="radio" name="q2" value="no"><span>Chưa</span></label>
               <label class="choice"><input type="radio" name="q2" value="unsure"><span>Không rõ</span></label>
             </div>
           </li>
           <li class="q" data-q>
-            <span class="term">Đếm đúng kết quả</span>
-            <h3>Trong trang quản lý quảng cáo, bạn có thấy số đơn hàng, kể cả đơn chốt qua tin nhắn không?</h3>
-            <p>Facebook cần biết kết quả bạn muốn là đơn hàng. Nếu chỉ đếm lượt bấm hay lượt nhắn, Facebook sẽ tìm người hay bấm, hay nhắn, chưa chắc là người hay mua. Shop bán qua tin nhắn nên chú ý câu này nhất.</p>
+            <span class="term">Tỷ lệ chốt</span>
+            <h3>100 người nhắn tin thì bao nhiêu người mua, bạn có con số này không?</h3>
+            <p>Thiếu tỷ lệ này thì tin nhắn 15.000đ hay 30.000đ cũng không biết là đắt hay rẻ. Đếm 100 cuộc trò chuyện gần nhất là ra.</p>
             <div class="choices" role="radiogroup" aria-label="Câu 3">
-              <label class="choice"><input type="radio" name="q3" value="yes"><span>Có rồi</span></label>
-              <label class="choice"><input type="radio" name="q3" value="no"><span>Chưa có</span></label>
+              <label class="choice"><input type="radio" name="q3" value="yes"><span>Có</span></label>
+              <label class="choice"><input type="radio" name="q3" value="no"><span>Chưa</span></label>
               <label class="choice"><input type="radio" name="q3" value="unsure"><span>Không rõ</span></label>
             </div>
           </li>
           <li class="q" data-q>
-            <span class="term">Công cụ gắn mã (Google Tag Manager)</span>
-            <h3>Muốn thêm hay sửa mã đo trên web, bạn có tự làm được mà không cần nhờ người làm web?</h3>
-            <p>Google có công cụ miễn phí để quản lý mọi đoạn mã đo ở một chỗ. Thêm hay sửa mã không cần đụng vào web, ít sai khi web thay đổi.</p>
+            <span class="term">Đơn đến từ mẫu nào</span>
+            <h3>Lấy một đơn hôm qua, bạn có chỉ ra được đơn đó đến từ mẫu quảng cáo nào không?</h3>
+            <p>Chưa chỉ ra được thì khó biết nên tắt mẫu nào, giữ mẫu nào. Mỗi mẫu dùng một câu chào riêng hoặc một mã ngắn là lần ra.</p>
             <div class="choices" role="radiogroup" aria-label="Câu 4">
-              <label class="choice"><input type="radio" name="q4" value="yes"><span>Có rồi</span></label>
-              <label class="choice"><input type="radio" name="q4" value="no"><span>Chưa có</span></label>
+              <label class="choice"><input type="radio" name="q4" value="yes"><span>Có</span></label>
+              <label class="choice"><input type="radio" name="q4" value="no"><span>Chưa</span></label>
               <label class="choice"><input type="radio" name="q4" value="unsure"><span>Không rõ</span></label>
             </div>
           </li>
           <li class="q" data-q>
-            <span class="term">Thống kê lượt vào web (Google Analytics)</span>
-            <h3>Bạn có xem được khách vào web đến từ Facebook, Google hay Zalo không?</h3>
-            <p>Biết khách đến từ đâu, ở lại bao lâu, mua hay rời đi. Dùng để đối chiếu với số liệu Facebook báo.</p>
+            <span class="term">Đối chiếu với đơn thật</span>
+            <h3>Mỗi tuần bạn có lấy tiền quảng cáo chia cho số đơn trong sổ của shop không?</h3>
+            <p>Facebook không tự thấy đơn chốt qua chat, Zalo hay điện thoại. Bán qua website thì cần thêm mã theo dõi (Pixel) gắn đúng để Facebook đếm đủ đơn.</p>
             <div class="choices" role="radiogroup" aria-label="Câu 5">
-              <label class="choice"><input type="radio" name="q5" value="yes"><span>Có rồi</span></label>
-              <label class="choice"><input type="radio" name="q5" value="no"><span>Chưa có</span></label>
+              <label class="choice"><input type="radio" name="q5" value="yes"><span>Có</span></label>
+              <label class="choice"><input type="radio" name="q5" value="no"><span>Chưa</span></label>
               <label class="choice"><input type="radio" name="q5" value="unsure"><span>Không rõ</span></label>
             </div>
           </li>
         </ol>
         <aside class="quiz-result" aria-live="polite">
           <p class="eyebrow" style="color:var(--gold)">Kết quả của bạn</p>
-          <p class="score"><span data-quiz-score>0</span>/5<small>mục đã có</small></p>
+          <p class="score"><span data-quiz-score>0</span>/5<small>câu trả lời được</small></p>
           <div class="meter" aria-hidden="true"><i data-quiz-meter></i></div>
           <p data-quiz-text>Trả lời đủ 5 câu để xem kết quả.</p>
           <p data-quiz-unsure hidden></p>
           <a class="btn btn-cta" href="#dang-ky" data-need="kiem-tra-tai-khoan">Đăng ký kiểm tra miễn phí</a>
+          <a class="btn btn-ghost" href="qua-tang.html#facebook">Xem cách tính trong Checklist</a>
         </aside>
       </div>
     </div>
@@ -346,7 +347,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <article class="card">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M16 15h2"/></svg></div>
           <h3>Tài khoản agency</h3>
-          <p class="muted">Chạy trên tài khoản quảng cáo của HÀ&nbsp;NAM&nbsp;AGENCY, có kênh hỗ trợ riêng của nền tảng để phối hợp xử lý khi có sự cố ngoài ý muốn, có người theo dõi tình trạng tài khoản mỗi ngày. Thanh toán bằng thẻ của bạn hoặc thẻ của HÀ&nbsp;NAM&nbsp;AGENCY, tùy bạn chọn.</p>
+          <p class="muted">Chạy trên tài khoản quảng cáo của HÀ&nbsp;NAM&nbsp;AGENCY, có kênh hỗ trợ riêng của Facebook để gửi yêu cầu khi có sự cố, có người theo dõi tình trạng tài khoản mỗi ngày. Thanh toán bằng thẻ của bạn hoặc thẻ của HÀ&nbsp;NAM&nbsp;AGENCY, tùy bạn chọn.</p>
         </article>
         <article class="card">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4zM14 6l3 3"/></svg></div>
@@ -372,8 +373,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">Tài khoản, thanh toán và dữ liệu</p>
-        <h2 id="account-title">Chạy trên tài khoản agency, bạn chọn cách thanh toán và cách giữ dữ liệu</h2>
-        <p class="lead">Quảng cáo thường chạy trên tài khoản agency của HÀ&nbsp;NAM&nbsp;AGENCY, Fanpage luôn là của bạn. Khi ký hợp đồng, bạn chọn cách thanh toán tiền quảng cáo và cách giữ mã theo dõi (Pixel), dữ liệu đo.</p>
+        <h2 id="account-title">Chạy trên tài khoản agency, bạn chọn cách thanh toán, Fanpage luôn là của bạn</h2>
+        <p class="lead">Quảng cáo thường chạy trên tài khoản agency của HÀ&nbsp;NAM&nbsp;AGENCY. Tiền quảng cáo có 2 cách thanh toán để bạn chọn. Mã theo dõi (Pixel) thì tùy shop: đã có sẵn thì bạn giữ, chưa có thì HÀ&nbsp;NAM&nbsp;AGENCY tạo và quản lý khi chạy quảng cáo.</p>
       </div>
       <h3 class="option-group">Thanh toán tiền quảng cáo, bạn chọn 1 trong 2 cách</h3>
       <div class="grid grid-2">
@@ -399,24 +400,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           </ul>
         </article>
       </div>
-      <h3 class="option-group">Mã theo dõi và dữ liệu đo, bạn chọn 1 trong 2 cách</h3>
-      <div data-more="Xem 2 cách giữ dữ liệu">
+      <h3 class="option-group">Mã theo dõi (Pixel), tùy shop đã có hay chưa</h3>
+      <div data-more="Xem phần Pixel và dữ liệu">
       <div class="grid grid-2">
         <article class="card option">
-          <p class="tag-line">Dữ liệu cách 1</p>
-          <h3>Bạn giữ mã theo dõi và dữ liệu</h3>
-          <p class="muted">Mã theo dõi và dữ liệu nằm trong tài khoản doanh nghiệp Facebook (Business Manager) của bạn. Bạn cấp quyền để HÀ&nbsp;NAM&nbsp;AGENCY dùng khi chạy quảng cáo.</p>
-          <p class="fit"><b>Hợp với:</b> shop đã có tài khoản doanh nghiệp Facebook, muốn tự giữ dữ liệu lâu dài.</p>
+          <p class="tag-line">Shop đã có Pixel</p>
+          <h3>Bạn giữ Pixel của mình</h3>
+          <p class="muted">Pixel cũ đã ghi nhận người từng xem và mua hàng của shop, dùng tiếp sẽ lợi hơn làm mới. Pixel vẫn nằm trong tài khoản doanh nghiệp Facebook (Business Manager) của bạn, bạn cấp quyền để HÀ&nbsp;NAM&nbsp;AGENCY dùng khi chạy quảng cáo.</p>
+          <p class="fit"><b>Việc của bạn:</b> cấp quyền theo hướng dẫn qua Zalo, khoảng 10 phút.</p>
           <ul class="checklist">
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Dữ liệu ở lại với bạn khi ngừng hợp tác</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Cấp quyền theo hướng dẫn qua Zalo, khoảng 10 phút</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Trước khi chạy, HÀ&nbsp;NAM&nbsp;AGENCY đặt thử đơn để xem Pixel có đếm đúng không</span></li>
           </ul>
         </article>
         <article class="card option">
-          <p class="tag-line">Dữ liệu cách 2</p>
-          <h3>HÀ&nbsp;NAM&nbsp;AGENCY lo trọn gói</h3>
-          <p class="muted">Mã theo dõi do HÀ&nbsp;NAM&nbsp;AGENCY tạo và quản lý trong tài khoản doanh nghiệp của agency. Bạn chỉ cần cấp quyền Fanpage.</p>
-          <p class="fit"><b>Hợp với:</b> shop chưa có tài khoản doanh nghiệp Facebook, không muốn đụng vào phần kỹ thuật.</p>
+          <p class="tag-line">Shop chưa có Pixel</p>
+          <h3>HÀ&nbsp;NAM&nbsp;AGENCY tạo và quản lý</h3>
+          <p class="muted">Pixel được tạo trong tài khoản doanh nghiệp của agency, cùng chỗ với tài khoản quảng cáo, nên gắn mã, sửa lỗi và đọc số liệu không phải chờ cấp quyền qua lại.</p>
+          <p class="fit"><b>Việc của bạn:</b> cấp quyền Fanpage. Có website thì cho HÀ&nbsp;NAM&nbsp;AGENCY gắn mã vào web.</p>
           <ul class="checklist">
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Bắt đầu nhanh, bạn không phải thao tác kỹ thuật</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Khi ngừng hợp tác, bàn giao dữ liệu theo thỏa thuận trong hợp đồng</span></li>
@@ -424,7 +425,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </article>
       </div>
       <div class="both">
-        <h3>Chọn cách nào cũng có</h3>
+        <p>Shop chỉ chốt đơn qua tin nhắn, chưa có website thì chưa cần Pixel. Lúc này số đơn được đối chiếu với sổ bán hàng của shop.</p>
+        <h3>Trường hợp nào cũng có</h3>
         <ul class="checklist">
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Fanpage và tài khoản doanh nghiệp Facebook của bạn vẫn đứng tên bạn, bạn giữ quyền quản trị. HÀ&nbsp;NAM&nbsp;AGENCY chỉ nhận quyền cần thiết để chạy quảng cáo, bạn gỡ được bất cứ lúc nào</span></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Không cần tài khoản quảng cáo cá nhân của bạn</span></li>
@@ -454,7 +456,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <li class="step">
           <p class="when">Ngày 2–3</p>
           <h3>Kế hoạch</h3>
-          <p class="muted">Đề xuất nhóm khách, ngân sách, mức chi tối đa cho mỗi đơn, cách đo kết quả và cách giữ dữ liệu.</p>
+          <p class="muted">Đề xuất nhóm khách, ngân sách, mức chi tối đa cho mỗi đơn và cách đo kết quả (dùng Pixel sẵn có hay tạo mới).</p>
           <span class="mini-stamp">Bạn duyệt lần 1</span>
         </li>
         <li class="step">
@@ -714,7 +716,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </details>
         <details>
           <summary>Vì sao chạy trên tài khoản agency của HÀ&nbsp;NAM&nbsp;AGENCY?</summary>
-          <p>Bạn không cần tài khoản quảng cáo cá nhân. Tài khoản quảng cáo nằm trong tài khoản doanh nghiệp của HÀ&nbsp;NAM&nbsp;AGENCY (Business Manager) đã được Facebook xác minh, có kênh hỗ trợ riêng của nền tảng khi có sự cố ngoài ý muốn và có người theo dõi tình trạng mỗi ngày, nên hạn chế được gián đoạn do lỗi thanh toán hay thao tác sai. Kênh hỗ trợ làm việc theo chính sách của nền tảng, thời gian xử lý tùy từng trường hợp. Tài khoản agency dùng cho sản phẩm và nội dung đáp ứng chính sách quảng cáo của Meta, HÀ&nbsp;NAM&nbsp;AGENCY xem trước điều này khi tư vấn. Fanpage vẫn là của bạn. Nếu bạn muốn chạy trên tài khoản quảng cáo đứng tên mình, HÀ&nbsp;NAM&nbsp;AGENCY vẫn làm được, chỉ là không có kênh hỗ trợ riêng của tài khoản agency.</p>
+          <p>Bạn không cần tài khoản quảng cáo cá nhân. Tài khoản quảng cáo nằm trong tài khoản doanh nghiệp của HÀ&nbsp;NAM&nbsp;AGENCY (Business Manager) đã được Facebook xác minh, có người theo dõi tình trạng mỗi ngày nên hạn chế được gián đoạn do lỗi thanh toán hay thao tác sai. Loại tài khoản này thường có kênh hỗ trợ riêng, yêu cầu gửi qua đó có thể được xử lý nhanh hơn tài khoản cá nhân. Thời gian và kết quả xử lý vẫn do Facebook quyết định. Tài khoản agency dùng cho sản phẩm và nội dung đáp ứng chính sách quảng cáo của Meta, HÀ&nbsp;NAM&nbsp;AGENCY xem trước điều này khi tư vấn. Fanpage vẫn là của bạn. Nếu bạn muốn chạy trên tài khoản quảng cáo đứng tên mình, HÀ&nbsp;NAM&nbsp;AGENCY vẫn làm được, chỉ là không có kênh hỗ trợ riêng của tài khoản agency.</p>
         </details>
         <details>
           <summary>Tôi có tự xem số liệu được không?</summary>
@@ -722,7 +724,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </details>
         <details>
           <summary>Fanpage và mã theo dõi (Pixel) thuộc về ai?</summary>
-          <p>Fanpage luôn là của bạn. Mã theo dõi và dữ liệu đo, bạn chọn để trong tài khoản doanh nghiệp Facebook của bạn hoặc để HÀ&nbsp;NAM&nbsp;AGENCY quản lý trọn gói. Xem hai cách ở mục <a href="#tai-khoan">Tài khoản và dữ liệu</a>.</p>
+          <p>Fanpage luôn là của bạn. Shop đã có Pixel thì Pixel vẫn là của bạn, bạn chỉ cấp quyền cho HÀ&nbsp;NAM&nbsp;AGENCY dùng. Shop chưa có thì HÀ&nbsp;NAM&nbsp;AGENCY tạo và quản lý trong tài khoản của agency khi chạy quảng cáo, lúc ngừng hợp tác sẽ bàn giao dữ liệu theo thỏa thuận trong hợp đồng. Xem thêm ở mục <a href="#tai-khoan">Tài khoản và dữ liệu</a>.</p>
         </details>
         <details>
           <summary>Tôi có phải đưa mật khẩu Facebook không?</summary>
@@ -750,7 +752,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </details>
         <details>
           <summary>Muốn ngừng hợp tác thì làm thế nào?</summary>
-          <p>Báo trước 15 ngày làm việc qua Zalo hoặc email. HÀ&nbsp;NAM&nbsp;AGENCY hoàn trả tiền quảng cáo chưa chạy hết, bàn giao nội dung đã làm và báo cáo. Mã theo dõi và dữ liệu đo xử lý theo cách bạn đã chọn khi ký hợp đồng.</p>
+          <p>Báo trước 15 ngày làm việc qua Zalo hoặc email. HÀ&nbsp;NAM&nbsp;AGENCY hoàn trả tiền quảng cáo chưa chạy hết, bàn giao nội dung đã làm và báo cáo. Pixel của shop vẫn ở lại với shop. Pixel do HÀ&nbsp;NAM&nbsp;AGENCY tạo thì bàn giao dữ liệu theo thỏa thuận trong hợp đồng.</p>
         </details>
         <details>
           <summary>Tôi ở xa Đồng Nai có làm được không?</summary>
@@ -769,7 +771,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <p class="lead">Điền khoảng 1 phút. Trong giờ làm việc, Nam nhắn Zalo cho bạn từ số 0986 219 360 để hẹn giờ.</p>
         <ul class="gets">
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>Buổi kiểm tra tài khoản 20 phút</b><span>Xem bằng quyền chỉ xem (không sửa, không tiêu tiền được, gỡ ra lúc nào cũng được), gửi lại 1 trang nhận xét: chỗ đang tốn tiền, chỗ cần sửa trước. 5 suất mỗi tuần.</span></div></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>Checklist 30 mục</b><span>30 việc nên xong trước khi chạy quảng cáo Facebook. Gửi qua email nếu bạn điền, hoặc <a href="qua-tang.html">mở ngay tại đây</a>.</span></div></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>Checklist 30 mục</b><span>Mỗi mục ghi rõ xem ở đâu, con số nào là ổn, chưa đạt thì sửa gì. Gửi qua email nếu bạn điền, hoặc <a href="qua-tang.html">mở ngay tại đây</a>.</span></div></li>
         </ul>
         <dl class="contact-lines">
           <div><dt>Zalo, điện thoại</dt><dd><a href="tel:+84986219360">0986 219 360</a></dd></div>
@@ -830,7 +832,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <label class="choice"><input type="radio" name="need" value="kiem-tra-tai-khoan" checked><span>Kiểm tra tài khoản miễn phí</span></label>
             <label class="choice"><input type="radio" name="need" value="tang-ngan-sach"><span>Kế hoạch tăng ngân sách</span></label>
             <label class="choice"><input type="radio" name="need" value="bao-gia"><span>Báo giá chạy quảng cáo</span></label>
-            <label class="choice"><input type="radio" name="need" value="chi-checklist"><span>Chỉ nhận Checklist</span></label>
+            <label class="choice"><input type="radio" name="need" value="chi-checklist"><span>Chỉ nhận Checklist 30 mục</span></label>
           </div>
         </fieldset>
         <div class="field" data-field="email">
@@ -900,6 +902,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <a class="btn btn-cta" href="#dang-ky" data-need="kiem-tra-tai-khoan">Đăng ký</a>
 </nav>
 
-<script src="assets/site.js?v=8" defer></script>
+<script src="assets/site.js?v=9" defer></script>
 </body>
 </html>

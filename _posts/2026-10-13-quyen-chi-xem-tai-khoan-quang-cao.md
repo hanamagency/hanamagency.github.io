@@ -1,67 +1,100 @@
 ---
 title: Quyền chỉ xem tài khoản quảng cáo là gì, cấp thế nào cho an toàn
-description: Nhờ người kiểm tra tài khoản quảng cáo không cần gửi mật khẩu. Quyền chỉ xem cho phép xem số liệu, không sửa được chiến dịch. Cách cấp và gỡ quyền an toàn.
+description: Nhờ người kiểm tra tài khoản quảng cáo không cần gửi mật khẩu. Các bước cấp quyền chỉ xem theo Meta, chỗ hay bị kẹt và cách kiểm lại sau khi cấp.
 date: 2026-10-13 08:00:00 +0700
+updated: 2026-12-27
 chu_de: Bảo mật tài khoản
 nen_tang: facebook
 tags: [phân quyền, bảo mật, Business Manager]
 image: /assets/og-facebook-ads.jpg
 image_alt: Quảng cáo Facebook và Instagram của HÀ NAM AGENCY
 ---
-Khi thuê agency hoặc nhờ người kiểm tra tài khoản quảng cáo, nhiều chủ shop gửi luôn mật khẩu Facebook cho nhanh. Cách này vừa không cần thiết vừa rủi ro: người nhận đăng nhập được vào toàn bộ tài khoản cá nhân, còn bạn khó biết ai đã làm gì.
+Khi thuê agency hoặc nhờ người kiểm tra tài khoản quảng cáo, nhiều chủ shop gửi luôn mật khẩu Facebook cho nhanh. Người nhận khi đó vào được cả tài khoản cá nhân, và sau này có gì thay đổi cũng khó biết ai đã làm.
 
 Meta có sẵn cách chia quyền theo từng mức. Mức thấp là quyền chỉ xem.
 
-## Quyền chỉ xem là gì
+## Quyền chỉ xem cho phép làm gì
 
-Quyền chỉ xem (trong cài đặt của Meta thường có tên "Xem hiệu quả") cho phép người được cấp:
+Tên gọi khác nhau tùy tài khoản quảng cáo nằm ở đâu:
 
-- Xem số liệu, báo cáo của các chiến dịch.
-- Không tạo, sửa, bật hay tắt quảng cáo.
-- Không thay đổi phương thức thanh toán, không tiêu tiền được.
+| Trong tài khoản doanh nghiệp | Trong tài khoản quảng cáo cá nhân | Làm được gì | Khi nào nên cấp |
+|---|---|---|---|
+| Xem hiệu quả | Nhà phân tích | Xem quảng cáo, số liệu, báo cáo | Nhờ kiểm tra, tư vấn |
+| Quản lý chiến dịch | Nhà quảng cáo | Tạo, sửa, bật, tắt quảng cáo | Đã thống nhất thuê chạy |
+| Toàn quyền | Quản trị viên | Đổi thanh toán, thêm bớt người | Chủ shop giữ |
 
-Người được cấp đăng nhập bằng tài khoản của chính họ. Bạn luôn thấy ai đang có quyền và gỡ ra lúc nào cũng được.
+Người có quyền chỉ xem không sửa được quảng cáo, không tiêu tiền, không đổi thẻ. Theo Meta, cấp quyền tài khoản quảng cáo cũng không cho họ đăng nhập thay bạn hay xem những nội dung trên trang cá nhân mà bạn không chia sẻ.
 
-| Mức quyền | Làm được gì | Khi nào nên cấp |
-|---|---|---|
-| Xem hiệu quả (chỉ xem) | Xem số liệu, báo cáo | Nhờ kiểm tra, tư vấn |
-| Quản lý chiến dịch | Tạo, sửa, bật, tắt quảng cáo | Khi đã thống nhất thuê chạy quảng cáo |
-| Quản lý tài khoản quảng cáo (toàn quyền) | Thêm quyền cho người khác, thay đổi thanh toán | Chỉ người đứng tên doanh nghiệp |
+Họ vẫn thấy mẫu quảng cáo, đối tượng đang nhắm và số tiền đã chi. Vì vậy vẫn nên chọn đúng người, và gỡ quyền khi xem xong.
 
-Tên các mức có thể khác đôi chút tùy phiên bản giao diện của Meta, nhưng thứ tự từ thấp đến cao vẫn như trên.
+## Trước khi cấp: hỏi bên kia 3 thứ
+
+Chép tin nhắn này gửi cho bên sẽ xem tài khoản:
+
+```
+Shop sẽ cấp quyền chỉ xem tài khoản quảng cáo. Nhờ bạn gửi giúp:
+1. ID doanh nghiệp (Business ID) và tên doanh nghiệp sẽ hiện ra khi shop nhập ID đó.
+2. Cần xem trong bao nhiêu ngày.
+3. Khi nào xem xong thì nhắn lại để shop gỡ quyền.
+```
+
+ID nên được gửi qua kênh chính thức của họ, ví dụ số điện thoại ghi trên website. Nhập ID mà tên hiện ra khác tên họ đã báo thì dừng lại hỏi.
 
 ## Cách 1: tài khoản quảng cáo nằm trong tài khoản doanh nghiệp
 
-Đây là trường hợp phổ biến khi tài khoản quảng cáo được quản lý trong Meta Business Suite (trước đây gọi là Business Manager).
+Tên đầy đủ trong tiếng Việt của Meta là "trang quản lý tài sản doanh nghiệp", trước đây gọi là Business Manager.
 
-1. Vào business.facebook.com, mở **Cài đặt doanh nghiệp**.
-2. Chọn **Tài khoản**, rồi **Tài khoản quảng cáo**, bấm vào đúng tài khoản cần cấp quyền.
-3. Chọn **Chỉ định đối tác** và nhập ID doanh nghiệp của bên kiểm tra. Nếu cấp cho một người cụ thể thì chọn thêm người bằng email của họ.
-4. Chỉ bật quyền **Xem hiệu quả**, để trống các quyền còn lại, rồi lưu.
+1. Vào business.facebook.com, mở **Cài đặt**.
+2. Ở phần **Người dùng**, chọn **Đối tác**.
+3. Bấm **Thêm**, chọn **Cấp cho đối tác quyền truy cập vào tài sản của bạn**, nhập ID doanh nghiệp bên kia đã gửi.
+4. Chọn đúng tài khoản quảng cáo, chỉ bật **Xem hiệu quả**, để trống các quyền còn lại.
+5. Bấm **Chỉ định tài sản**.
 
-Muốn gỡ quyền: vào lại đúng tài khoản quảng cáo đó, chọn đối tác hoặc người cần gỡ, bấm gỡ.
+Ba chỗ hay bị kẹt:
+
+- **Không thấy mục Đối tác:** tài khoản bạn đang dùng chưa có toàn quyền. Nhờ người lập tài khoản doanh nghiệp cấp thêm.
+- **Bị yêu cầu bật xác thực 2 yếu tố:** Meta yêu cầu bật trước khi thêm đối tác. Bật xong thì làm lại từ bước 1.
+- **Thêm rồi mà bên kia chưa thấy:** có thể một người khác có toàn quyền trong tài khoản của bạn cần phê duyệt.
+
+Chỉ nhờ một người xem, không phải một doanh nghiệp, thì thêm họ bằng email ở phần Người dùng. Khi thêm có thể chọn quyền truy cập tạm thời, từ 3 đến 75 ngày, hết hạn thì hệ thống tự gỡ.
 
 ## Cách 2: tài khoản quảng cáo cá nhân
 
-Một số tài khoản quảng cáo cá nhân vẫn có mục **Vai trò trong tài khoản quảng cáo** trong phần cài đặt của Trình quản lý quảng cáo. Ở đó có thể thêm người với vai trò nhà phân tích, tương đương chỉ xem.
+1. Trong Trình quản lý quảng cáo, mở **Cài đặt tài khoản quảng cáo**.
+2. Tìm phần **Vai trò trên tài khoản quảng cáo**, chọn **Thêm người**.
+3. Chọn vai trò **Nhà phân tích** rồi xác nhận.
 
-Giao diện Meta thay đổi khá thường xuyên. Nếu không thấy mục này, cách gọn là tạo tài khoản doanh nghiệp đứng tên bạn, đưa tài khoản quảng cáo vào đó rồi làm theo cách 1. Cách này cũng giúp quản lý quyền lâu dài dễ hơn.
+Không thấy phần này, hoặc thấy nút **Mở cài đặt cho doanh nghiệp**, nghĩa là tài khoản đang nằm trong tài khoản doanh nghiệp. Khi đó làm theo cách 1.
 
-## Giữ an toàn khi chia quyền
+## Kiểm lại ngay sau khi cấp
+
+Mở lại mục Đối tác (hoặc Vai trò), bấm vào tên bên vừa thêm. Đúng thì chỉ có một tài khoản quảng cáo và một quyền Xem hiệu quả. Thấy có cả Fanpage, Pixel hay quyền quản lý chiến dịch thì tắt bớt.
+
+Gỡ quyền cũng ở chính chỗ này. Theo Meta, thay đổi trên tài khoản quảng cáo có hiệu lực ngay.
+
+## Bốn thói quen giữ tài khoản
 
 - **Không gửi mật khẩu, mã xác thực 2 lớp hay mã khôi phục** cho bất kỳ ai, kể cả người tự nhận là nhân viên Meta.
-- **Chỉ cấp quyền cho ID doanh nghiệp hoặc email đã xác nhận qua kênh liên hệ chính thức**, ví dụ gọi lại đúng số điện thoại ghi trên website của bên đó.
-- **Cấp mức quyền vừa đủ cho việc cần làm.** Kiểm tra thì chỉ xem, chạy quảng cáo thì quản lý chiến dịch. Toàn quyền chỉ để người đứng tên doanh nghiệp giữ.
-- **Bật xác thực 2 lớp** cho tài khoản Facebook của mọi người quản trị.
-- **Định kỳ xem lại danh sách người có quyền**, gỡ những người hoặc đối tác không còn làm việc cùng.
-- **Cẩn thận với tin nhắn giả danh Meta** báo tài khoản vi phạm kèm đường link yêu cầu đăng nhập. Meta thông báo trong mục Chất lượng tài khoản và hộp thư hỗ trợ trên chính nền tảng.
+- **Có 2 người của shop giữ toàn quyền.** Một người mất điện thoại hoặc bị khóa thì người kia vẫn vào được.
+- **Đầu mỗi quý đọc lại danh sách** ở mục Người dùng và Đối tác. Tên nào không còn làm cùng thì gỡ.
+- **Nhận tin nhắn báo tài khoản vi phạm kèm link đăng nhập thì đừng bấm.** Tự mở [Trang chủ hỗ trợ doanh nghiệp](https://www.facebook.com/business-support-home) của Meta, tài khoản có vấn đề thật thì trạng thái hiện ở đó.
 
-## Với quảng cáo Shopee
+## Khi thuê chạy quảng cáo thì cấp gì
 
-Kênh Người Bán của Shopee có tính năng tài khoản phụ, cho phép phân quyền theo từng việc. Tùy cách shop thiết lập mà dùng được hay không.
+- **Chạy trên tài khoản quảng cáo của bạn:** cấp Quản lý chiến dịch là đủ. Quyền đổi thanh toán và thêm người vẫn do bạn giữ.
+- **Chạy trên tài khoản của agency:** bạn chỉ cần cấp quyền quảng cáo cho Fanpage, không phải đưa tài khoản quảng cáo.
+- **Shop đã có mã theo dõi (Pixel):** giữ Pixel trong tài khoản của mình, cấp quyền cho bên chạy dùng.
+- **Shop bán qua website mà chưa có Pixel:** để bên chạy tạo và quản lý trong lúc hợp tác sẽ gọn hơn, vì họ sửa lỗi được ngay. Hỏi trước một câu: khi ngừng hợp tác thì Pixel và dữ liệu được bàn giao thế nào.
 
-Khi HÀ NAM AGENCY kiểm tra quảng cáo Shopee miễn phí, cách đơn giản là xem cùng bạn qua chia sẻ màn hình: bạn tự mở shop trên máy của mình và thao tác, không cần gửi mật khẩu, không ai sửa gì trong shop.
+Với quảng cáo Shopee, Kênh Người Bán có tính năng tài khoản phụ để phân quyền theo từng việc. Shop chưa dùng được tính năng này thì xem cùng nhau qua chia sẻ màn hình: bạn tự mở shop trên máy của mình, không cần gửi mật khẩu.
 
-## Khi nào cần cấp quyền cao hơn
+## Nguồn tham khảo
 
-Chỉ khi hai bên đã thống nhất phạm vi công việc và bạn đồng ý để bên kia chạy quảng cáo. Lúc đó cấp quyền quản lý chiến dịch là đủ. Quyền thay đổi thanh toán và quyền thêm người khác nên do chính bạn giữ.
+- Trung tâm trợ giúp doanh nghiệp của Meta: [Cấp cho đối tác quyền truy cập tài sản doanh nghiệp](https://www.facebook.com/business/help/1717412048538897)
+- Trung tâm trợ giúp doanh nghiệp của Meta: [Vai trò trên tài khoản quảng cáo](https://www.facebook.com/business/help/155909647811305)
+- Trung tâm trợ giúp doanh nghiệp của Meta: [Quyền trong Meta Business Suite, quyền truy cập tạm thời](https://www.facebook.com/business/help/442345745885606)
+- Trung tâm trợ giúp doanh nghiệp của Meta: [Trang chủ hỗ trợ doanh nghiệp](https://www.facebook.com/business/help/28817317414622604)
+
+Tên nút và vị trí mục có thể khác đôi chút tùy phiên bản giao diện.
+
+*Cập nhật 27/12/2026: sửa các bước theo giao diện hiện tại của Meta, thêm chỗ hay bị kẹt, quyền truy cập tạm thời và tin nhắn mẫu.*

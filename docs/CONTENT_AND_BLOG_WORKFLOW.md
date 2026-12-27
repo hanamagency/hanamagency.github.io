@@ -1,6 +1,6 @@
 # Quy trình nội dung và mục Kiến thức
 
-Cập nhật: 13/10/2026.
+Cập nhật: 27/12/2026.
 
 ## Vì sao chọn cách này
 
@@ -48,7 +48,8 @@ image_alt: Mô tả ảnh chia sẻ
 - Sửa nội dung bài đã đăng thì thêm `updated: 2026-11-01`.
 
 3. Ảnh trong bài: đặt ở `assets/kien-thuc/`, rộng tối đa 1200px, dạng .jpg hoặc .webp, dưới 200KB, luôn có mô tả: `![Mô tả ảnh](/assets/kien-thuc/ten-anh.jpg)`. Chỉ dùng ảnh tự chụp, tự làm hoặc có quyền dùng.
-4. Link nội bộ: mỗi bài dẫn tới ít nhất 1 trang dịch vụ hoặc Checklist và 1 bài liên quan, viết dạng `/facebook-ads.html`, `/kien-thuc/ten-bai/`.
+4. Câu lệnh cho AI, tin nhắn mẫu: đặt trong khối ba dấu nháy ngược, web tự thêm nút "Chép đoạn này" bên dưới (`initCopyPre()` trong `site.js`). Câu lệnh nào có số ví dụ thì ghi đáp số ngay sau khối để người đọc kiểm được AI tính đúng hay sai. Câu lệnh luôn có ý "thiếu số nào thì hỏi, không tự đoán". Đoạn chat của khách thì nhắc xóa tên, số điện thoại, địa chỉ trước khi dán.
+5. Link nội bộ: mỗi bài dẫn tới ít nhất 1 trang dịch vụ hoặc Checklist và 1 bài liên quan, viết dạng `/facebook-ads.html`, `/kien-thuc/ten-bai/`.
 
 ## Soát trước khi đăng (bắt buộc)
 
@@ -69,7 +70,11 @@ image_alt: Mô tả ảnh chia sẻ
 
 ## Chủ đề
 
-Đã đăng (13/10/2026): tăng ngân sách Facebook; chia ngân sách Shopee ngày sale; quyền chỉ xem tài khoản quảng cáo.
+Đã đăng:
+- 13/10/2026, viết lại 27/12/2026: tăng ngân sách Facebook; chia ngân sách Shopee ngày sale; quyền chỉ xem tài khoản quảng cáo
+- 27/12/2026: quảng cáo Facebook dịp Tết (sau Tết 2027 sửa tiêu đề, bảng ngày hoặc gỡ khỏi khối bài mới)
+
+Tiêu chí mỗi bài: người từng dùng AI đọc xong làm được ngay; có số ví dụ tự tính lại được; việc phải làm gắn với thứ shop đã có sẵn (sổ đơn, hộp thư, báo cáo), không bắt lập sổ mới; tên nút, tên cột theo giao diện tiếng Việt hiện tại.
 
 Gợi ý tiếp theo (chưa duyệt):
 - Pixel và gửi đơn thẳng cho Facebook (CAPI): chủ shop có cần không
