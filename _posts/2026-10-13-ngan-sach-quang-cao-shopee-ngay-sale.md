@@ -1,85 +1,119 @@
 ---
 title: Chia ngân sách quảng cáo Shopee trước, trong và sau ngày sale
-description: Ngày sale, ngân sách quảng cáo tiêu nhanh nhưng số đơn không phải lúc nào cũng tăng như kỳ vọng. Cách chia ngân sách trước, trong và sau ngày sale.
+description: Tính lại ROAS hòa vốn theo giá sale, xem hệ thống có đang tự tăng ngân sách không, rồi mới chia tiền quảng cáo Shopee trước, trong và sau ngày sale.
 date: 2026-10-13 08:10:00 +0700
+updated: 2026-12-27
 chu_de: Shopee Ads
 nen_tang: shopee
 tags: [ngày sale, ngân sách, ROAS]
 image: /assets/og-shopee-ads.jpg
 image_alt: Quảng cáo Shopee của HÀ NAM AGENCY
 ---
-Vào các ngày sale lớn như 10.10, 11.11, 12.12, nhiều shop cùng tăng quảng cáo nên mức cạnh tranh cao hơn ngày thường. Giá mỗi lượt bấm thường tăng, ngân sách tiêu nhanh hơn, trong khi số đơn không phải lúc nào cũng tăng như kỳ vọng.
+Ngày sale lớn, nhiều shop cùng tăng quảng cáo nên tiền đi nhanh hơn ngày thường. Cùng lúc đó giá bán lại thấp xuống vì voucher. Shop đông đơn mà cuối đợt cộng lại vẫn lỗ thường là vì chưa tính lại hai con số này trước ngày sale.
 
-Một lý do khác ít được để ý: nhiều khách thêm sản phẩm vào giỏ từ trước và chờ đúng ngày sale mới đặt. Quảng cáo chạy mạnh ở những ngày ngay trước sale vì vậy có thể tốn tiền mà ít đơn.
+Bài này đi theo đúng thứ tự nên làm: tính hòa vốn theo giá sale, kiểm hai tính năng tự động của Shopee, rồi mới chia tiền.
 
-Cách làm ổn định hơn là chia ngân sách thành 3 giai đoạn, mỗi giai đoạn một mục tiêu riêng.
+## Bước 1: Tính lại ROAS hòa vốn theo giá sale
 
-## Trước ngày sale: chuẩn bị và thử
+ROAS là doanh số chia cho tiền quảng cáo. ROAS hòa vốn là mức mà tiền quảng cáo vừa bằng phần tiền còn lại của đơn.
 
-Khoảng 7 đến 10 ngày trước ngày sale, mục tiêu là chuẩn bị, chưa phải bán thật nhiều.
+> ROAS hòa vốn = giá khách trả sau voucher của shop ÷ tiền còn lại sau khi trừ hết các khoản.
 
-- **Chọn 3 đến 5 sản phẩm chủ lực.** Ưu tiên sản phẩm còn đủ hàng, đã có đơn đều, có đánh giá tốt và còn đủ lợi nhuận để chạy quảng cáo sau khi áp voucher.
-- **Rà lại trang sản phẩm.** Tên, ảnh, mô tả, phân loại và giá sau voucher phải đúng với chương trình sẽ chạy.
-- **Tính lại mức chi tối đa cho mỗi đơn theo giá sau khuyến mãi.** Giá giảm thì lợi nhuận mỗi đơn nhỏ lại, nên mức chi quảng cáo cho phép cũng thấp hơn ngày thường. Cách tính ở phần dưới.
-- **Chạy thử với ngân sách vừa phải** để biết từ khóa và sản phẩm nào đang ra đơn, trước khi dồn tiền vào ngày chính.
-- **Nạp đủ số dư quảng cáo từ trước.** Quảng cáo dừng giữa ngày sale vì hết số dư là lỗi rất dễ gặp và khó bù lại.
-
-## Trong ngày sale: tập trung và theo dõi theo giờ
-
-Phần lớn ngân sách của cả đợt nên dành cho ngày sale chính.
-
-- **Dồn ngân sách cho sản phẩm chủ lực đã thử ở giai đoạn trước**, không tăng giá thầu đồng loạt cho mọi sản phẩm.
-- **Theo dõi theo khung giờ.** Nhiều shop ghi nhận đơn dồn vào các khung giờ mở sale như 0 giờ, 12 giờ và buổi tối, nhưng mỗi shop mỗi khác. Lấy lịch sử đơn theo giờ của chính shop mình ở các đợt sale trước làm gốc để chọn khung giờ cần theo sát.
-- **Kiểm tra nhiều lần trong ngày:** số dư quảng cáo, sản phẩm sắp hết hàng (tắt quảng cáo của sản phẩm đã hết), và ROAS của từng sản phẩm.
-- **Điều chỉnh theo ROAS hòa vốn.** Sản phẩm có ROAS thấp hơn mức hòa vốn trong vài giờ liền thì giảm giá thầu hoặc tạm dừng. Sản phẩm có ROAS tốt thì tăng ngân sách từng bước.
-
-### Cách tính ROAS hòa vốn
-
-ROAS là doanh thu chia cho chi phí quảng cáo. ROAS hòa vốn là mức mà tiền quảng cáo vừa bằng phần lợi nhuận của đơn.
-
-> ROAS hòa vốn = giá bán sau khuyến mãi chia cho lợi nhuận mỗi đơn trước quảng cáo.
->
-> Ví dụ minh họa: giá sau voucher 200.000đ. Sau khi trừ các khoản bên dưới, mỗi đơn còn 50.000đ. ROAS hòa vốn là 200.000 chia 50.000, bằng 4. ROAS dưới 4 nghĩa là phần quảng cáo đang lấy hết lợi nhuận của đơn.
-
-Lợi nhuận mỗi đơn trước quảng cáo là giá sau khuyến mãi trừ đi đủ các khoản:
-
-- Giá vốn sản phẩm và bao bì.
-- Phí sàn (phí cố định, phí dịch vụ) và phí thanh toán.
-- Phần voucher, mã giảm giá shop chịu.
-- Phần phí vận chuyển shop chịu (nếu có).
-- Hoàn hàng ước tính: tỷ lệ hoàn của shop nhân với tiền mất mỗi đơn hoàn.
-- Hoa hồng tiếp thị liên kết (affiliate) nếu đơn đến từ đó.
-
-Công thức chỉ đúng trong phạm vi các khoản đã đưa vào. Bỏ sót khoản nào thì ROAS hòa vốn tính ra thấp hơn thực tế, shop tưởng có lãi trong khi đang lỗ. Phí sàn thay đổi theo ngành hàng và theo từng đợt, nên lấy số mới nhất trong Kênh Người Bán.
-
-Shop muốn giữ lại một phần lợi nhuận thì đặt ngưỡng cao hơn mức hòa vốn.
-
-## Sau ngày sale: giảm dần và ghi lại
-
-Trong 2 đến 3 ngày sau sale, nhu cầu thường giảm.
-
-- **Giảm ngân sách về mức ngày thường từng bước**, không tắt đột ngột toàn bộ.
-- **Giữ quảng cáo cho sản phẩm có đơn đều trong ngày sale**, vì đây là những sản phẩm có khả năng bán tiếp ở ngày thường.
-- **Ghi lại số liệu:** chi phí, số đơn, ROAS theo từng sản phẩm và theo khung giờ. Đây là dữ liệu rất có giá trị để lên kế hoạch cho đợt sale sau.
-
-## Ví dụ cách chia ngân sách cho một đợt sale
-
-| Giai đoạn | Phần ngân sách | Việc chính |
+| Ví dụ minh họa | Ngày thường | Ngày sale |
 |---|---|---|
-| Trước ngày sale | Khoảng 20% | Thử sản phẩm, từ khóa, giá thầu |
-| Ngày sale chính | Khoảng 60% | Tập trung cho sản phẩm chủ lực, theo dõi theo giờ |
-| Sau ngày sale | Khoảng 20% | Giữ sản phẩm có đơn đều, giảm dần |
+| Giá khách trả | 200.000đ | 180.000đ |
+| Các loại phí Shopee trừ trên đơn | 36.000đ | 36.000đ |
+| Giá vốn và đóng gói | 114.000đ | 114.000đ |
+| Tiền còn lại | 50.000đ | 30.000đ |
+| **ROAS hòa vốn** | **4** | **6** |
 
-Đây là ví dụ minh họa để bắt đầu lên kế hoạch, không phải tỷ lệ chuẩn. Mỗi ngành hàng và mỗi shop sẽ có tỷ lệ phù hợp khác nhau, nên điều chỉnh theo số liệu thực tế sau từng đợt.
+Giá giảm 10% mà mức hòa vốn tăng từ 4 lên 6. Sản phẩm ngày thường chạy ROAS 5 là có lãi, qua ngày sale vẫn ROAS 5 thì lỗ.
 
-## Những lỗi hay gặp
+Lấy số cho đúng:
 
-- Dồn toàn bộ ngân sách vào ngày sale mà chưa thử trước nên không biết sản phẩm, từ khóa nào ra đơn.
-- Giữ mức chi tối đa mỗi đơn như ngày thường, trong khi giá sau voucher đã thấp hơn nhiều.
-- Hết số dư quảng cáo hoặc hết hàng giữa ngày sale.
-- Tăng giá thầu cho mọi sản phẩm cùng lúc, kể cả sản phẩm ít đơn.
-- Không ghi lại số liệu sau sale nên đợt sau lại bắt đầu từ đầu.
+- **Phí Shopee:** mở một đơn đã hoàn thành của chính sản phẩm đó trong Kênh Người Bán, xem các khoản bị trừ. Phí khác nhau theo ngành hàng và chương trình shop tham gia, nên đừng tính theo trí nhớ.
+- **Các khoản hay quên:** phần voucher và phí vận chuyển shop chịu, quà kèm, hoa hồng tiếp thị liên kết.
+- **Đơn hủy, đơn trả:** doanh số quảng cáo Shopee báo có gồm cả các đơn này. Hủy và trả 10% thì lấy ROAS hòa vốn chia cho 0,9. Mức 6 ở trên thành khoảng 6,7, đây mới là số cần đạt trên báo cáo.
 
-[Checklist 30 mục](/qua-tang.html#shopee) có tab Shopee với nhóm câu hỏi riêng về ngày sale và khuyến mãi, bạn có thể tự chấm trước mỗi đợt.
+Sản phẩm nào có mức cần đạt cao hơn nhiều so với mức đang chạy được thì bớt voucher, hoặc không đẩy quảng cáo sản phẩm đó trong đợt sale.
 
-*Cập nhật 16/10/2026: liệt kê đủ các khoản cần trừ khi tính ROAS hòa vốn, nhấn mạnh chọn khung giờ theo lịch sử của từng shop.*
+## Bước 2: Kiểm hai tính năng tự động
+
+Cả hai nằm trong Kênh Người Bán, Dịch Vụ Hiển Thị Shopee, mục **Giải Pháp Thông Minh Tăng Doanh Số**. Nhiều shop không nhớ mình đang bật hay tắt.
+
+| Tính năng | Khi bật, hệ thống có thể | Nên làm gì |
+|---|---|---|
+| Tối Ưu Giá Thầu Ngày Sale | Hạ ROAS mục tiêu bạn tự đặt tới 30%, tăng ngân sách 20% mỗi lần, tối đa 5 lần trong đợt sale | Hàng lãi mỏng thì cân nhắc tắt trước ngày sale. Chỉ chỉnh được trên máy tính |
+| Tự Động Tăng Ngân Sách | Tăng ngân sách khi quảng cáo chạy tốt | Đặt số lần tăng tối đa, loại sản phẩm lãi mỏng ra (loại được tối đa 10 sản phẩm) |
+
+> Ví dụ minh họa: bạn đặt ROAS mục tiêu 7 vì cần 6,7 mới hòa vốn. Hệ thống hạ 30% thì mục tiêu còn 4,9. Đơn có thể ra nhiều hơn, nhưng đơn từ quảng cáo đang lỗ.
+
+Tắt hay bật tùy shop: đang xả hàng tồn thì có thể chấp nhận, đang cần lãi thì không.
+
+## Bước 3: Chia tiền cho ba giai đoạn
+
+Bảng dưới là ví dụ minh họa với tổng tiền quảng cáo 6.000.000đ cho cả đợt, chạy 3 sản phẩm.
+
+| Giai đoạn | Mỗi ngày | Tổng | Việc chính |
+|---|---|---|---|
+| 7 ngày trước sale | 300.000đ | 2.100.000đ | Cho 3 sản phẩm chạy đủ dữ liệu, loại sản phẩm không ra đơn |
+| Ngày sale chính | 2.700.000đ | 2.700.000đ | Dồn cho sản phẩm đã ra đơn |
+| 3 ngày sau sale | 400.000đ | 1.200.000đ | Giữ sản phẩm còn đơn đều, giảm dần |
+
+Đây là điểm bắt đầu để shop chỉnh theo số của mình, không phải tỷ lệ chuẩn. Có số liệu đợt sale trước thì lấy đúng số đó làm gốc.
+
+### Trước ngày sale
+
+- **Chọn sản phẩm trước ít nhất 7 ngày.** Shopee khuyên nhìn kết quả trong 7 đến 14 ngày. Sản phẩm mới bật quảng cáo sát ngày sale thì chưa đủ dữ liệu để biết nên dồn tiền hay không.
+- **Đếm tồn kho theo từng phân loại.** Tổng còn 200 cái mà size bán nhiều nhất còn 5 thì coi như sắp hết hàng.
+- **Bỏ thử vào giỏ bằng một tài khoản khách.** Giá giảm, voucher shop và combo có thể áp cùng lúc. Xem giá cuối cùng có khớp với giá đã dùng ở bước 1 không.
+- **Hạn chế dồn tiền vào 1 đến 2 ngày ngay trước sale.** Nhiều khách bỏ giỏ rồi chờ đúng ngày mới đặt, nên những ngày này dễ tốn tiền mà ít đơn.
+- **Nạp đủ số dư cho cả đợt.** Đang bật tính năng tự tăng ngân sách thì nạp dư ra, vì tăng 20% năm lần là gấp đôi mức ban đầu hoặc hơn.
+
+### Trong ngày sale
+
+- **Mỗi vài giờ chỉ xem 3 thứ:** số dư quảng cáo, tồn kho, giá đang hiển thị. Sai một trong ba thì sửa ngay.
+- **Đừng chỉnh ROAS theo từng giờ.** Khách bấm buổi sáng có thể tối mới đặt, nên ROAS vài giờ đầu thường thấp hơn thực tế. Shopee khuyên mỗi ngày chỉnh 1 đến 2 lần, mỗi lần không quá 20%, và mỗi sản phẩm có giới hạn 18 lần điều chỉnh một ngày.
+- **Đặt trước số tiền tối đa chấp nhận mất cho từng sản phẩm.** Ví dụ 300.000đ: sản phẩm chạm mức này mà chưa có đơn thì tạm dừng, và để dừng tới hết ngày. Bật tắt liên tục không giúp quảng cáo chạy tốt hơn.
+- **Không cần ép tiêu cho hết ngân sách.** Với chiến dịch đặt ROAS mục tiêu, ngân sách là mức trần. Tiền còn dư nghĩa là hệ thống chưa tìm thêm được khách theo mức ROAS bạn đặt.
+
+### Sau ngày sale
+
+- **Kiểm ROAS mục tiêu và ngân sách của từng sản phẩm** đã về mức ngày thường chưa. Trang chi tiết quảng cáo có Lịch sử Hoạt động, xem được lần nào do hệ thống tự chỉnh.
+- **Đổi lại giá thì đổi lại ROAS.** Hết voucher, mức hòa vốn quay về 4 như ví dụ ở bước 1.
+- **Chờ khoảng 7 ngày rồi mới tính lãi lỗ.** Đơn hủy và đơn trả của đợt sale về sau, tính ngay hôm sau sẽ thấy đẹp hơn thực tế.
+- **Ghi lại 4 con số cho đợt sau:** tiền quảng cáo, số đơn giao thành công, giờ có nhiều đơn nhất, phân loại hết hàng sớm nhất.
+
+## Nhờ AI tính hòa vốn cho cả danh sách sản phẩm
+
+Chép câu lệnh dưới đây, thay bằng số của shop rồi dán vào ChatGPT, Gemini hoặc Claude. Có nhiều sản phẩm thì thêm dòng.
+
+```
+Tôi bán hàng trên Shopee và sắp chạy quảng cáo cho ngày sale. Hãy lập bảng ROAS hòa vốn cho từng sản phẩm dưới đây.
+
+Sản phẩm 1: giá khách trả ngày sale 180.000đ, các loại phí Shopee trừ 36.000đ, giá vốn và đóng gói 114.000đ, tỷ lệ đơn hủy và trả 10%, ROAS đang chạy 7 ngày gần nhất là 5.
+
+Với mỗi sản phẩm, ghi rõ phép tính:
+1. Tiền còn lại mỗi đơn.
+2. ROAS hòa vốn = giá khách trả chia tiền còn lại.
+3. ROAS cần đạt trên báo cáo = ROAS hòa vốn chia cho (1 trừ tỷ lệ hủy và trả).
+Sau đó xếp sản phẩm vào 3 nhóm: nên đẩy ngày sale, chỉ giữ như ngày thường, không nên chạy, kèm lý do một câu. Thiếu số nào thì hỏi tôi, không tự đoán, không tự điền mức phí Shopee.
+```
+
+Để nguyên số ví dụ thì kết quả phải ra 30.000đ, 6 và khoảng 6,7, sản phẩm này rơi vào nhóm không nên chạy ở giá đó. AI ra số khác thì bảo nó tính lại từng bước.
+
+## Soát nhanh trước ngày sale
+
+[Checklist Shopee 30 mục](/qua-tang.html#shopee) có riêng một nhóm cho ngày sale: ROAS theo giá sale, tính năng tự động, tồn kho theo phân loại, giá trong giỏ và số người gói hàng.
+
+## Nguồn tham khảo
+
+- Dịch Vụ Hiển Thị Shopee: [Đặt ROAS và theo dõi kết quả trong chiến dịch Tối đa Doanh thu](https://ads.shopee.vn/learn/faq/398/1824)
+- Dịch Vụ Hiển Thị Shopee: [Tối Ưu Giá Thầu Ngày Sale](https://ads.shopee.vn/news/557)
+- Dịch Vụ Hiển Thị Shopee: [Tự Động Tăng Ngân Sách](https://ads.shopee.vn/learn/faq/119/1897)
+- Dịch Vụ Hiển Thị Shopee: [Giới hạn số lần điều chỉnh trong ngày](https://ads.shopee.vn/learn/faq/398/2163)
+- Dịch Vụ Hiển Thị Shopee: [Cách tính doanh số trong báo cáo quảng cáo](https://ads.shopee.vn/learn/faq/396/2187)
+
+Shopee thay đổi tính năng và phí khá thường xuyên, nên xem lại trong Kênh Người Bán trước mỗi đợt sale.
+
+*Cập nhật 27/12/2026: viết lại theo cách chạy Tối đa Doanh thu hiện nay (đặt ROAS mục tiêu thay cho giá thầu từng từ khóa), thêm bảng tính hòa vốn ngày sale và câu lệnh nhờ AI tính giúp.*

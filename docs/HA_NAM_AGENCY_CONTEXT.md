@@ -49,6 +49,11 @@ Tài liệu cho mọi phiên Claude và người làm web sau này. Repo công k
 | Chế độ repo | Giữ công khai cả 2 repo (web chính và trang giáo trình). Gói GitHub Free không xuất bản web từ repo riêng tư | 13/10/2026 |
 | Số điện thoại | Giữ cả 2 số: 0986 219 360 (Zalo, điện thoại, đang là số chính) và 0356 256 128 (điện thoại). Nam sẽ chuyển dần sang số 0356 256 128 đặt tên HÀ NAM AGENCY | 13/10/2026 |
 | Đầu trang | Trang nào cũng có đủ mục điều hướng, không thu gọn còn mỗi nút Dịch vụ (trừ trang cảm ơn và 404 giữ tối giản) | 13/10/2026 |
+| Pixel | Theo tình huống. Shop đã có Pixel: shop giữ, cấp quyền cho HÀ NAM AGENCY. Shop chưa có: HÀ NAM AGENCY tạo trong tài khoản agency và quản lý khi chạy quảng cáo, lúc ngừng hợp tác bàn giao dữ liệu theo thỏa thuận trong hợp đồng | 27/12/2026 |
+| Tài khoản agency | Giữ ý có kênh hỗ trợ riêng nên có thể được xử lý nhanh hơn tài khoản cá nhân. Viết rõ là khả năng, thời gian và kết quả do Facebook quyết định | 27/12/2026 |
+| Checklist 30 mục | Viết lại cả 60 mục (Facebook, Shopee): mỗi mục mở máy ra kiểm được, có số ví dụ và cách sửa khi chưa đạt. Nam yêu cầu thực tế, không lý thuyết suông | 27/12/2026 |
+| Tác giả bài viết | "Lê Nam, HÀ NAM AGENCY". Không ghi "admin" vì người đọc cần biết ai viết. Mục giới thiệu ở trang dịch vụ vẫn ghi "người sáng lập" | 27/12/2026 |
+| Hướng nội dung | Làm bài Facebook trước, sau đó Shopee, rồi TikTok, Google. Bài phải áp dụng được cho người từng dùng AI: có câu lệnh chép sẵn kèm đáp số để kiểm AI | 27/12/2026 |
 
 ## Cách diễn đạt ưu tiên
 

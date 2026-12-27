@@ -1,10 +1,23 @@
 # Trạng thái triển khai
 
-Cập nhật: 20/12/2026 (nhãn hotline, nội dung báo cáo mẫu, xem `CHANGELOG.md`). Đợt 16/10 (nhánh `claude/xac-nhan-lead-va-noi-dung-2026-10-16`) Nam giao toàn quyền, Claude tự kiểm thử và xuất bản. PR số 3 đã gộp ngày 13/10/2026.
+Cập nhật: 27/12/2026 (làm lại Checklist, tự kiểm tra, bài viết, xem `CHANGELOG.md`). Đợt 16/10 (nhánh `claude/xac-nhan-lead-va-noi-dung-2026-10-16`) Nam giao toàn quyền, Claude tự kiểm thử và xuất bản. PR số 3 đã gộp ngày 13/10/2026.
 
 Ý nghĩa trạng thái: Đã kiểm tra (đã đọc mã, đối chiếu), Đã sửa (đã đổi mã), Đã kiểm thử (đã chạy thử và đạt), Chờ xác nhận (chờ Nam quyết), Chờ quyền truy cập (cần tài khoản Nam), Chưa triển khai.
 
 "Đã kiểm thử" ở đây là kiểm trên máy chủ thử trước khi gộp. Các hạng mục trong bảng "Trên web" đã lên web thật cùng PR số 3.
+
+## Đợt 27/12/2026: làm lại nội dung web
+
+| Hạng mục | Trạng thái | Ghi chú |
+|---|---|---|
+| Checklist 60 mục mới, nút chép việc chưa xong | Đã kiểm thử, xuất bản cùng đợt | Dấu tick cũ trên máy khách không chuyển sang bộ mới |
+| Tự kiểm tra 5 câu mới (Facebook, Shopee) | Đã kiểm thử, xuất bản cùng đợt | Tên sự kiện đo lường giữ nguyên |
+| Pixel theo tình huống, câu tài khoản agency | Đã kiểm thử, xuất bản cùng đợt | |
+| Viết lại 3 bài cũ, thêm bài Tết | Đã kiểm thử, xuất bản cùng đợt | Sau Tết 2027 cần sửa hoặc gỡ bài Tết khỏi khối bài mới |
+| Lịch vận chuyển Tết 2027 trong bài Tết | Chờ thông tin | Đang ước lượng theo lịch GHN Tết 2026, có ghi rõ trong bài |
+| Bài "Quảng cáo ra nhiều tin nhắn" | Chờ xác nhận | Bản nháp ngoài repo, dự kiến 13/01/2027 |
+| Ảnh chia sẻ của Checklist (`og-checklist.jpg`) | Chưa triển khai | Còn chữ "trước khi chạy quảng cáo" |
+| Đo lượt bấm nút chép | Chưa triển khai | Cần thêm trình kích hoạt trong GTM |
 
 ## Trên web (đã xuất bản cùng PR số 3)
 

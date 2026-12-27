@@ -2,7 +2,26 @@
 
 Ghi mới nhất ở trên cùng. Mỗi lần sửa web thêm một mục gồm: ngày, file đã sửa, nội dung trước và sau (tóm tắt), lý do, kết quả kiểm thử, trạng thái và việc còn lại. Chỉ ghi "đã xong" khi đã kiểm thử. Thư mục `docs` không xuất bản lên web (khai báo trong `_config.yml`), nhưng vẫn đọc được trên GitHub vì repo công khai. Trước ngày 13/10/2026 file này nằm ở `_ghi_chu/LICH_SU.md`.
 
-Phiên bản CSS và JS hiện tại: `site.css?v=8`, `site.js?v=8` (biến `asset_v` trong `_config.yml` dùng cho mục Kiến thức).
+Phiên bản CSS và JS hiện tại: `site.css?v=9`, `site.js?v=9` (biến `asset_v` trong `_config.yml` dùng cho mục Kiến thức).
+
+## 2026-12-27: Làm lại Checklist, tự kiểm tra, bài viết; Pixel theo tình huống
+
+Nam đồng ý trong chat ngày 27/12/2026 cho làm lại nội dung web và đăng trong đợt này. Nhánh `claude/cai-tien-web-2026-12`, gộp vào `main` bằng một commit gộp. Muốn quay lại bản cũ thì hoàn tác commit gộp đó (`git revert -m 1 <mã commit gộp>`). Bản trước đợt này: `643dc91`.
+
+- `qua-tang.html`: viết lại cả 60 mục (Facebook 30, Shopee 30). Trước: nhiều mục là lời khuyên chung. Sau: mỗi mục có chỗ xem, con số ví dụ và dòng "Chưa đạt" chỉ cách sửa; đánh số mục; tiêu đề đổi "trước khi chạy" thành "khi chạy quảng cáo". Thêm nút "Chép việc chưa xong" kèm câu lệnh để dán vào ứng dụng AI.
+- `facebook-ads.html`, `shopee-ads.html`: 5 câu tự kiểm tra đổi từ câu hỏi kỹ thuật sang câu về lãi lỗ (mức chi tối đa mỗi đơn hoặc ROAS hòa vốn, đơn hủy và hoàn, tỷ lệ chốt hoặc trang sản phẩm...). Kết quả dẫn thêm sang Checklist.
+- `facebook-ads.html`, `chinh-sach.html`: mục Pixel viết theo tình huống (shop đã có thì shop giữ, chưa có thì HÀ NAM AGENCY tạo và quản lý, chỉ chốt qua tin nhắn thì chưa cần). Câu về tài khoản agency viết rõ nghĩa: có kênh hỗ trợ riêng nên có thể được xử lý nhanh hơn, thời gian và kết quả do Facebook quyết định.
+- `shopee-ads.html`: 12 chỗ còn nói theo cách chạy cũ (giá thầu từng từ khóa) đổi sang ROAS mục tiêu theo sản phẩm, đúng cách chạy Tối đa Doanh thu hiện nay. Từ khóa chỉ còn nhắc với loại quảng cáo vẫn cho chọn từ khóa.
+- `_posts/`: viết lại 3 bài đã đăng (tăng ngân sách, quyền chỉ xem, ngày sale Shopee), giữ nguyên đường dẫn, có dòng cập nhật. Sửa tên trạng thái và các bước theo giao diện Meta hiện tại. Thêm bài mới "Quảng cáo Facebook dịp Tết".
+- `_layouts/bai-viet.html`: tác giả "Lê Nam, HÀ NAM AGENCY"; link Checklist cuối bài theo nền tảng của bài.
+- `assets/site.js`: khóa lưu Checklist mới `hn_checklist_v2_<nền tảng>` (dấu tick cũ không áp sang bộ mục mới), ngưỡng nhận xét 24 và 16 mục, chưa tick mục nào thì hiện "Bắt đầu từ nhóm 1", nút chép việc chưa xong, nút "Chép đoạn này" dưới khối câu lệnh trong bài viết. Không đổi tên sự kiện đo lường, không đổi form, không đổi `consent_version`.
+- `assets/site.css`: kiểu cho các phần mới. Sửa 2 lỗi hiển thị: nút phụ trong ô kết quả tự kiểm tra bị chữ tối trên nền tối; đầu trang mục Kiến thức tràn ngang 5px ở màn hình 360px.
+- `index.html`, `cam-on.html`, `404.html`, menu ở 6 chỗ: chữ mô tả Checklist cho khớp nội dung mới.
+- `?v=9`, `asset_v: 9`; `sitemap.xml` cập nhật ngày sửa.
+- Lý do: Nam nhận xét Checklist và bài viết còn lý thuyết, có mục quá đơn giản; web và giáo trình nói khác nhau về Pixel.
+- Kiểm thử trên máy chủ thử (đo lường và form được ngắt khỏi địa chỉ thật): `jekyll build --safe` bằng Jekyll 3.10 không lỗi; 14 trang x 5 khổ 360, 390, 900, 1280, 1440px không tràn ngang, đủ `alt`, mỗi trang một `h1`, không trùng `id`; 557 link nội bộ không hỏng; tick, lưu sau khi tải lại, đổi tab, nút chép, tự kiểm tra 5 câu (3 mức kết quả), báo lỗi form và chuyển sang trang cảm ơn đều đạt; soát từ cấm bằng máy không còn câu bị chặn (trừ nhắc tên TikTok, vốn là tên dịch vụ).
+- Nguồn đối chiếu: Trung tâm trợ giúp doanh nghiệp của Meta và trung tâm hướng dẫn quảng cáo của Shopee, đọc ngày 27/12/2026. Link ghi cuối từng bài.
+- Việc còn lại: thay lịch vận chuyển Tết trong bài Tết khi GHN, GHTK ra thông báo; ảnh `assets/og-checklist.jpg` còn ghi "trước khi chạy quảng cáo"; bài về tin nhắn đang là bản nháp chờ Nam xem, chưa có trong repo.
 
 ## 2026-12-20: Nhãn hotline và nội dung báo cáo
 
