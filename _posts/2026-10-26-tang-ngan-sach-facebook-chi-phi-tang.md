@@ -1,7 +1,7 @@
 ---
 title: Cách tăng ngân sách quảng cáo Facebook mà vẫn giữ được lợi nhuận
 description: Bốn điểm nên xem khi chi phí mỗi đơn tăng theo ngân sách, cách tính chi phí của phần đơn tăng thêm và năm bước tăng ngân sách quảng cáo Facebook, kèm ví dụ bằng số.
-date: 2026-10-13 08:20:00 +0700
+date: 2026-10-26 08:20:00 +0700
 updated: 2026-12-28
 chu_de: Facebook Ads
 nen_tang: facebook

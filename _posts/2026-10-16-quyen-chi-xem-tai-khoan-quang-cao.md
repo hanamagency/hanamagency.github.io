@@ -1,7 +1,7 @@
 ---
 title: Quyền chỉ xem tài khoản quảng cáo là gì, cấp thế nào cho an toàn
 description: Nhờ người xem giúp tài khoản quảng cáo mà bạn vẫn giữ mật khẩu. Các bước cấp quyền chỉ xem theo Meta, tình huống hay gặp và cách kiểm lại sau khi cấp.
-date: 2026-10-13 08:00:00 +0700
+date: 2026-10-16 08:00:00 +0700
 updated: 2026-12-28
 chu_de: Bảo mật tài khoản
 nen_tang: facebook

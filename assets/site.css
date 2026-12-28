@@ -692,10 +692,37 @@ a.sample-tag { text-decoration: none; }
 .ck-copied { font-weight: 600; color: var(--brand); }
 .ck-copied:empty { display: none; }
 .ck-luu { font-size: 1.1rem; margin-top: 14px; padding-top: 18px; border-top: 1px solid color-mix(in srgb, var(--gold) 45%, var(--line)); }
+.chao { display: grid; gap: 14px; border: 2px solid color-mix(in srgb, var(--zalo) 45%, var(--line)); }
+.chao-mau { background: var(--surface-2); border-radius: var(--r); padding: 12px 14px; font-weight: 500; }
+.in-chan { display: none; }
+/* Bản in, lưu PDF: chữ đen trên nền trắng, vì máy in và PDF mặc định bỏ màu nền. Chân mỗi trang có link và số Zalo */
+@page {
+  margin: 14mm 12mm 18mm;
+  @bottom-left { content: "HÀ NAM AGENCY · hanamagency.github.io"; font: 9pt "Be Vietnam Pro", Arial, sans-serif; color: #222; }
+  @bottom-right { content: "Zalo, điện thoại 0986 219 360 · Trang " counter(page) "/" counter(pages); font: 9pt "Be Vietnam Pro", Arial, sans-serif; color: #222; }
+}
 @media print {
+  :root, :root:not([data-theme="light"]), :root[data-theme="dark"] { --bg: #FFF; --surface: #FFF; --surface-2: #FFF; --ink: #000; --muted: #1F2B2D; --line: #8A9699; --brand: #0B3D44; --band: #FFF; --band-ink: #000; --band-muted: #1F2B2D; --band-line: #8A9699; --gold: #8A6100; color-scheme: light; }
+  body { background: #FFF; color: #000; font-size: 10.5pt; line-height: 1.5; }
   .ck-tabs, .site-header, .mobile-bar, .float-contact, .post-cta, .post-more, .gift, .site-footer, [data-ck-goto] { display: none !important; }
+  .hero, .hero h1, .hero .lead, .hero .eyebrow { background: none; color: #000; }
+  .hero { border-bottom: 2px solid #0B3D44; }
+  .hero .wrap { padding-block: 0 14px; gap: 12px; }
+  .hero h1 { font-size: 24pt; font-weight: 700; }
+  .hero-note { opacity: 1; }
   .hero-note:has([data-ck-goto]) { display: none; }
   .progress { position: static; }
-  .ck-item { break-inside: avoid; }
+  .ck-item { break-inside: avoid; padding: 10px 14px; }
+  .ck-item span { font-size: 10pt; }
+  .ck-item .fix { margin-top: 5px; }
+  .ck-item input { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .ck-item:has(input:checked) { background: none; }
   .ck-item:has(input:checked) .fix { display: block; }
+  .section { padding-block: 24px; }
+  .ck-group { display: block; }
+  .ck-group > * + * { margin-top: 9px; }
+  .ck-group + .ck-group { margin-top: 20px; }
+  .eyebrow, h2, h3 { break-after: avoid; }
+  .in-chan { display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: center; break-inside: avoid; margin: 16px 20px 0; padding-top: 14px; border-top: 2px solid #0B3D44; }
+  .in-chan div { display: grid; gap: 4px; font-size: 10.5pt; }
 }

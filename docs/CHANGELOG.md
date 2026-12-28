@@ -2,7 +2,20 @@
 
 Ghi mới nhất ở trên cùng. Mỗi lần sửa web thêm một mục gồm: ngày, file đã sửa, nội dung trước và sau (tóm tắt), lý do, kết quả kiểm thử, trạng thái và việc còn lại. Chỉ ghi "đã xong" khi đã kiểm thử. Thư mục `docs` không xuất bản lên web (khai báo trong `_config.yml`), nhưng vẫn đọc được trên GitHub vì repo công khai. Trước ngày 13/10/2026 file này nằm ở `_ghi_chu/LICH_SU.md`.
 
-Phiên bản CSS và JS hiện tại: `site.css?v=11`, `site.js?v=11` (biến `asset_v` trong `_config.yml` dùng cho mục Kiến thức).
+Phiên bản CSS và JS hiện tại: `site.css?v=12`, `site.js?v=12` (biến `asset_v` trong `_config.yml` dùng cho mục Kiến thức).
+
+## 2026-12-28 (lượt 5): Checklist, bản in PDF, trang cảm ơn, ngày bài viết, xuất bản
+
+Nam góp ý ngày 28/12/2026 sau khi xem web. Bản trước: `bdc8a46`. Muốn quay lại thì hoàn tác commit gộp (`git revert -m 1 <mã commit gộp>`).
+
+- `qua-tang.html`, Checklist Facebook: mục 11 dùng "mạng di động" thay cho tên thế hệ mạng; mục 30 mới "Lưu lại mẫu quảng cáo bán tốt để dùng tiếp".
+- `qua-tang.html`, Checklist Shopee: mục 14 nói rõ tính năng Tự Động Tăng Ngân Sách làm gì, tìm ở đâu, giữ ngân sách bằng cách nào, bỏ con số giới hạn sản phẩm; mục 15 viết theo "phần đang ra đơn" (sản phẩm, vị trí hoặc từ khóa) để vẫn đúng khi Shopee đổi cách đặt giá thầu; mục 27 mới "Đọc báo cáo tuần bằng 3 con số"; mục 28 mới "Dùng lại điểm mạnh của sản phẩm bán tốt". Nhóm 6 đổi tên thành "Quyền truy cập và kết quả kinh doanh".
+- Bản in và PDF (`assets/site.css`): trước đây trình duyệt bỏ màu nền khi in nên tiêu đề chữ trắng bị mờ. Nay mọi chữ in màu đen hoặc gần đen trên nền trắng, kể cả khi máy để giao diện tối. Chân mỗi trang: bên trái địa chỉ web, bên phải Zalo và số trang (Chrome, Edge). Cuối Checklist có mã QR Zalo và địa chỉ bản mới nhất. Tiêu đề nhóm không nằm lẻ cuối trang. Checklist từ 7 trang còn 6 trang.
+- `cam-on.html`, `assets/site.js`: thêm khung "Nhắn Zalo cho Nam trước" ở đầu trang, có tin mẫu ghi sẵn tên và nền tảng khách chọn, nút "Chép tin mẫu và mở Zalo", cách liên hệ khi sau 1 ngày làm việc chưa thấy tin. Ô cuối trang đổi thành gọi điện.
+- `_posts/`: ngày hiển thị của 4 bài là 16/10, 18/10, 26/10 và 28/12/2026. Đường dẫn bài giữ nguyên. Bài Shopee ngày sale sửa 1 câu về nơi xem quảng cáo có bật tự tăng ngân sách.
+- `?v=12`, `asset_v: 12`.
+- Ngoài repo: Apps Script 2.7 đã soạn và kiểm thử, chờ Nam triển khai (link Google Sheet trong tin báo, nhãn rõ nghĩa, nhắc khách đang chờ, email khớp web).
+- Kiểm thử trên máy chủ thử: `jekyll build --safe` không lỗi; 13 trang x 6 khổ không tràn ngang; 518 link nội bộ không hỏng; 30 ca chức năng cũ, các ca chép và in, 18 ca của trang cảm ơn đều đạt; đọc màu chữ trong 3 file PDF in không nền, có 2 file ở chế độ tối; mã QR trong PDF đọc ra đúng địa chỉ Zalo; không lỗi JavaScript. Chưa thử trên máy in thật và Safari.
 
 ## 2026-12-28 (lượt 4): Hướng dẫn gọi đúng tên nút, con số có kèm cách tính, xuất bản
 

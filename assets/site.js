@@ -954,6 +954,20 @@
     if (hello && name) hello.textContent = 'Cảm ơn ' + name + ', HÀ NAM AGENCY đã nhận thông tin của bạn';
     var mail = root.querySelector('[data-email-note]');
     if (mail) mail.hidden = sGet('hn_lead_email') !== '1';
+    // Tin mẫu để khách nhắn Zalo trước: có tên và nền tảng thì Nam dò ra ngay dòng đăng ký trong Sheet.
+    // Bấm nút: chép tin mẫu, rồi mở khung liên hệ Zalo (initContactLinks)
+    var chao = root.querySelector('[data-chao]');
+    var chaoBtn = root.querySelector('[data-chao-copy]');
+    if (chao && chaoBtn) {
+      var ve = { facebook: ' về quảng cáo Facebook', shopee: ' về quảng cáo Shopee', tiktok: ' về quảng cáo TikTok', google: ' về quảng cáo Google' }[sGet('hn_lead_platform')] || '';
+      chao.textContent = 'Chào Nam, mình ' + (name ? 'là ' + name + ', ' : '') + 'vừa đăng ký trên web HÀ NAM AGENCY' + ve + '. Nam xem giúp mình nhé.';
+      chaoBtn.addEventListener('click', function () {
+        var nut = isTouchPhone() ? 'Mở Zalo nhắn tin' : 'Mở Zalo trên máy tính';
+        function bao(t) { setTimeout(function () { var n = sheet && sheet.querySelector('.cs-toast'); if (n) { n.hidden = false; n.textContent = t; } }, 0); }
+        copyText(chao.textContent).then(function () { bao('Đã chép tin mẫu. Bạn bấm “' + nut + '”, dán vào ô chat rồi gửi.'); },
+          function () { bao('Bạn bấm “' + nut + '” rồi gõ: ' + chao.textContent); });
+      });
+    }
     // Phần chỉ dành cho một nền tảng (data-only="shopee"): ẩn và khóa ô nhập của nền tảng khác.
     // Không rõ nền tảng (khách từ trang chủ) thì dùng phần Facebook như trước.
     var platform = sGet('hn_lead_platform') === 'shopee' ? 'shopee' : 'facebook';
