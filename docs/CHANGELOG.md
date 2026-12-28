@@ -2,7 +2,22 @@
 
 Ghi mới nhất ở trên cùng. Mỗi lần sửa web thêm một mục gồm: ngày, file đã sửa, nội dung trước và sau (tóm tắt), lý do, kết quả kiểm thử, trạng thái và việc còn lại. Chỉ ghi "đã xong" khi đã kiểm thử. Thư mục `docs` không xuất bản lên web (khai báo trong `_config.yml`), nhưng vẫn đọc được trên GitHub vì repo công khai. Trước ngày 13/10/2026 file này nằm ở `_ghi_chu/LICH_SU.md`.
 
-Phiên bản CSS và JS hiện tại: `site.css?v=13`, `site.js?v=13` (biến `asset_v` trong `_config.yml` dùng cho mục Kiến thức).
+Phiên bản CSS và JS hiện tại: `site.css?v=14`, `site.js?v=14` (biến `asset_v` trong `_config.yml` dùng cho mục Kiến thức).
+
+## 2026-12-28 (lượt 9): Viết lại nội dung theo bản đề xuất của Nam, đồng bộ các trang còn lại
+
+Nam gửi bản nội dung đề xuất ngày 28/12/2026 và giao dò tiếp các mục chưa nhắc tới. Bản trước: `7acd606`.
+
+- `index.html`: hai câu dẫn đầu trang, phiếu rà soát, thẻ nền tảng, 4 nguyên tắc, 3 thế mạnh, lĩnh vực, hỏi đáp.
+- `facebook-ads.html`: đầu trang, báo cáo tuần mẫu, 3 giai đoạn, 4 điều chủ shop quan tâm, phạm vi công việc, tài khoản và thanh toán, Pixel, 4 bước, ví dụ kết quả, bảng giá, hỏi đáp.
+- `shopee-ads.html`: đồng bộ cách viết với trang Facebook (câu dẫn, báo cáo mẫu kèm ROAS hòa vốn, quy trình, hỏi đáp). Giá và cách nạp tiền giữ nguyên.
+- `qua-tang.html`: mục 11 Facebook đổi tên thành "Trang khách mở ra hiển thị tốt, đúng với nội dung quảng cáo", chia 4 điểm xem và giải thích vì sao thử bằng mạng di động; mục 14 câu Pixel.
+- `chinh-sach.html`: chuyển trước theo đợt 10 ngày hoặc theo tháng, hoàn trả sau khi hoàn tất đối soát, shop được cấp quyền theo dõi Pixel do agency tạo.
+- 3 bài Kiến thức: sửa câu Pixel, câu tài khoản agency; bỏ dòng ghi ngày cập nhật ở cuối bài.
+- `CLAUDE.md`: quy tắc mới về tài khoản agency (gửi yêu cầu qua các kênh hỗ trợ Meta phù hợp, quyết định cuối cùng thuộc về Meta) và Pixel.
+- `assets/site.css`: danh sách chấm tròn trong mục Checklist; font dự phòng của tiêu đề đổi sang Times New Roman để dấu tiếng Việt không bị tách khi mạng chậm. `?v=14`, `asset_v: 14`.
+- Giữ nguyên: giá, form, đo lường, đường dẫn, cấu trúc trang.
+- Kiểm thử trên máy (bản sao đã ngắt form và đo lường thật): `jekyll build --safe` không lỗi; 13 trang x 6 khổ (360 đến 1440px) và 4 trang chính giao diện tối không tràn ngang, không lỗi JavaScript; 520 link nội bộ không hỏng; menu, tính thử phí, chọn gói, 5 câu tự kiểm tra, form báo thiếu thông tin, Checklist, trang cảm ơn đều đạt; soát từ cấm đạt.
 
 ## 2026-12-28 (lượt 7): Màu cho từng ngành hàng, thời lượng buổi kiểm tra, trang link ngắn
 

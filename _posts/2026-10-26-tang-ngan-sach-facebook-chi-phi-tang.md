@@ -126,5 +126,3 @@ Người xem cùng chỉ cần quyền chỉ xem, mật khẩu vẫn do bạn gi
 - Trung tâm trợ giúp doanh nghiệp của Meta: [Ít nội dung, bão hòa nội dung](https://www.facebook.com/business/help/1346816142327858)
 
 Mức tăng 15% đến 20%, khoảng nghỉ 2 đến 3 ngày và mốc tỷ lệ nhấp giảm 20% là kinh nghiệm thực tế, không lấy từ tài liệu của Meta.
-
-*Cập nhật 28/12/2026: đổi tên bài, viết gọn và dễ đọc hơn. Ngày 27/12/2026: thêm cách tính chi phí của phần đơn tăng thêm, tên trạng thái theo giao diện tiếng Việt hiện tại và câu lệnh nhờ AI tính giúp.*
