@@ -1,7 +1,7 @@
 ---
 title: "Facebook báo 50 đơn, kho đóng 20 gói: đọc hai số thế nào"
 description: Dành cho shop bán qua website, cách tách số đơn Facebook báo thành đơn thật, lượt đếm trùng, đơn hủy và đơn khách tự vào, để tính đúng chi phí mỗi đơn.
-date: 2026-12-29 00:03:00 +0700
+date: 2026-12-29 00:00:09 +0700
 chu_de: Đo lường
 nen_tang: facebook
 tags: [số đơn lệch, Trình quản lý sự kiện, đo lường website]

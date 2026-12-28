@@ -1,7 +1,7 @@
 ---
 title: "Pixel: shop nào nên có và ai nên giữ"
 description: Ba tình huống để biết shop đã cần mã theo dõi Facebook (Pixel) chưa, ai nên giữ khi thuê chạy quảng cáo, và cách đặt thử một đơn để kiểm mã đang đếm đúng.
-date: 2026-12-29 00:01:00 +0700
+date: 2026-12-29 00:00:07 +0700
 chu_de: Đo lường
 nen_tang: facebook
 tags: [Pixel, đo lường website, quyền dữ liệu]

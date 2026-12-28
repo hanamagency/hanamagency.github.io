@@ -1,7 +1,7 @@
 ---
 title: "15 phút mỗi tuần: 3 con số quảng cáo nên xem"
 description: Cài sẵn một bộ cột chỉ có 3 con số trong Trình quản lý quảng cáo, mỗi thứ Hai mở một lần, biết ngay tuần nào để yên và tuần nào nên mở ra xem kỹ.
-date: 2026-12-29 00:07:00 +0700
+date: 2026-12-29 00:00:13 +0700
 chu_de: Kinh nghiệm chủ shop
 nen_tang: facebook
 tags: [theo dõi quảng cáo, Trình quản lý quảng cáo, chủ shop bận rộn]

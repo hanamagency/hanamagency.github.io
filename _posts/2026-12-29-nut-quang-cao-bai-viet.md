@@ -1,7 +1,7 @@
 ---
 title: "Nút Quảng cáo bài viết: dùng khi nào cho hợp"
 description: Cùng 500.000đ, chọn mục tiêu khác nhau sẽ ra kết quả rất khác. Khi nào nên bấm nút Quảng cáo bài viết, khi nào nên tạo trong Trình quản lý quảng cáo.
-date: 2026-12-29 00:02:00 +0700
+date: 2026-12-29 00:00:08 +0700
 chu_de: Facebook Ads
 nen_tang: facebook
 tags: [quảng cáo bài viết, mục tiêu quảng cáo, Fanpage]

@@ -1,7 +1,7 @@
 ---
 title: Đọc báo cáo quảng cáo hằng tuần với 3 phép tính đơn giản
 description: Cách tự kiểm báo cáo quảng cáo Facebook trong khoảng 10 phút, đối chiếu tiền đã nạp, tiền đã chi và số đơn với sổ của shop, kèm một báo cáo mẫu để thử.
-date: 2026-12-29 00:09:00 +0700
+date: 2026-12-29 00:00:15 +0700
 chu_de: Facebook Ads
 nen_tang: facebook
 tags: [báo cáo quảng cáo, chi phí mỗi đơn, đối soát]

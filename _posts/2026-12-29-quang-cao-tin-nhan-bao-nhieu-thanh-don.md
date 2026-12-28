@@ -1,7 +1,7 @@
 ---
 title: "Từ tin nhắn đến đơn hàng: cách nhận ra mẫu quảng cáo bán tốt"
 description: Cách đánh giá tỷ lệ khách nhắn tin thành đơn hàng, mỗi tuần đếm một lần từ sổ đơn và hộp thư có sẵn, để biết mẫu quảng cáo Facebook nào mang về nhiều đơn hơn.
-date: 2026-12-29 00:11:00 +0700
+date: 2026-12-29 00:00:17 +0700
 chu_de: Facebook Ads
 nen_tang: facebook
 tags: [tin nhắn, tỷ lệ chốt đơn, chi phí mỗi đơn]

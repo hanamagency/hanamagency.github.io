@@ -1,7 +1,7 @@
 ---
 title: "Bán nhiều kênh: gộp số quảng cáo về một con số"
 description: Facebook, Shopee, Google mỗi nơi báo một kiểu. Cách lấy tổng tiền thực nhận chia tổng tiền quảng cáo để biết shop có lãi, kèm ví dụ đủ phép tính.
-date: 2026-12-29 00:16:00 +0700
+date: 2026-12-29 00:00:05 +0700
 chu_de: Đo lường
 nen_tang: facebook
 tags: [ROAS, nhiều kênh bán hàng, doanh thu thực nhận]

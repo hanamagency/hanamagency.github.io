@@ -1,7 +1,7 @@
 ---
 title: "Khi tài khoản quảng cáo bị hạn chế: 4 bước trong 24 giờ đầu"
 description: Thứ tự xử lý khi tài khoản quảng cáo Facebook bị hạn chế, từ đọc đúng lý do, sửa quảng cáo, gửi yêu cầu xem xét lại tới giữ nhịp bán hàng trong lúc chờ.
-date: 2026-12-29 00:08:00 +0700
+date: 2026-12-29 00:00:14 +0700
 chu_de: Bảo mật tài khoản
 nen_tang: facebook
 tags: [tài khoản bị hạn chế, chính sách Meta, xem xét lại]

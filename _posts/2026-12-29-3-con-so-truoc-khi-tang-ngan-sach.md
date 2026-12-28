@@ -1,7 +1,7 @@
 ---
 title: 3 con số nên xem trước khi tăng ngân sách quảng cáo
 description: Đơn từ 40 còn 28 trong khi giá tin nhắn vẫn vậy. Cách đặt 2 tuần cạnh nhau, xem 3 con số để biết nên tăng ngân sách hay cải thiện khâu chốt đơn trước.
-date: 2026-12-29 00:10:00 +0700
+date: 2026-12-29 00:00:16 +0700
 chu_de: Facebook Ads
 nen_tang: facebook
 tags: [tăng ngân sách, tỷ lệ chốt đơn, giá tin nhắn]

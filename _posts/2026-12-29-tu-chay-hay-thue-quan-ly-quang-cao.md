@@ -1,7 +1,7 @@
 ---
 title: Tự chạy hay thuê quản lý quảng cáo, tính cả giờ của bạn
 description: Đếm số giờ mỗi tháng dành cho quảng cáo, nhân với giá trị một giờ làm việc rồi so với phí thuê. Có 2 ví dụ, một shop nên tự chạy, một shop nên thuê.
-date: 2026-12-29 00:13:00 +0700
+date: 2026-12-29 00:00:02 +0700
 chu_de: Kinh nghiệm chủ shop
 nen_tang: facebook
 tags: [tự chạy quảng cáo, thuê quản lý quảng cáo, thời gian chủ shop]

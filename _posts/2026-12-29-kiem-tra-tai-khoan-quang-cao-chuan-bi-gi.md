@@ -1,7 +1,7 @@
 ---
 title: "Kiểm tra tài khoản quảng cáo: chuẩn bị gì, nhận được gì"
 description: Chuẩn bị 3 thông tin trong 10 phút trước buổi kiểm tra tài khoản quảng cáo Facebook. Xem mẫu 1 trang nhận xét và cách chọn việc làm tiếp sau buổi này.
-date: 2026-12-29 00:17:00 +0700
+date: 2026-12-29 00:00:06 +0700
 chu_de: Kinh nghiệm chủ shop
 nen_tang: facebook
 tags: [kiểm tra tài khoản quảng cáo, quyền chỉ xem, trang nhận xét]

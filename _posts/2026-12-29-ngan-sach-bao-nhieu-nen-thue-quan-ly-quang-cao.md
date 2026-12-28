@@ -1,7 +1,7 @@
 ---
 title: Ngân sách bao nhiêu thì nên thuê quản lý quảng cáo
 description: Lấy phí dịch vụ chia cho ngân sách quảng cáo là biết chi phí mỗi đơn cần giảm bao nhiêu để hòa phí. Có bảng tính sẵn từ 10 đến 50 triệu mỗi tháng.
-date: 2026-12-29 00:12:00 +0700
+date: 2026-12-29 00:00:01 +0700
 chu_de: Kinh nghiệm chủ shop
 nen_tang: facebook
 tags: [thuê quản lý quảng cáo, phí dịch vụ, ngân sách quảng cáo]

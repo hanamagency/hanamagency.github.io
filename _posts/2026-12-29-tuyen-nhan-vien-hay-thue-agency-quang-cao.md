@@ -1,7 +1,7 @@
 ---
 title: Tuyển nhân viên quảng cáo hay thuê agency, so 5 điểm
 description: So chi phí mỗi tháng, thời gian bắt đầu, phần việc, cách kiểm và bàn giao giữa tuyển nhân viên quảng cáo và thuê agency. Kèm bài thử 10 phút khi phỏng vấn.
-date: 2026-12-29 00:14:00 +0700
+date: 2026-12-29 00:00:03 +0700
 chu_de: Kinh nghiệm chủ shop
 nen_tang: facebook
 tags: [tuyển nhân viên quảng cáo, thuê agency, chi phí nhân sự]

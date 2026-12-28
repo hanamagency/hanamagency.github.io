@@ -1,7 +1,7 @@
 ---
 title: Rà lại quyền quản trị Fanpage của shop trong 10 phút
 description: Cách xem ai đang giữ quyền Fanpage, tài khoản quảng cáo của shop, nên giữ ai, gỡ ai trong 4 tình huống thường gặp, và việc nên làm trước khi bấm gỡ.
-date: 2026-12-29 00:05:00 +0700
+date: 2026-12-29 00:00:11 +0700
 chu_de: Bảo mật tài khoản
 nen_tang: facebook
 tags: [quyền quản trị Fanpage, Meta Business Suite, xác thực 2 lớp]

@@ -1,7 +1,7 @@
 ---
 title: Khi nào nên chỉnh quảng cáo, khi nào nên để yên
 description: Bảng việc nào làm nhóm quảng cáo Facebook học lại từ đầu, cách hẹn xem lại vào ngày thứ 7 và mức chi phí cụ thể để quyết định chỉnh hay để yên.
-date: 2026-12-29 00:06:00 +0700
+date: 2026-12-29 00:00:12 +0700
 chu_de: Facebook Ads
 nen_tang: facebook
 tags: [chỉnh quảng cáo, giai đoạn máy học, chi phí mỗi đơn]

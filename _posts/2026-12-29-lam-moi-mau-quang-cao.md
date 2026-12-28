@@ -1,7 +1,7 @@
 ---
 title: "Làm mới mẫu quảng cáo từng bán tốt: bắt đầu từ đâu"
 description: Giữ lại ý đã bán được hàng, đổi người nói, bối cảnh hoặc dạng ảnh, video. Kèm cách nhận ra lúc nào nên làm mới mẫu và câu lệnh AI lấy ý từ lời khen của khách.
-date: 2026-12-29 00:04:00 +0700
+date: 2026-12-29 00:00:10 +0700
 chu_de: Facebook Ads
 nen_tang: facebook
 tags: [mẫu quảng cáo, tỷ lệ bấm, làm mới nội dung]

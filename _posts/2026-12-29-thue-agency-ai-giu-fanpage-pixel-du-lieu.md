@@ -1,7 +1,7 @@
 ---
 title: "Thuê agency: Fanpage, Pixel, dữ liệu khách do ai giữ"
 description: Bảng 7 thứ của shop khi thuê agency chạy quảng cáo, phần nào shop giữ, phần nào agency giữ. Kèm tin nhắn 6 câu hỏi để chép gửi trước khi ký hợp đồng.
-date: 2026-12-29 00:15:00 +0700
+date: 2026-12-29 00:00:04 +0700
 chu_de: Bảo mật tài khoản
 nen_tang: facebook
 tags: [thuê agency, quyền Fanpage, Pixel, dữ liệu khách hàng]
