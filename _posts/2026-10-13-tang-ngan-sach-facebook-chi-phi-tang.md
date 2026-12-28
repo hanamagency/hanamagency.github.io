@@ -95,7 +95,7 @@ Ghi vào ghi chú điện thoại trước khi bấm tăng, ví dụ: "Thứ Hai
 
 ## Nhờ AI tính giúp trong 1 phút
 
-Chép câu lệnh dưới đây, thay bằng số của shop rồi dán vào ChatGPT, Gemini hoặc Claude.
+Bấm nút **"Chép đoạn này"** ngay dưới khung, dán vào ChatGPT, Gemini hoặc Claude, rồi thay các con số bằng số của shop trước khi gửi.
 
 ```
 Tôi bán hàng bằng quảng cáo Facebook và đang tăng ngân sách. Số của shop:

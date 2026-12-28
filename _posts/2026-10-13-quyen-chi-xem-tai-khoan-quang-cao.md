@@ -29,7 +29,7 @@ Người xem thấy được mẫu quảng cáo, đối tượng đang nhắm v�
 
 ## Trước khi cấp: hỏi bên kia 3 thứ
 
-Chép tin nhắn này gửi cho bên sẽ xem tài khoản:
+Bấm nút **"Chép đoạn này"** ngay dưới khung, rồi gửi tin nhắn cho bên sẽ xem tài khoản:
 
 ```
 Shop sẽ cấp quyền chỉ xem tài khoản quảng cáo. Nhờ bạn gửi giúp:

@@ -91,7 +91,7 @@ Có một trường hợp nên giữ nguyên ngân sách: sản phẩm không g�
 
 ## Nhờ AI lập lịch theo số của shop
 
-Chép câu lệnh dưới đây, sửa các con số thành số của shop rồi dán vào ChatGPT, Gemini hoặc Claude.
+Bấm nút **"Chép đoạn này"** ngay dưới khung, dán vào ChatGPT, Gemini hoặc Claude, rồi thay các con số bằng số của shop trước khi gửi.
 
 ```
 Tôi bán hàng bằng quảng cáo Facebook, giao hàng qua đơn vị vận chuyển. Hãy lập lịch ngân sách quảng cáo từ hôm nay tới ngày 15/02/2027. Mùng 1 Tết là 06/02/2027.

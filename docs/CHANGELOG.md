@@ -2,7 +2,20 @@
 
 Ghi mới nhất ở trên cùng. Mỗi lần sửa web thêm một mục gồm: ngày, file đã sửa, nội dung trước và sau (tóm tắt), lý do, kết quả kiểm thử, trạng thái và việc còn lại. Chỉ ghi "đã xong" khi đã kiểm thử. Thư mục `docs` không xuất bản lên web (khai báo trong `_config.yml`), nhưng vẫn đọc được trên GitHub vì repo công khai. Trước ngày 13/10/2026 file này nằm ở `_ghi_chu/LICH_SU.md`.
 
-Phiên bản CSS và JS hiện tại: `site.css?v=10`, `site.js?v=10` (biến `asset_v` trong `_config.yml` dùng cho mục Kiến thức).
+Phiên bản CSS và JS hiện tại: `site.css?v=11`, `site.js?v=11` (biến `asset_v` trong `_config.yml` dùng cho mục Kiến thức).
+
+## 2026-12-28 (lượt 4): Hướng dẫn gọi đúng tên nút, con số có kèm cách tính, xuất bản
+
+Nam góp ý ngày 28/12/2026: đoạn "Bấm nút dưới đây để chép..." ở cuối Checklist chưa rõ nút nào, yêu cầu dò các chỗ tương tự, sửa và đăng luôn. Bản trước: `8815e32`. Muốn quay lại thì hoàn tác commit gộp (`git revert -m 1 <mã commit gộp>`).
+
+- `qua-tang.html`, phần "Lên kế hoạch cho các mục còn lại" (cả 2 tab): chia 3 bước, mỗi nút nằm ngay dưới câu nhắc tới nó. Nút ghi số mục sẽ chép, ví dụ "Chép danh sách việc cần làm (28 mục)". Thêm nút mở ChatGPT, Gemini, Claude và cách dán trên điện thoại. Đầu trang có link tới phần này.
+- Đoạn chép sang AI có thêm dòng "Cách xem" của từng mục, để AI biết mở chỗ nào.
+- Câu "dùng chức năng In của trình duyệt" đổi thành nút "In hoặc lưu PDF". Bản in chỉ có 30 mục và dấu tick, bỏ menu, chân trang, khung đăng ký. Trong trình duyệt của Facebook, Zalo thì báo mở bằng Chrome hoặc Safari.
+- 26 mục Checklist viết rõ hơn: số ví dụ có phép tính (mục 2 Facebook: 96.000đ từ đâu ra), ROAS được giải thích ở lần nhắc đầu, đường vào từng chỗ ghi đủ "Vào ..., mở ..., tìm ...", bỏ cụm "một bước", "sản phẩm đó", "phần này" khi chưa rõ là gì.
+- Trang Facebook, Shopee: câu dẫn 3 thẻ giai đoạn chỉ rõ bấm vào đâu; kết quả tự kiểm tra ghi "câu bạn chọn “Có”" và báo còn mấy câu; "thanh trượt" thay cho "thanh kéo"; phần nhận Checklist nói rõ điền email ở form.
+- 4 bài Kiến thức: gọi đúng tên nút "Chép đoạn này" và nói rõ sau khi chép thì làm gì.
+- Trang chủ, cảm ơn, 404 và câu báo lỗi khi gửi form: gọi đúng tên nút.
+- Kiểm thử trên máy chủ thử: `jekyll build --safe` không lỗi; 13 trang x 6 khổ không tràn ngang, không nút gãy; 516 link nội bộ không hỏng; 30 ca chức năng cũ và các ca mới (số mục trên nút, nội dung chép, bị chặn chép, tick đủ 30, link cuối trang, nút in, bản PDF 7 trang, chế độ tối) đều đạt; không lỗi JavaScript. Chưa thử dán thật vào từng ứng dụng AI.
 
 ## 2026-12-28 (lượt 3): Dò lại toàn web, đồng bộ câu chữ, làm lại 2 ảnh chia sẻ, xuất bản
 
