@@ -4,17 +4,18 @@ Ghi mới nhất ở trên cùng. Mỗi lần sửa web thêm một mục gồm:
 
 Phiên bản CSS và JS hiện tại: `site.css?v=15`, `site.js?v=15` (biến `asset_v` trong `_config.yml` dùng cho mục Kiến thức).
 
-## 2026-12-29 (lượt 10): 11 bài Kiến thức về quảng cáo Facebook, hình minh họa, bài liên quan
+## 2026-12-29 (lượt 10): 17 bài Kiến thức về quảng cáo Facebook, hình minh họa, bài liên quan
 
 Nam giao viết và đồng ý đăng luôn trong chat tối 28/12/2026. Bản trước: `a0008a8`.
 
-- 11 bài mới trong `_posts`: báo cáo tuần, tài khoản bị hạn chế, 3 con số trước khi tăng ngân sách, 15 phút mỗi tuần, rà quyền Fanpage, khi nào nên chỉnh, Facebook lệch số kho, nút Quảng cáo bài viết, làm mới mẫu, Pixel, từ tin nhắn đến đơn hàng.
+- 17 bài mới trong `_posts`. Đợt 1, 11 bài: báo cáo tuần, tài khoản bị hạn chế, 3 con số trước khi tăng ngân sách, 15 phút mỗi tuần, rà quyền Fanpage, khi nào nên chỉnh, Facebook lệch số kho, nút Quảng cáo bài viết, làm mới mẫu, Pixel, từ tin nhắn đến đơn hàng. Đợt 2, 6 bài: ngân sách bao nhiêu nên thuê, tự chạy hay thuê, tuyển nhân viên hay thuê agency, ai giữ Fanpage và Pixel, gộp số nhiều kênh, chuẩn bị cho buổi kiểm tra.
+- Phí trong 2 bài so sánh lấy đúng bảng giá ở `facebook-ads.html`. Đổi giá thì sửa cả `ngan-sach-bao-nhieu-nen-thue-quan-ly-quang-cao` và `tuyen-nhan-vien-hay-thue-agency-quang-cao`, kèm hình.
 - `assets/kien-thuc/`: mỗi bài 1 hình minh họa `<slug>.webp` (1080x810) và 1 ảnh chia sẻ `og-<slug>.jpg` (1200x630). Hình tự làm, không dùng logo hay giao diện của nền tảng.
 - `_layouts/bai-viet.html`: thêm `lien_quan: [slug-1, slug-2, slug-3]` ở đầu bài để chọn bài liên quan; hình trong `assets/kien-thuc/` tự có kích thước và tải chậm.
 - `kien-thuc/index.html`, `index.html`: thêm `ghim: true` để giữ một bài đứng đầu danh sách. Đang ghim bài Tết 2027, sau Tết bỏ dòng này.
 - `assets/site.css`: khung hình trong bài. `?v=15`, `asset_v: 15`.
 - Giữ nguyên: giá, form, đo lường, đường dẫn, nội dung các trang dịch vụ.
-- Kiểm thử trên máy: `jekyll build --safe` không lỗi; 11 bài và trang mục lục ở 360, 390, 1280px không tràn ngang, hình hiện đủ; phép tính trong bài tính lại khớp; link nội bộ không hỏng; soát từ cấm đạt.
+- Kiểm thử trên máy: `jekyll build --safe` không lỗi; 17 bài và trang mục lục ở 360, 390, 1280px không tràn ngang, hình hiện đủ; phép tính trong bài tính lại khớp; link nội bộ không hỏng; soát từ cấm đạt.
 
 ## 2026-12-28 (lượt 9): Viết lại nội dung theo bản đề xuất của Nam, đồng bộ các trang còn lại
 

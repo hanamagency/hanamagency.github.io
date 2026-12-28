@@ -1,16 +1,16 @@
 # Trạng thái triển khai
 
-Cập nhật: 29/12/2026, lượt 10 (11 bài Kiến thức về quảng cáo Facebook, xem `CHANGELOG.md`). Đợt 16/10 (nhánh `claude/xac-nhan-lead-va-noi-dung-2026-10-16`) Nam giao toàn quyền, Claude tự kiểm thử và xuất bản. PR số 3 đã gộp ngày 13/10/2026.
+Cập nhật: 29/12/2026, lượt 10 (17 bài Kiến thức về quảng cáo Facebook, xem `CHANGELOG.md`). Đợt 16/10 (nhánh `claude/xac-nhan-lead-va-noi-dung-2026-10-16`) Nam giao toàn quyền, Claude tự kiểm thử và xuất bản. PR số 3 đã gộp ngày 13/10/2026.
 
 Ý nghĩa trạng thái: Đã kiểm tra (đã đọc mã, đối chiếu), Đã sửa (đã đổi mã), Đã kiểm thử (đã chạy thử và đạt), Chờ xác nhận (chờ Nam quyết), Chờ quyền truy cập (cần tài khoản Nam), Chưa triển khai.
 
 "Đã kiểm thử" ở đây là kiểm trên máy chủ thử trước khi gộp. Các hạng mục trong bảng "Trên web" đã lên web thật cùng PR số 3.
 
-## Đợt 29/12/2026, lượt 10: 11 bài Kiến thức về quảng cáo Facebook
+## Đợt 29/12/2026, lượt 10: 17 bài Kiến thức về quảng cáo Facebook
 
 | Hạng mục | Trạng thái | Ghi chú |
 |---|---|---|
-| 11 bài mới, 11 hình minh họa, 11 ảnh chia sẻ | Đã kiểm thử, đã xuất bản | Nam giao viết và đăng trong chat 28/12/2026 |
+| 17 bài mới, 17 hình minh họa, 17 ảnh chia sẻ | Đã kiểm thử, đã xuất bản | Nam giao viết và đăng trong chat 28/12/2026 |
 | Bài liên quan (`lien_quan`), ghim bài (`ghim`) | Đã kiểm thử, đã xuất bản | Sau Tết 2027 bỏ `ghim: true` ở bài Tết |
 
 ## Đợt 28/12/2026, lượt 9: nội dung theo bản đề xuất của Nam
