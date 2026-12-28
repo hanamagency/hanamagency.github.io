@@ -409,6 +409,9 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .ck-item:has(input:checked) .fix { display: none; }
 .ck-item a { color: var(--brand); }
 .hero-note { font-size: 0.92rem; opacity: 0.85; margin-top: 10px; }
+.hero-note + .hero-note { margin-top: -8px; }
+.hero-note:has(a) { opacity: 1; }
+.hero-note a { color: var(--gold); font-weight: 600; text-underline-offset: 3px; }
 .ck-item:has(input:checked) { border-color: var(--brand); background: color-mix(in srgb, var(--brand-soft) 50%, var(--surface)); }
 
 /* Trang cảm ơn, chính sách */
@@ -679,4 +682,20 @@ a.sample-tag { text-decoration: none; }
 .post-card:hover b { color: var(--brand); }
 .post-card:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
 .post-date { font-size: 0.85rem; color: var(--muted); }
-@media print { .ck-tabs, .site-header, .mobile-bar, .float-contact, .post-cta, .post-more { display: none !important; } .progress { position: static; } }
+/* Checklist: 3 bước chép danh sách việc cần làm sang AI */
+.gift { scroll-margin-top: calc(200px + env(safe-area-inset-top, 0px)); }
+.ck-steps { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 18px; counter-reset: buoc; }
+.ck-steps li { counter-increment: buoc; position: relative; display: grid; gap: 10px; justify-items: start; padding-left: 42px; min-width: 0; }
+.ck-steps li::before { content: counter(buoc); position: absolute; left: 0; top: 0; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--brand); color: var(--brand-ink); font-weight: 700; font-size: 0.95rem; }
+@media (max-width: 480px) { .ck-steps [data-ck-copy] { margin-left: -42px; width: calc(100% + 42px); } }
+.ck-ai { display: flex; flex-wrap: wrap; gap: 8px; }
+.ck-copied { font-weight: 600; color: var(--brand); }
+.ck-copied:empty { display: none; }
+.ck-luu { font-size: 1.1rem; margin-top: 14px; padding-top: 18px; border-top: 1px solid color-mix(in srgb, var(--gold) 45%, var(--line)); }
+@media print {
+  .ck-tabs, .site-header, .mobile-bar, .float-contact, .post-cta, .post-more, .gift, .site-footer, [data-ck-goto] { display: none !important; }
+  .hero-note:has([data-ck-goto]) { display: none; }
+  .progress { position: static; }
+  .ck-item { break-inside: avoid; }
+  .ck-item:has(input:checked) .fix { display: block; }
+}

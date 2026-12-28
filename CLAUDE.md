@@ -59,6 +59,8 @@ Cách trả lời Nam: tiếng Việt, không dùng ký tự markdown (dấu sao
 - Biến màu ở đầu `assets/site.css`, có chế độ tối. `[hidden] { display: none !important; }` áp toàn web: muốn phần tử có `hidden` vẫn hiện ở một cỡ màn hình thì dùng `!important` trong media query.
 - Màu nút theo nền tảng (Nam chốt 28/12/2026): nút dẫn tới nội dung Facebook dùng `btn-fb` (#0866FF), Shopee dùng `btn-shopee` (#D73211), Zalo dùng `btn-zalo`. Nút phụ `btn-ghost` lấy màu chữ và viền theo `body[data-platform]` qua biến `--nut-phu`; trang chung dùng xanh cổ vịt. Mỗi khung chỉ một nút nổi nhất. Chữ trên nút giữ tương phản từ 4,5 trở lên ở cả chế độ sáng và tối.
 - Menu "Dịch vụ" (`.nav-drop`, mỗi mục có `data-menu`) chép tay ở 5 trang .html và ở `_includes/dau-trang.html`. Sửa menu thì sửa đủ 6 chỗ.
+- Câu hướng dẫn phải gọi đúng tên nút trong ngoặc kép và nói nút nằm ở đâu, ví dụ: Bấm nút “Chép danh sách việc cần làm” ngay dưới dòng này. Không viết "bấm nút dưới đây", "nút bên dưới" mà thiếu tên nút. Đổi chữ trên nút thì sửa luôn câu nhắc tới nút đó. Nhiều thao tác thì chia bước, nút đặt ngay trong bước của nó (Nam chốt 28/12/2026).
+- Con số ví dụ phải kèm phép tính hoặc nói lấy từ mục nào. Từ viết tắt như ROAS giải thích ở lần nhắc đầu của trang.
 - Nút liên hệ nổi do `site.js` tạo, chỉ hiện sau khi cuộn xuống 480px. Thêm `data-no-float` vào `<body>` để tắt ở một trang.
 - Sửa `site.css` hoặc `site.js` thì tăng `?v=` ở mọi trang .html và `asset_v` trong `_config.yml`, trừ khi số hiện tại chưa từng được xuất bản.
 - Ảnh chia sẻ `og-*.jpg` (1200 x 630) có chữ: đổi tiêu đề trang thì làm lại ảnh và sửa `og:image:alt`.

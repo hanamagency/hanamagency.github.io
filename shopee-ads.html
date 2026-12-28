@@ -34,7 +34,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16.png">
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<link rel="stylesheet" href="assets/site.css?v=10">
+<link rel="stylesheet" href="assets/site.css?v=11">
 </head>
 <body data-platform="shopee">
 <!-- Google Tag Manager (noscript) -->
@@ -132,7 +132,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="section-head">
         <p class="eyebrow">Bắt đầu từ đâu</p>
         <h2 id="stage-title">Bạn đang ở giai đoạn nào?</h2>
-        <p class="lead">Chọn đúng tình huống của bạn để đọc phần liên quan trước.</p>
+        <p class="lead">Chọn thẻ giống shop của bạn nhất, rồi bấm dòng có mũi tên ở cuối thẻ để tới phần dành cho bạn.</p>
       </div>
       <div class="stages">
         <article class="stage">
@@ -208,7 +208,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <li class="q" data-q>
             <span class="term">Đơn hủy, đơn trả</span>
             <h3>Khi xem ROAS, bạn đã tính cả đơn hủy và đơn trả hàng chưa?</h3>
-            <p>Doanh số quảng cáo Shopee báo có gồm các đơn này. Hủy và trả 10% thì ROAS 5 trên báo cáo tương đương khoảng 4,5 thực nhận.</p>
+            <p>Doanh số trong báo cáo quảng cáo Shopee gồm cả đơn hủy, đơn trả. Hai loại này chiếm 10% thì ROAS 5 trên báo cáo tương đương khoảng 4,5 thực nhận.</p>
             <div class="choices" role="radiogroup" aria-label="Câu 2">
               <label class="choice"><input type="radio" name="q2" value="yes"><span>Có</span></label>
               <label class="choice"><input type="radio" name="q2" value="no"><span>Chưa</span></label>
@@ -248,9 +248,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </ol>
         <aside class="quiz-result" aria-live="polite">
           <p class="eyebrow" style="color:var(--gold)">Kết quả của bạn</p>
-          <p class="score"><span data-quiz-score>0</span>/5<small>câu trả lời được</small></p>
+          <p class="score"><span data-quiz-score>0</span>/5<small>câu bạn chọn “Có”</small></p>
           <div class="meter" aria-hidden="true"><i data-quiz-meter></i></div>
-          <p data-quiz-text>Trả lời đủ 5 câu để xem kết quả.</p>
+          <p data-quiz-text>Chọn Có, Chưa hoặc Không rõ ở cả 5 câu để xem kết quả.</p>
           <p data-quiz-unsure hidden></p>
           <a class="btn btn-cta" href="#dang-ky" data-need="kiem-tra-tai-khoan">Đăng ký kiểm tra miễn phí</a>
           <a class="btn btn-ghost" href="qua-tang.html#shopee">Xem cách tính trong Checklist</a>
@@ -539,7 +539,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <h3 class="calc-title">Tính thử phí theo ngân sách của bạn</h3>
           <label for="calc-amount">Nhập số tiền quảng cáo mỗi tháng</label>
           <div class="amount"><input id="calc-amount" type="text" inputmode="numeric" autocomplete="off" enterkeyhint="done" placeholder="Ví dụ 15.000.000" value="15.000.000" data-calc-amount aria-describedby="calc-daily"><span>đ/tháng</span></div>
-          <p class="range-label" aria-hidden="true">Hoặc kéo để chọn nhanh</p>
+          <p class="range-label" aria-hidden="true">Hoặc kéo thanh trượt bên dưới</p>
           <input id="calc-budget" type="range" min="5" max="200" step="1" value="15" aria-label="Kéo để chọn ngân sách quảng cáo mỗi tháng" aria-describedby="calc-daily">
           <p class="range-ends"><span>5 triệu</span><span>200 triệu</span></p>
           <p id="calc-daily" data-out="daily">khoảng 500.000đ mỗi ngày</p>
@@ -553,7 +553,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <div class="row total"><dt>Tổng chi mỗi tháng</dt><dd data-out="total">17.000.000đ</dd></div>
           </dl>
           <p>Tổng chi mỗi tháng = ngân sách quảng cáo bạn nạp vào Shopee + phí dịch vụ. Phí dịch vụ tính theo gói ứng với ngân sách quảng cáo mỗi tháng: đến 20 triệu phí 2 triệu; trên 20 đến 80 triệu phí 12% ngân sách; trên 80 triệu phí 10%, tối thiểu 9,6 triệu. Vượt mốc của một gói thì phí chuyển sang công thức của gói tiếp theo, ví dụ ngân sách 20 triệu phí 2 triệu, ngân sách 21 triệu phí 2,52 triệu.</p>
-          <p>Thanh kéo chọn nhanh theo bước 1 triệu, phí luôn tính đúng theo số bạn nhập. Trên 200 triệu/tháng: phí 10%, nhắn Zalo để nhận báo giá chi tiết. Báo giá chính thức gửi bằng văn bản trước khi bắt đầu.</p>
+          <p>Mỗi nấc trên thanh trượt là 1 triệu. Cần số khác, bạn gõ thẳng vào ô phía trên, phí tính đúng theo số đó. Trên 200 triệu/tháng: phí 10%, nhắn Zalo để nhận báo giá chi tiết. Báo giá chính thức gửi bằng văn bản trước khi bắt đầu.</p>
         </div>
       </div>
 
@@ -685,7 +685,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <p class="lead">Điền khoảng 1 phút. Trong giờ làm việc, Nam nhắn Zalo cho bạn từ số 0986&nbsp;219&nbsp;360 để hẹn giờ.</p>
         <ul class="gets">
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>Buổi kiểm tra quảng cáo Shopee, khoảng 20&nbsp;phút</b><span>Xem cùng bạn qua TeamViewer hoặc gọi video Zalo chia sẻ màn hình, bạn giữ mật khẩu, shop giữ nguyên mọi cài đặt. Bạn nhận 1 trang nhận xét: sản phẩm đang chạy tốt, phần nên ưu tiên cải thiện.</span></div></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>Checklist Shopee 30 mục</b><span>Mỗi mục ghi rõ xem ở đâu, con số nào là ổn và gợi ý để làm tốt hơn. Gửi qua email nếu bạn điền, hoặc <a href="qua-tang.html#shopee">mở ngay tại đây</a>.</span></div></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>Checklist Shopee 30 mục</b><span>Mỗi mục ghi rõ xem ở đâu, con số nào là ổn và gợi ý để làm tốt hơn. Điền email trong form để nhận bản gửi qua email, hoặc <a href="qua-tang.html#shopee">mở Checklist ngay tại đây</a>.</span></div></li>
         </ul>
         <dl class="contact-lines">
           <div><dt>Zalo, điện thoại</dt><dd><a href="tel:+84986219360">0986&nbsp;219&nbsp;360</a></dd></div>
@@ -816,6 +816,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <a class="btn btn-cta" href="#dang-ky" data-need="kiem-tra-tai-khoan">Đăng ký</a>
 </nav>
 
-<script src="assets/site.js?v=10" defer></script>
+<script src="assets/site.js?v=11" defer></script>
 </body>
 </html>

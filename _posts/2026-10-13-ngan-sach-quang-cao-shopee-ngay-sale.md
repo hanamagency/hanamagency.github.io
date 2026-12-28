@@ -33,7 +33,7 @@ Lấy số cho đúng:
 
 - **Phí Shopee:** mở một đơn đã hoàn thành của chính sản phẩm đó trong Kênh Người Bán, xem các khoản bị trừ. Phí khác nhau theo ngành hàng và chương trình shop tham gia, nên lấy từ đơn thật là sát nhất.
 - **Các khoản nên tính thêm:** phần voucher và phí vận chuyển shop chịu, quà kèm, hoa hồng tiếp thị liên kết.
-- **Đơn hủy, đơn trả:** doanh số quảng cáo Shopee báo có gồm cả các đơn này. Hủy và trả 10% thì lấy ROAS hòa vốn chia cho 0,9. Mức 6 ở trên thành khoảng 6,7, đây mới là số cần đạt trên báo cáo.
+- **Đơn hủy, đơn trả:** doanh số trong báo cáo quảng cáo Shopee gồm cả các đơn này. Hủy và trả 10% thì lấy ROAS hòa vốn chia cho 0,9. Mức 6 ở trên thành khoảng 6,7, đây mới là số cần đạt trên báo cáo.
 
 Sản phẩm đang chạy cao hơn mức cần đạt là lựa chọn tốt cho ngày sale. Sản phẩm chưa tới mức này thì giảm bớt voucher rồi tính lại, hoặc để dành cho đợt sau.
 
@@ -86,7 +86,7 @@ Shop dùng bảng này làm điểm bắt đầu rồi chỉnh theo số của m
 
 ## Nhờ AI tính hòa vốn cho cả danh sách sản phẩm
 
-Chép câu lệnh dưới đây, thay bằng số của shop rồi dán vào ChatGPT, Gemini hoặc Claude. Có nhiều sản phẩm thì thêm dòng.
+Bấm nút **"Chép đoạn này"** ngay dưới khung, dán vào ChatGPT, Gemini hoặc Claude, rồi thay các con số bằng số của shop trước khi gửi. Có nhiều sản phẩm thì thêm dòng.
 
 ```
 Tôi bán hàng trên Shopee và sắp chạy quảng cáo cho ngày sale. Hãy lập bảng ROAS hòa vốn cho từng sản phẩm dưới đây.

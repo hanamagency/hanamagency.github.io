@@ -427,7 +427,7 @@
         if (res.status !== 'saved') {
           button.disabled = false;
           button.textContent = 'Gửi thêm thông tin';
-          if (status) { status.hidden = false; status.setAttribute('data-kind', 'error'); status.textContent = res.status === 'unknown' ? 'Chưa xác nhận được do mạng chập chờn, bạn bấm gửi lại nhé.' : 'Chưa lưu được phần bổ sung. Bạn thử lại, hoặc nhắn Zalo ' + CONFIG.ZALO_DISPLAY + '.'; }
+          if (status) { status.hidden = false; status.setAttribute('data-kind', 'error'); status.textContent = res.status === 'unknown' ? 'Chưa xác nhận được do mạng chập chờn, bạn bấm nút “Gửi thêm thông tin” lần nữa nhé.' : 'Chưa lưu được phần bổ sung. Bạn bấm nút “Gửi thêm thông tin” lần nữa, hoặc nhắn Zalo ' + CONFIG.ZALO_DISPLAY + '.'; }
           return;
         }
         dl({ event: 'lead_details_submit', form_id: sGet('hn_form_id') || '', lead_need: data.need || '', lead_budget: data.budget || '', lead_source: data.lead_source || '' });
@@ -438,7 +438,7 @@
       }).catch(function () {
         button.disabled = false;
         button.textContent = 'Gửi thêm thông tin';
-        if (status) { status.hidden = false; status.setAttribute('data-kind', 'error'); status.textContent = 'Chưa gửi được do lỗi mạng, bạn thử lại nhé.'; }
+        if (status) { status.hidden = false; status.setAttribute('data-kind', 'error'); status.textContent = 'Chưa gửi được do lỗi mạng, bạn bấm nút “Gửi thêm thông tin” lần nữa nhé.'; }
       });
     });
   }
@@ -755,7 +755,7 @@
       scoreEl.textContent = yes;
       meter.style.width = Math.round(yes / total * 100) + '%';
       if (answered < total) {
-        text.textContent = 'Đã trả lời ' + answered + '/' + total + ' câu. Trả lời đủ là xem được kết quả.';
+        text.textContent = 'Đã trả lời ' + answered + '/' + total + ' câu, còn ' + (total - answered) + ' câu nữa là có kết quả.';
       } else if (yes === total) {
         text.textContent = say('full', 'Shop đã có đủ con số để tăng ngân sách từng bước.', missing);
       } else if (yes >= 3) {
@@ -794,6 +794,9 @@
       var state = {};
       boxes.forEach(function (b) { if (b.checked) state[b.id] = 1; });
       if (fromUser) lSet(key, JSON.stringify(state));
+      var copyLabel = root.querySelector('[data-ck-copy-label]');
+      if (copyLabel) copyLabel.textContent = 'Chép danh sách việc cần làm' + (done < boxes.length ? ' (' + (boxes.length - done) + ' mục)' : '');
+      if (fromUser) { var copied = root.querySelector('[data-ck-copied]'); if (copied) copied.textContent = ''; }
       if (root.hidden) return; // thanh tiến độ chỉ theo tab đang mở
       var p = boxes.length ? Math.round(done / boxes.length * 100) : 0;
       if (bar) bar.style.width = p + '%';
@@ -820,14 +823,15 @@
       boxes.forEach(function (b, i) {
         if (b.checked) return;
         var item = b.parentNode;
-        todo.push((i + 1) + '. ' + txt(item.querySelector('b')) + '\n   ' + txt(item.querySelector('.fix')));
+        var how = item.querySelector('b + span');
+        todo.push((i + 1) + '. ' + txt(item.querySelector('b')) + '\n   Cách xem: ' + txt(how) + '\n   ' + txt(item.querySelector('.fix')));
       });
       if (!todo.length) { note.textContent = 'Bạn đã tick đủ ' + boxes.length + ' mục rồi. Mỗi tháng bạn xem lại một lần nhé.'; return; }
       var name = platform === 'shopee' ? 'Shopee' : 'Facebook';
-      var out = 'Shop tôi vừa làm Checklist 30 mục cho quảng cáo ' + name + ' của HÀ NAM AGENCY, xong ' + (boxes.length - todo.length) + '/' + boxes.length + '. Các mục cần làm tiếp:\n\n' + todo.join('\n') +
+      var out = 'Shop tôi vừa làm Checklist 30 mục của HÀ NAM AGENCY cho quảng cáo ' + name + ', xong ' + (boxes.length - todo.length) + '/' + boxes.length + '. Các mục cần làm tiếp:\n\n' + todo.join('\n') +
         '\n\nHãy giúp tôi:\n1. Hỏi tôi những con số cần có (giá bán, giá vốn, tỷ lệ hoàn, chi phí quảng cáo) trước khi lập kế hoạch, không tự bịa số.\n2. Xếp các mục trên theo thứ tự nên làm trước, kèm lý do ngắn.\n3. Chia thành kế hoạch 7 ngày, mỗi ngày tối đa 2 việc, mỗi việc ghi mở mục nào và làm xong thì thấy gì.';
-      copyText(out).then(function () { note.textContent = 'Đã chép ' + todo.length + ' mục. Mở ứng dụng AI bạn hay dùng rồi dán vào.'; },
-        function () { note.textContent = 'Trình duyệt chưa cho chép. Bạn mở trang này bằng Chrome hoặc Safari rồi bấm lại.'; });
+      copyText(out).then(function () { note.textContent = 'Đã chép ' + todo.length + ' mục kèm câu lệnh. Bạn làm tiếp bước 2 nhé.'; },
+        function () { note.textContent = 'Ứng dụng này chưa cho chép. Bạn mở trang bằng Chrome hoặc Safari rồi bấm lại nút này.'; });
     });
   }
   function copyText(s) {
@@ -852,7 +856,7 @@
       row.appendChild(btn); row.appendChild(note);
       pre.parentNode.insertBefore(row, pre.nextSibling);
       btn.addEventListener('click', function () {
-        copyText(pre.textContent.trim()).then(function () { note.textContent = 'Đã chép. Dán vào nơi cần dùng rồi sửa số cho đúng với shop.'; },
+        copyText(pre.textContent.trim()).then(function () { note.textContent = 'Đã chép. Dán vào nơi cần dùng rồi sửa lại cho đúng với shop.'; },
           function () { note.textContent = 'Trình duyệt chưa cho chép. Bạn bấm giữ vào đoạn chữ để chọn và chép.'; });
       });
     });
@@ -871,7 +875,7 @@
         t.tabIndex = on ? 0 : -1;
       });
       var r = lists[p].root;
-      if (title && r.getAttribute('data-title')) title.textContent = r.getAttribute('data-title').replace(/quảng cáo/g, 'quảng\u00a0cáo');
+      if (title && r.getAttribute('data-title')) title.textContent = r.getAttribute('data-title').replace(/quảng cáo/g, 'quảng\u00a0cáo').replace('30 mục', '30\u00a0mục');
       if (r.getAttribute('data-doc-title')) document.title = r.getAttribute('data-doc-title');
       // Nút đăng ký ở đầu trang và màu nút theo nền tảng của tab đang mở
       if (r.getAttribute('data-signup')) each('[data-ck-signup]', function (a) { a.setAttribute('href', r.getAttribute('data-signup')); });
@@ -882,6 +886,27 @@
     document.addEventListener('click', function (ev) {
       var t = ev.target.closest && ev.target.closest('[data-ck-tab]');
       if (t) show(t.getAttribute('data-ck-tab'));
+    });
+    // Link "phần Lên kế hoạch ở cuối trang": cuộn tới phần của tab đang mở
+    document.addEventListener('click', function (ev) {
+      if (!ev.target.closest || !ev.target.closest('[data-ck-goto]')) return;
+      order.forEach(function (k) {
+        var box = lists[k].root.querySelector('.gift');
+        if (lists[k].root.hidden || !box) return;
+        ev.preventDefault();
+        box.scrollIntoView({ block: 'start' });
+      });
+    });
+    // Nút "In hoặc lưu PDF": trình duyệt trong Facebook, Zalo thường không in được nên báo cách mở khác
+    each('[data-print]', function (b) {
+      b.addEventListener('click', function () {
+        var note = b.closest('.gift-item').querySelector('[data-print-note]');
+        if (detectInApp() || typeof window.print !== 'function') {
+          note.textContent = 'Ứng dụng này chưa in được. Bạn mở trang bằng Chrome hoặc Safari rồi bấm lại nút này.';
+          return;
+        }
+        window.print();
+      });
     });
     window.addEventListener('hashchange', function () {
       var h = window.location.hash.slice(1);
