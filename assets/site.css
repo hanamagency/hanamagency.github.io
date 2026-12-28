@@ -29,6 +29,8 @@
   --shopee: #D73211; --google: #1A73E8;
   --warn: #9A4A00; --warn-soft: #FDEBD8;
   --cta: var(--gold); --cta-ink: var(--gold-ink);
+  --fb-text: #0A55CF; --shopee-text: #B92A0D; /* chữ và viền nút phụ trên trang Facebook, Shopee */
+  --nut-phu: var(--brand);
   --f-display: "Fraunces", Georgia, "Times New Roman", serif;
   --f-body: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   --f-data: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
@@ -43,7 +45,7 @@
     --gold: #E9C468; --gold-ink: #241A02; --gold-soft: #352B12;
     --ok: #5BC48C; --err: #FF8A80; --sample: #F2C96E; --sample-bg: #3A2E10;
     --zalo-soft: #0E2747; --zalo-text: #8AB8FF; --call-soft: #0F2E1C; --call-text: #7FD6A0;
-    --tiktok: #F2F2F2; --tiktok-ink: #111111; --warn: #FFB870; --warn-soft: #3A2410;
+    --tiktok: #F2F2F2; --tiktok-ink: #111111; --warn: #FFB870; --warn-soft: #3A2410; --fb-text: #8AB8FF; --shopee-text: #FFA38C;
     color-scheme: dark;
   }
 }
@@ -54,7 +56,7 @@
   --gold: #E9C468; --gold-ink: #241A02; --gold-soft: #352B12;
   --ok: #5BC48C; --err: #FF8A80; --sample: #F2C96E; --sample-bg: #3A2E10;
   --zalo-soft: #0E2747; --zalo-text: #8AB8FF; --call-soft: #0F2E1C; --call-text: #7FD6A0;
-  --tiktok: #F2F2F2; --tiktok-ink: #111111; --warn: #FFB870; --warn-soft: #3A2410;
+  --tiktok: #F2F2F2; --tiktok-ink: #111111; --warn: #FFB870; --warn-soft: #3A2410; --fb-text: #8AB8FF; --shopee-text: #FFA38C;
   color-scheme: dark;
 }
 
@@ -66,8 +68,8 @@ body {
   margin: 0; background: var(--bg); color: var(--ink);
   font-family: var(--f-body); font-size: 16px; line-height: 1.6;
 }
-body[data-platform="facebook"] { --cta: var(--fb); --cta-ink: var(--fb-ink); }
-body[data-platform="shopee"] { --cta: var(--shopee); --cta-ink: #FFFFFF; }
+body[data-platform="facebook"] { --cta: var(--fb); --cta-ink: var(--fb-ink); --nut-phu: var(--fb-text); }
+body[data-platform="shopee"] { --cta: var(--shopee); --cta-ink: #FFFFFF; --nut-phu: var(--shopee-text); }
 body:has(.mobile-bar) { padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px)); }
 @media (min-width: 900px) { body:has(.mobile-bar) { padding-bottom: 0; } }
 img, svg { max-width: 100%; }
@@ -167,16 +169,16 @@ p { margin: 0; }
 .btn-primary { background: var(--gold); color: var(--gold-ink); }
 .btn-primary:hover { background: color-mix(in srgb, var(--gold) 88%, var(--ink)); }
 .btn-brand { background: var(--brand); color: var(--brand-ink); }
-.btn-ghost { background: transparent; color: var(--ink); border-color: var(--line); }
-.btn-ghost:hover { border-color: var(--brand); color: var(--brand); }
+.btn-ghost { background: var(--surface); color: var(--nut-phu); border-color: color-mix(in srgb, var(--nut-phu) 50%, var(--surface)); }
+.btn-ghost:hover { border-color: var(--nut-phu); background: color-mix(in srgb, var(--nut-phu) 8%, var(--surface)); }
 .btn-sm { min-height: 40px; padding: 0 16px; font-size: 0.92rem; }
-.on-band .btn-ghost, .quiz-result .btn-ghost { color: var(--band-ink); border-color: var(--band-line); }
+.on-band .btn-ghost, .quiz-result .btn-ghost { background: rgba(255,255,255,.1); color: var(--band-ink); border-color: rgba(255,255,255,.5); }
 .on-band .btn-ghost:hover, .quiz-result .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
 .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
 .btn svg { width: 20px; height: 20px; flex: none; }
 .btn-cta { background: var(--cta); color: var(--cta-ink); }
 .btn-cta:hover { filter: brightness(0.92); }
-.on-band .btn-cta { box-shadow: 0 0 0 3px color-mix(in srgb, #FFFFFF 18%, transparent); }
+.on-band .btn-cta, .on-band .btn-fb, .on-band .btn-shopee { box-shadow: 0 0 0 3px color-mix(in srgb, #FFFFFF 18%, transparent); }
 .btn-fb { background: var(--fb); color: var(--fb-ink); }
 .btn-tiktok { background: var(--tiktok); color: var(--tiktok-ink); box-shadow: -2px -2px 0 #25F4EE, 2px 2px 0 #FE2C55; }
 .btn-shopee { background: var(--shopee); color: #FFFFFF; }
@@ -384,7 +386,7 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 /* Checklist (trang quà) */
 .progress { position: sticky; top: calc(64px + env(safe-area-inset-top, 0px)); z-index: 10; background: var(--bg); padding-block: 12px; border-bottom: 1px solid var(--line); }
 .progress .bar { height: 10px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
-.progress .bar i { display: block; height: 100%; width: 0; background: var(--gold); transition: width .25s ease; }
+.progress .bar i { display: block; height: 100%; width: 0; background: var(--cta); transition: width .25s ease; }
 .progress p { font-size: 0.9rem; margin-top: 6px; display: flex; justify-content: space-between; gap: 12px; }
 .ck-group { display: grid; gap: 12px; }
 .ck-group h2 { font-size: 1.35rem; }
@@ -493,7 +495,7 @@ body:has(.float-contact):not(:has(.mobile-bar)) .site-footer .wrap { padding-bot
 @media (min-width: 960px) { .scale { grid-template-columns: 1fr 1fr; align-items: start; } }
 .signs { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 .signs li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; }
-.signs svg { width: 22px; height: 22px; color: var(--warn); margin-top: 2px; }
+.signs svg { width: 22px; height: 22px; color: var(--ok); margin-top: 2px; }
 .how { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; counter-reset: h; }
 .how li { counter-increment: h; display: grid; grid-template-columns: 34px 1fr; gap: 12px; }
 .how li::before { content: counter(h); width: 30px; height: 30px; border-radius: 50%; background: var(--brand); color: var(--brand-ink); display: grid; place-items: center; font-family: var(--f-data); font-size: 0.9rem; }
@@ -622,7 +624,7 @@ a.sample-tag { text-decoration: none; }
 /* ===== Checklist có tab theo nền tảng ===== */
 .ck-tabs { display: flex; gap: 8px; margin-bottom: 10px; }
 .ck-tabs button { flex: 1 1 0; min-height: 44px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 8px 16px; font: 600 0.95rem var(--f-body); cursor: pointer; }
-.ck-tabs button[aria-selected="true"] { background: var(--brand); color: var(--brand-ink); border-color: var(--brand); }
+.ck-tabs button[aria-selected="true"] { background: var(--cta); color: var(--cta-ink); border-color: var(--cta); }
 @media (min-width: 640px) { .ck-tabs button { flex: 0 0 auto; min-width: 150px; } }
 /* ===== Mục Kiến thức (bài viết dựng bằng Jekyll) ===== */
 .crumbs { font-size: 0.85rem; color: var(--muted); margin-bottom: 20px; display: flex; flex-wrap: wrap; gap: 6px; }

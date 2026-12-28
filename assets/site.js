@@ -227,9 +227,9 @@
   // Câu báo lỗi từng ô, dùng chung cho kiểm tra trên web và lỗi Apps Script trả về
   var FIELD_MSG = {
     name: 'Bạn cho HÀ NAM AGENCY biết tên để tiện xưng hô nhé.',
-    zalo: 'Số Zalo chưa đúng. Ví dụ: 0986 219 360.',
-    email: 'Email chưa đúng định dạng. Bỏ trống nếu không cần.',
-    consent_contact: 'Cần tick ô này để HÀ NAM AGENCY được liên hệ lại với bạn.'
+    zalo: 'Bạn xem lại số Zalo giúp nhé. Ví dụ: 0986 219 360.',
+    email: 'Bạn xem lại email giúp nhé, bỏ trống cũng được.',
+    consent_contact: 'Bạn tick ô này để HÀ NAM AGENCY liên hệ lại với bạn nhé.'
   };
 
   function validate(form, data, partial) {
@@ -240,7 +240,7 @@
       if (!data.consent_contact) errors.consent_contact = FIELD_MSG.consent_contact;
     }
     if (data.email && !isEmail(data.email)) errors.email = FIELD_MSG.email;
-    if (data.page && data.page.indexOf('.') === -1) errors.page = 'Dán đường dẫn đầy đủ, ví dụ facebook.com/HaNamAgency. Bỏ trống nếu chưa có.';
+    if (data.page && data.page.indexOf('.') === -1) errors.page = 'Bạn dán đường dẫn đầy đủ nhé, ví dụ facebook.com/HaNamAgency. Bỏ trống cũng được.';
     ['name', 'zalo', 'email', 'page', 'consent_contact'].forEach(function (k) { setError(form, k, errors[k] || ''); });
     return errors;
   }
@@ -344,7 +344,7 @@
       var errors = validate(form, data);
       var keys = Object.keys(errors);
       if (keys.length) {
-        showStatus('error', 'Còn ' + keys.length + ' mục cần sửa trước khi gửi.');
+        showStatus('error', 'Gần xong rồi, bạn xem lại ' + keys.length + ' ô được đánh dấu nhé.');
         var first = form.querySelector('[data-field="' + keys[0] + '"] input, [data-field="' + keys[0] + '"] select');
         if (first) first.focus();
         return;
@@ -378,8 +378,8 @@
         button.textContent = oldLabel;
         if (res.status === 'invalid') {
           var bad = res.errors.filter(function (k) { return form.querySelector('[data-field="' + k + '"]'); });
-          bad.forEach(function (k) { setError(form, k, FIELD_MSG[k] || 'Thông tin chưa hợp lệ, bạn kiểm tra lại giúp.'); });
-          showStatus('error', bad.length ? 'Còn ' + bad.length + ' mục cần sửa trước khi gửi.' : 'Thông tin chưa hợp lệ. Bạn kiểm tra lại, hoặc nhắn Zalo ' + CONFIG.ZALO_DISPLAY + '.');
+          bad.forEach(function (k) { setError(form, k, FIELD_MSG[k] || 'Bạn xem lại ô này giúp nhé.'); });
+          showStatus('error', bad.length ? 'Gần xong rồi, bạn xem lại ' + bad.length + ' ô được đánh dấu nhé.' : 'Bạn xem lại thông tin giúp nhé, hoặc nhắn Zalo ' + CONFIG.ZALO_DISPLAY + '.');
           var firstBad = bad.length && form.querySelector('[data-field="' + bad[0] + '"] input, [data-field="' + bad[0] + '"] select');
           if (firstBad) firstBad.focus();
           return;
@@ -751,16 +751,16 @@
       scoreEl.textContent = yes;
       meter.style.width = Math.round(yes / total * 100) + '%';
       if (answered < total) {
-        text.textContent = 'Đã trả lời ' + answered + '/' + total + ' câu. Trả lời đủ để xem kết quả.';
+        text.textContent = 'Đã trả lời ' + answered + '/' + total + ' câu. Trả lời đủ là xem được kết quả.';
       } else if (yes === total) {
-        text.textContent = say('full', 'Phần đo đã đủ. Bước tiếp theo là đọc số liệu đúng cách để tăng ngân sách mà vẫn giữ được lãi.', missing);
+        text.textContent = say('full', 'Shop đã có đủ con số để tăng ngân sách từng bước.', missing);
       } else if (yes >= 3) {
-        text.textContent = say('mid', 'Còn thiếu {n} mục. Facebook đang tìm khách với thông tin chưa đủ, nên bổ sung trước khi tăng ngân sách.', missing);
+        text.textContent = say('mid', 'Shop đã có phần lớn số liệu. Thêm {n} mục nữa là đủ.', missing);
       } else {
-        text.textContent = say('low', 'Còn thiếu {n} mục. Facebook chưa biết ai là người mua, nên tiền quảng cáo dễ chạy theo lượt bấm hơn là theo đơn hàng.', missing);
+        text.textContent = say('low', 'Bạn bổ sung thêm {n} mục nhé. Nhóm 1 của Checklist 30 mục có sẵn cách tính kèm ví dụ.', missing);
       }
       unsureEl.hidden = !unsure;
-      unsureEl.textContent = unsure ? 'Có ' + unsure + ' câu bạn chưa rõ. Buổi kiểm tra 20 phút sẽ trả lời giúp bạn.' : '';
+      unsureEl.textContent = unsure ? 'Với ' + unsure + ' câu bạn chưa rõ, buổi kiểm tra 20 phút sẽ cùng bạn tìm câu trả lời.' : '';
       if (fromUser && answered === total && !reported) {
         reported = true;
         dl({ event: 'self_check_complete', score: yes, unsure_count: unsure });
@@ -793,11 +793,11 @@
       if (root.hidden) return; // thanh tiến độ chỉ theo tab đang mở
       var p = boxes.length ? Math.round(done / boxes.length * 100) : 0;
       if (bar) bar.style.width = p + '%';
-      if (label) label.textContent = done + '/' + boxes.length + ' mục đã đạt';
+      if (label) label.textContent = done + '/' + boxes.length + ' mục đã xong';
       if (verdict) {
-        verdict.textContent = done === 0 ? 'Bắt đầu từ nhóm 1' : done >= 24 ? (root.getAttribute('data-verdict-high') || 'Tài khoản khá sẵn sàng') :
-          done >= 16 ? (root.getAttribute('data-verdict-mid') || 'Còn vài mục cần hoàn thiện') :
-          (root.getAttribute('data-verdict-low') || 'Nên sửa trước khi tăng ngân sách');
+        verdict.textContent = done === 0 ? 'Bắt đầu từ nhóm 1' : done >= 24 ? (root.getAttribute('data-verdict-high') || 'Tài khoản đã sẵn sàng') :
+          done >= 16 ? (root.getAttribute('data-verdict-mid') || 'Sắp xong rồi, thêm vài mục nữa') :
+          (root.getAttribute('data-verdict-low') || 'Đang tiến triển tốt, làm tiếp nhé');
       }
     }
     root.addEventListener('change', function () { render(true); });
@@ -805,7 +805,7 @@
     initCopyTodo(root, boxes, platform);
     return { platform: platform, root: root, render: render };
   }
-  // Nút "Chép việc chưa xong": gom các mục chưa tick kèm câu lệnh để dán vào AI
+  // Nút "Chép danh sách việc cần làm": gom các mục chưa tick kèm câu lệnh để dán vào AI
   function initCopyTodo(root, boxes, platform) {
     var btn = root.querySelector('[data-ck-copy]');
     var note = root.querySelector('[data-ck-copied]');
@@ -818,10 +818,10 @@
         var item = b.parentNode;
         todo.push((i + 1) + '. ' + txt(item.querySelector('b')) + '\n   ' + txt(item.querySelector('.fix')));
       });
-      if (!todo.length) { note.textContent = 'Bạn đã tick đủ ' + boxes.length + ' mục, không còn việc nào để chép.'; return; }
+      if (!todo.length) { note.textContent = 'Bạn đã tick đủ ' + boxes.length + ' mục rồi. Mỗi tháng bạn xem lại một lần nhé.'; return; }
       var name = platform === 'shopee' ? 'Shopee' : 'Facebook';
-      var out = 'Shop tôi vừa tự chấm Checklist 30 mục cho quảng cáo ' + name + ' của HÀ NAM AGENCY, đạt ' + (boxes.length - todo.length) + '/' + boxes.length + '. Các mục chưa đạt:\n\n' + todo.join('\n') +
-        '\n\nHãy giúp tôi:\n1. Hỏi tôi những con số còn thiếu (giá bán, giá vốn, tỷ lệ hoàn, chi phí quảng cáo) trước khi lập kế hoạch, không tự bịa số.\n2. Xếp các mục trên theo thứ tự nên làm trước, kèm lý do ngắn.\n3. Chia thành kế hoạch 7 ngày, mỗi ngày tối đa 2 việc, mỗi việc ghi mở mục nào và làm xong thì thấy gì.';
+      var out = 'Shop tôi vừa tự chấm Checklist 30 mục cho quảng cáo ' + name + ' của HÀ NAM AGENCY, xong ' + (boxes.length - todo.length) + '/' + boxes.length + '. Các mục cần làm tiếp:\n\n' + todo.join('\n') +
+        '\n\nHãy giúp tôi:\n1. Hỏi tôi những con số cần có (giá bán, giá vốn, tỷ lệ hoàn, chi phí quảng cáo) trước khi lập kế hoạch, không tự bịa số.\n2. Xếp các mục trên theo thứ tự nên làm trước, kèm lý do ngắn.\n3. Chia thành kế hoạch 7 ngày, mỗi ngày tối đa 2 việc, mỗi việc ghi mở mục nào và làm xong thì thấy gì.';
       copyText(out).then(function () { note.textContent = 'Đã chép ' + todo.length + ' mục. Mở ứng dụng AI bạn hay dùng rồi dán vào.'; },
         function () { note.textContent = 'Trình duyệt chưa cho chép. Bạn mở trang này bằng Chrome hoặc Safari rồi bấm lại.'; });
     });

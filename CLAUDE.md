@@ -37,19 +37,26 @@ Cách trả lời Nam: tiếng Việt, không dùng ký tự markdown (dấu sao
 
 - Không dùng: cam kết, đảm bảo, bảo đảm, 100%, tốt nhất, số 1, hàng đầu, duy nhất, tuyệt đối, chắc chắn, ngay lập tức và các lời hứa kết quả tương tự.
 - Không bịa con số, lời chứng thực, logo khách. Số liệu mẫu ghi "Ví dụ minh họa".
-- Tránh từ suồng sã ("nói chuyện", "chuyện", "hở", "đội lên", "gánh"). Dùng "trao đổi", "trường hợp", "tăng đột biến", "không như kỳ vọng".
+- Luôn viết theo hướng tích cực (Nam yêu cầu 28/12/2026), áp cho mọi câu chữ của HÀ NAM AGENCY: web, Checklist, bài viết, quảng cáo, fanpage, video. Nói điều chủ shop đạt được và việc nên làm, thay cho điều đáng lo, lỗi hay khoản mất. Câu gọn, tự nhiên như người làm kinh doanh nói với nhau, bỏ câu thừa và câu rập khuôn. Cặp câu mẫu:
+  - "Biết một đơn được tốn tối đa bao nhiêu tiền quảng cáo" thành "Xác định ngân sách quảng cáo phù hợp cho mỗi đơn hàng để tối ưu lợi nhuận".
+  - "Sản phẩm đem chạy đã có người lạ mua và còn đủ hàng" thành "Ưu tiên những sản phẩm đã có tín hiệu mua hàng tốt và nguồn hàng ổn định".
+  - "Đủ tiền để thử cho ra kết quả" thành "Chuẩn bị ngân sách phù hợp để đánh giá hiệu quả quảng cáo".
+  - "Chưa đạt: ..." thành "Muốn tốt hơn: ...", "Nếu còn thiếu: ..." kèm việc làm cụ thể.
+  - Viết tích cực vẫn phải đúng sự thật: giữ ý "không hứa trước con số", "thời gian và kết quả do Facebook quyết định".
+- Tránh từ suồng sã ("nói chuyện", "chuyện", "hở", "đội lên", "gánh"). Dùng "trao đổi", "trường hợp".
 - Người sáng lập: "Lê Nam, người sáng lập HÀ NAM AGENCY", dòng nhỏ "Người trực tiếp đồng hành cùng bạn". Câu văn gọi ngắn là "Nam". Tác giả bài viết ở mục Kiến thức ghi "Lê Nam, HÀ NAM AGENCY". Không dùng "CEO", "founder", "giám đốc", "nhà sáng lập".
 - Trang nào cũng giữ đủ mục điều hướng ở đầu trang (Nam không muốn thanh trên cùng bị thu gọn).
 - Số điện thoại: 0986 219 360 (Zalo, số chính hiện tại) và 0356 256 128. Nam sẽ chuyển dần sang số 0356. Các bước đổi số chính ở `docs/HA_NAM_AGENCY_CONTEXT.md`.
 - Thanh toán tiền quảng cáo luôn có 2 lựa chọn ngang nhau (thẻ của khách, hoặc thẻ của HÀ NAM AGENCY), phí dịch vụ ghi tách riêng. Không tự đổi khi chưa hỏi Nam.
 - Tài khoản agency: có kênh hỗ trợ riêng của Facebook nên khi có sự cố có thể được xử lý nhanh hơn tài khoản cá nhân (Nam xác nhận 27/12/2026). Luôn kèm ý thời gian và kết quả do Facebook quyết định, không hứa thời gian xử lý.
 - Pixel theo tình huống: shop đã có thì shop giữ và cấp quyền; chưa có thì HÀ NAM AGENCY tạo và quản lý khi chạy quảng cáo; shop chỉ chốt đơn qua tin nhắn thì chưa cần Pixel.
-- Checklist và bài viết phải thực tế: mỗi mục nêu xem ở đâu, số nào là ổn, chưa đạt thì sửa gì. Không khuyên điều ai cũng biết, không bắt chủ shop ghi chép mỗi ngày.
+- Checklist và bài viết phải thực tế: mỗi mục nêu xem ở đâu, số nào là ổn, gợi ý để làm tốt hơn. Không khuyên điều ai cũng biết, không bắt chủ shop ghi chép mỗi ngày.
 - Thương hiệu viết `HÀ&nbsp;NAM&nbsp;AGENCY` trong HTML.
 
 ## Giao diện và mã
 
 - Biến màu ở đầu `assets/site.css`, có chế độ tối. `[hidden] { display: none !important; }` áp toàn web: muốn phần tử có `hidden` vẫn hiện ở một cỡ màn hình thì dùng `!important` trong media query.
+- Màu nút theo nền tảng (Nam chốt 28/12/2026): nút dẫn tới nội dung Facebook dùng `btn-fb` (#0866FF), Shopee dùng `btn-shopee` (#D73211), Zalo dùng `btn-zalo`. Nút phụ `btn-ghost` lấy màu chữ và viền theo `body[data-platform]` qua biến `--nut-phu`; trang chung dùng xanh cổ vịt. Mỗi khung chỉ một nút nổi nhất. Chữ trên nút giữ tương phản từ 4,5 trở lên ở cả chế độ sáng và tối.
 - Menu "Dịch vụ" (`.nav-drop`, mỗi mục có `data-menu`) chép tay ở 5 trang .html và ở `_includes/dau-trang.html`. Sửa menu thì sửa đủ 6 chỗ.
 - Nút liên hệ nổi do `site.js` tạo. Thêm `data-no-float` vào `<body>` để tắt ở một trang.
 - Sửa `site.css` hoặc `site.js` thì tăng `?v=` ở mọi trang .html và `asset_v` trong `_config.yml`, trừ khi số hiện tại chưa từng được xuất bản.
@@ -61,3 +68,4 @@ Cách trả lời Nam: tiếng Việt, không dùng ký tự markdown (dấu sao
 - Chạy máy chủ thử trong `_site`, xem ở 360, 390, 900, 1280, 1440px: không tràn ngang, không lỗi JavaScript, ảnh có `alt`, link nội bộ không hỏng.
 - Gửi thử form với từng lựa chọn "Bạn cần gì?" và xem trang cảm ơn.
 - Soát từ cấm.
+- Đọc lại từng câu mới một lượt: có câu nào gây cảm giác lo, thừa ý hoặc nghe như máy viết thì viết lại.

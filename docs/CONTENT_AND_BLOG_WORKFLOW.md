@@ -1,6 +1,6 @@
 # Quy trình nội dung và mục Kiến thức
 
-Cập nhật: 27/12/2026.
+Cập nhật: 28/12/2026.
 
 ## Vì sao chọn cách này
 
@@ -53,6 +53,7 @@ image_alt: Mô tả ảnh chia sẻ
 
 ## Soát trước khi đăng (bắt buộc)
 
+- Giọng tích cực (Nam yêu cầu 28/12/2026, áp cho mọi bài của HÀ NAM AGENCY): tiêu đề, mô tả, câu mở và từng tiêu đề mục nói điều chủ shop đạt được hoặc việc nên làm. Đọc lại cả bài một lượt, câu nào gây lo, thừa ý hoặc nghe như máy viết thì viết lại. Cặp câu mẫu ở `CLAUDE.md`.
 - Lớp 1, từ cấm: cam kết, đảm bảo, bảo đảm, 100%, tốt nhất, số 1, hàng đầu, duy nhất, tuyệt đối, chắc chắn, ngay lập tức, cấp tốc... Danh sách đầy đủ trong `tu_cam.json` trên máy của Nam.
 - Lớp 2, chính sách Meta: không nhắc đặc điểm cá nhân người đọc (tài chính, sức khỏe...), không hứa kết quả, không khan hiếm giả, không kêu gọi bấm thích, chia sẻ.
 - Lớp 3, quy định quảng cáo theo ngành: bài nhắc tới mỹ phẩm, thực phẩm bảo vệ sức khỏe, thiết bị y tế thì kiểm theo Nghị định 342/2025. Không chắc thì ghi "Không chắc" và hỏi Nam.
@@ -71,7 +72,7 @@ image_alt: Mô tả ảnh chia sẻ
 ## Chủ đề
 
 Đã đăng:
-- 13/10/2026, viết lại 27/12/2026: tăng ngân sách Facebook; chia ngân sách Shopee ngày sale; quyền chỉ xem tài khoản quảng cáo
+- 13/10/2026, viết lại 27/12 và 28/12/2026: tăng ngân sách Facebook; chia ngân sách Shopee ngày sale; quyền chỉ xem tài khoản quảng cáo
 - 27/12/2026: quảng cáo Facebook dịp Tết (sau Tết 2027 sửa tiêu đề, bảng ngày hoặc gỡ khỏi khối bài mới)
 
 Tiêu chí mỗi bài: người từng dùng AI đọc xong làm được ngay; có số ví dụ tự tính lại được; việc phải làm gắn với thứ shop đã có sẵn (sổ đơn, hộp thư, báo cáo), không bắt lập sổ mới; tên nút, tên cột theo giao diện tiếng Việt hiện tại.

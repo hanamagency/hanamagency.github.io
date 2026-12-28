@@ -7,12 +7,12 @@ Tài liệu cho mọi phiên Claude và người làm web sau này. Repo công k
 - HÀ NAM AGENCY (đăng ký: HỘ KINH DOANH HÀ NAM) chạy quảng cáo Facebook và Instagram, Shopee, TikTok, Google cho chủ shop, cửa hàng và doanh nghiệp nhỏ.
 - Khẩu hiệu: "Đồng hành tăng trưởng".
 - Người sáng lập là Lê Nam (trên web gọi ngắn là Nam), trực tiếp tư vấn, lên chiến dịch, soát nội dung và viết báo cáo. Quy mô nhỏ, làm việc trực tiếp với chủ shop. Không trình bày như một đội ngũ lớn.
-- Điểm khác biệt đang nói trên web: đo được quảng cáo ra bao nhiêu đơn, soát nội dung theo chính sách trước khi chạy (2 lần duyệt), báo cáo và bảng đối soát mỗi thứ Hai, tăng ngân sách từng bước có điểm dừng.
+- Điểm khác biệt đang nói trên web: đo được quảng cáo ra bao nhiêu đơn, soát nội dung theo chính sách trước khi chạy (2 lần duyệt), báo cáo và bảng đối soát mỗi thứ Hai, tăng ngân sách từng bước theo số liệu.
 
 ## Khách hàng mục tiêu
 
 - Chủ shop bán qua Facebook, website, Shopee; doanh nghiệp nhỏ.
-- Ba giai đoạn trên trang Facebook: mới chạy chưa ra đơn đều; đang có lãi ở mức 10 đến 30 triệu mỗi tháng nhưng tăng ngân sách thì chi phí tăng đột biến; đã có người chạy và muốn kiểm tra lại.
+- Ba giai đoạn trên trang Facebook: mới chạy, muốn có đơn đều hơn; đang có lãi ở mức 10 đến 30 triệu mỗi tháng, muốn tăng ngân sách mà vẫn giữ được lợi nhuận; đã có người chạy, muốn có thêm góc nhìn.
 - Ngành cần cẩn trọng: mỹ phẩm, thực phẩm bảo vệ sức khỏe, thiết bị y tế. Công dụng chỉ nói đúng mức ghi trên nhãn hoặc hồ sơ công bố.
 
 ## Website
@@ -53,13 +53,15 @@ Tài liệu cho mọi phiên Claude và người làm web sau này. Repo công k
 | Tài khoản agency | Giữ ý có kênh hỗ trợ riêng nên có thể được xử lý nhanh hơn tài khoản cá nhân. Viết rõ là khả năng, thời gian và kết quả do Facebook quyết định | 27/12/2026 |
 | Checklist 30 mục | Viết lại cả 60 mục (Facebook, Shopee): mỗi mục mở máy ra kiểm được, có số ví dụ và cách sửa khi chưa đạt. Nam yêu cầu thực tế, không lý thuyết suông | 27/12/2026 |
 | Tác giả bài viết | "Lê Nam, HÀ NAM AGENCY". Không ghi "admin" vì người đọc cần biết ai viết. Mục giới thiệu ở trang dịch vụ vẫn ghi "người sáng lập" | 27/12/2026 |
+| Cách viết | Mọi câu chữ của HÀ NAM AGENCY viết theo hướng tích cực, tự nhiên, để khách đọc thấy vui và muốn làm. Bỏ câu gây lo, câu thừa, giọng máy. Cặp câu mẫu ở `CLAUDE.md` mục Quy ước nội dung | 28/12/2026 |
+| Màu nút | Nút Facebook màu Facebook, nút Shopee màu Shopee để dễ nhận ra. Nút khác nổi vừa phải, theo tông kênh | 28/12/2026 |
 | Hướng nội dung | Làm bài Facebook trước, sau đó Shopee, rồi TikTok, Google. Bài phải áp dụng được cho người từng dùng AI: có câu lệnh chép sẵn kèm đáp số để kiểm AI | 27/12/2026 |
 
 ## Cách diễn đạt ưu tiên
 
 - Chuyên nghiệp, rõ, gần gũi; nói cụ thể việc làm và số liệu đo được.
 - Nói theo kết quả thực tế và kỳ vọng kinh doanh, không đặt quan hệ nhân quả tuyệt đối giữa ngân sách và số đơn.
-- Ưu tiên câu khẳng định tích cực hơn câu phủ định ("liên hệ thẳng người theo sát tài khoản" thay cho "không qua trung gian").
+- Luôn viết theo hướng tích cực (Nam yêu cầu 28/12/2026): nói điều chủ shop đạt được và việc nên làm. "Liên hệ thẳng người theo sát tài khoản" thay cho "không qua trung gian"; "mức chi phù hợp cho mỗi đơn" thay cho "mức tối đa được tốn"; "mật khẩu do bạn giữ" thay cho "không xin mật khẩu".
 - Từ không dùng: cam kết, đảm bảo, bảo đảm, 100%, tốt nhất, số 1, hàng đầu, duy nhất, tuyệt đối, chắc chắn, ngay lập tức, cấp tốc và các lời hứa kết quả tương tự.
 - Không bịa con số, lời chứng thực, logo khách. Không đăng số liệu của khách khi chưa được phép. Số liệu mẫu ghi "Ví dụ minh họa".
 - Không nhắc đặc điểm cá nhân của người đọc (tình trạng tài chính, sức khỏe...) theo chính sách quảng cáo của Meta.

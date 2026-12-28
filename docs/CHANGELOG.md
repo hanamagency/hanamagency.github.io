@@ -2,7 +2,22 @@
 
 Ghi mới nhất ở trên cùng. Mỗi lần sửa web thêm một mục gồm: ngày, file đã sửa, nội dung trước và sau (tóm tắt), lý do, kết quả kiểm thử, trạng thái và việc còn lại. Chỉ ghi "đã xong" khi đã kiểm thử. Thư mục `docs` không xuất bản lên web (khai báo trong `_config.yml`), nhưng vẫn đọc được trên GitHub vì repo công khai. Trước ngày 13/10/2026 file này nằm ở `_ghi_chu/LICH_SU.md`.
 
-Phiên bản CSS và JS hiện tại: `site.css?v=9`, `site.js?v=9` (biến `asset_v` trong `_config.yml` dùng cho mục Kiến thức).
+Phiên bản CSS và JS hiện tại: `site.css?v=10`, `site.js?v=10` (biến `asset_v` trong `_config.yml` dùng cho mục Kiến thức).
+
+## 2026-12-28: Câu chữ theo hướng tích cực, màu nút theo nền tảng
+
+Nam nhận xét ngày 28/12/2026: nhiều câu gây cảm giác tiêu cực, thừa hoặc nghe như máy viết; nút của nền tảng nào nên mang màu nền tảng đó. Nhánh `claude/cau-chu-tich-cuc-2026-12-28`, chờ Nam trả lời "duyệt" rồi gộp vào `main`. Bản trước đợt này: `0063ba1`.
+
+- `qua-tang.html`: viết lại tiêu đề và nội dung các mục theo điều chủ shop đạt được. Trước: "Biết một đơn được tốn tối đa bao nhiêu tiền quảng cáo", dòng "Chưa đạt". Sau: "Xác định ngân sách quảng cáo phù hợp cho mỗi đơn hàng để tối ưu lợi nhuận", dòng gợi ý để làm tốt hơn. Mục 4 Facebook có cách tính ngân sách thử: số mẫu quảng cáo x 3 x chi phí mục tiêu. Số thứ tự, con số ví dụ và phép tính của các mục khác giữ nguyên.
+- `index.html`, `facebook-ads.html`, `shopee-ads.html`, `cam-on.html`, `404.html`, `kien-thuc/index.html`: viết lại câu nói về nỗi lo, khoản mất, lỗi thành điều chủ shop muốn có. Phần "Chưa đạt" trong ví dụ minh họa đổi tên "Điều chỉnh trong kỳ", số liệu giữ nguyên.
+- `_posts/`: viết gọn 4 bài, giữ nguyên đường dẫn và phép tính. Đổi tên 2 bài: "Cách tăng ngân sách quảng cáo Facebook mà vẫn giữ được lợi nhuận", "Quảng cáo Facebook dịp Tết 2027: lịch tăng, nghỉ và chạy lại".
+- `assets/site.css`: thêm biến `--fb-text`, `--shopee-text`, `--nut-phu`; `btn-ghost` có nền, chữ và viền theo nền tảng của trang; tab Checklist và thanh tiến độ theo màu nền tảng.
+- Nút: "Xem dịch vụ quảng cáo Facebook", "Checklist Facebook", "Đăng ký kiểm tra" màu Facebook; "Checklist Shopee" màu Shopee; nút cuối bài viết theo nền tảng của bài, nút Zalo màu Zalo; nút ở trang 404 theo nền tảng.
+- `assets/site.js`: chữ nhận xét của Checklist và tự kiểm tra. Khóa lưu, ngưỡng 16 và 24, tên sự kiện đo lường giữ nguyên.
+- `assets/og-shopee-ads.jpg`: chữ mới "Nắm rõ lợi nhuận từng sản phẩm".
+- `?v=10`, `asset_v: 10`; `sitemap.xml` cập nhật ngày sửa.
+- Giữ nguyên: giá, số điện thoại, form, `consent_version`, menu, 2 cách thanh toán, đo lường, ý không hứa kết quả.
+- Kiểm thử trên máy chủ thử: `jekyll build --safe` không lỗi; 13 trang x 5 khổ 360, 390, 900, 1280, 1440px không tràn ngang; 508 link nội bộ không hỏng; tick, lưu sau khi tải lại, chép danh sách, đổi tab, tự kiểm tra 5 câu, báo lỗi form đều đạt; soát từ cấm đạt; đọc lại bằng mắt 421 chỗ đổi. Chưa gửi form thật, chưa kiểm link ngoài ở đợt này.
 
 ## 2026-12-27: Làm lại Checklist, tự kiểm tra, bài viết; Pixel theo tình huống
 
