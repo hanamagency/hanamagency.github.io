@@ -10,8 +10,8 @@ Cập nhật: 28/12/2026, lượt 9 (viết lại nội dung theo bản đề xu
 
 | Hạng mục | Trạng thái | Ghi chú |
 |---|---|---|
-| Trang chủ, Facebook, Shopee, Checklist mục 11 và 14, Chính sách, 3 bài Kiến thức | Đã kiểm thử, chờ Nam đồng ý xuất bản | Nhánh `viet-lai-noi-dung-l9` |
-| Tài khoản agency, đợt chuyển ngân sách 10 ngày, hoàn trả sau đối soát, quyền theo dõi Pixel | Đã sửa đồng bộ mọi trang | Theo lời Nam 28/12/2026 |
+| Trang chủ, Facebook, Shopee, Checklist mục 11 và 14, Chính sách, 3 bài Kiến thức | Đã kiểm thử, đã xuất bản | Nam đồng ý trong chat 28/12/2026 |
+| Tài khoản agency, đợt chuyển ngân sách 10 ngày, hoàn trả sau đối soát, quyền theo dõi Pixel | Đã kiểm thử, đã xuất bản | Theo lời Nam 28/12/2026 |
 
 ## Đợt 28/12/2026: câu chữ tích cực, màu nút theo nền tảng
 
