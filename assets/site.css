@@ -34,6 +34,7 @@
   --f-display: "Fraunces", Georgia, "Times New Roman", serif;
   --f-body: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   --f-data: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --ng-nen: 93%; --ng-vien: 80%; --ng-chu: 23%; /* ngành hàng: độ sáng nền, viền, chữ */
   --r: 10px;
   --maxw: 1120px;
 }
@@ -45,7 +46,7 @@
     --gold: #E9C468; --gold-ink: #241A02; --gold-soft: #352B12;
     --ok: #5BC48C; --err: #FF8A80; --sample: #F2C96E; --sample-bg: #3A2E10;
     --zalo-soft: #0E2747; --zalo-text: #8AB8FF; --call-soft: #0F2E1C; --call-text: #7FD6A0;
-    --tiktok: #F2F2F2; --tiktok-ink: #111111; --warn: #FFB870; --warn-soft: #3A2410; --fb-text: #8AB8FF; --shopee-text: #FFA38C;
+    --ng-nen: 17%; --ng-vien: 32%; --ng-chu: 86%; --tiktok: #F2F2F2; --tiktok-ink: #111111; --warn: #FFB870; --warn-soft: #3A2410; --fb-text: #8AB8FF; --shopee-text: #FFA38C;
     color-scheme: dark;
   }
 }
@@ -56,7 +57,7 @@
   --gold: #E9C468; --gold-ink: #241A02; --gold-soft: #352B12;
   --ok: #5BC48C; --err: #FF8A80; --sample: #F2C96E; --sample-bg: #3A2E10;
   --zalo-soft: #0E2747; --zalo-text: #8AB8FF; --call-soft: #0F2E1C; --call-text: #7FD6A0;
-  --tiktok: #F2F2F2; --tiktok-ink: #111111; --warn: #FFB870; --warn-soft: #3A2410; --fb-text: #8AB8FF; --shopee-text: #FFA38C;
+  --ng-nen: 17%; --ng-vien: 32%; --ng-chu: 86%; --tiktok: #F2F2F2; --tiktok-ink: #111111; --warn: #FFB870; --warn-soft: #3A2410; --fb-text: #8AB8FF; --shopee-text: #FFA38C;
   color-scheme: dark;
 }
 
@@ -389,6 +390,8 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .platform.pf-shopee { --pf: var(--shopee); } .platform.pf-google { --pf: var(--google); }
 .tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
 .tags li { border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; font-size: 0.9rem; background: var(--surface); }
+/* Ngành hàng: mỗi ngành 1 màu nhẹ theo --h đặt ở từng thẻ li, chữ đậm cùng tông để đọc rõ */
+.nganh li { font-weight: 600; padding: 8px 14px; background: hsl(var(--h) 62% var(--ng-nen)); border-color: hsl(var(--h) 38% var(--ng-vien)); color: hsl(var(--h) 60% var(--ng-chu)); }
 
 /* Checklist (trang quà) */
 .progress { position: sticky; top: calc(64px + env(safe-area-inset-top, 0px)); z-index: 10; background: var(--bg); padding-block: 12px; border-bottom: 1px solid var(--line); }

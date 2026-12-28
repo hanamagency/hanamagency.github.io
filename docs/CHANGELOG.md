@@ -2,7 +2,17 @@
 
 Ghi mới nhất ở trên cùng. Mỗi lần sửa web thêm một mục gồm: ngày, file đã sửa, nội dung trước và sau (tóm tắt), lý do, kết quả kiểm thử, trạng thái và việc còn lại. Chỉ ghi "đã xong" khi đã kiểm thử. Thư mục `docs` không xuất bản lên web (khai báo trong `_config.yml`), nhưng vẫn đọc được trên GitHub vì repo công khai. Trước ngày 13/10/2026 file này nằm ở `_ghi_chu/LICH_SU.md`.
 
-Phiên bản CSS và JS hiện tại: `site.css?v=12`, `site.js?v=12` (biến `asset_v` trong `_config.yml` dùng cho mục Kiến thức).
+Phiên bản CSS và JS hiện tại: `site.css?v=13`, `site.js?v=13` (biến `asset_v` trong `_config.yml` dùng cho mục Kiến thức).
+
+## 2026-12-28 (lượt 7): Màu cho từng ngành hàng, thời lượng buổi kiểm tra, trang link ngắn
+
+Nam góp ý ngày 28/12/2026. Bản trước: `a905991`.
+
+- `index.html`, `assets/site.css`: 8 thẻ ở mục "Ngành hàng" mỗi thẻ 1 màu nhẹ, chữ đậm cùng tông. Màu đặt bằng `--h` ở từng thẻ `li`, độ sáng ở 3 biến `--ng-nen`, `--ng-vien`, `--ng-chu`. Thêm ngành mới: thêm `<li style="--h:số từ 0 đến 359">`.
+- Buổi kiểm tra tài khoản đổi từ "khoảng 20 phút" thành "khoảng 20 đến 30 phút" ở mọi trang.
+- `k.html` (mới): trang chuyển tiếp nội bộ, noindex, không gắn GTM, không nằm trong sitemap và menu.
+- `?v=13`, `asset_v: 13`.
+- Kiểm thử trên máy: `jekyll build --safe` không lỗi; tương phản chữ của 8 thẻ từ 7,0 đến 11,7 (mức AA cần 4,5) ở cả giao diện sáng và tối; không tràn ngang ở 390px và 1200px; không lỗi JavaScript.
 
 ## 2026-12-28 (lượt 5): Checklist, bản in PDF, trang cảm ơn, ngày bài viết, xuất bản
 

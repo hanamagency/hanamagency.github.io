@@ -13,7 +13,7 @@ Cập nhật: 28/12/2026, lượt 5 (Checklist, bản in PDF, trang cảm ơn, �
 | Viết lại 421 chỗ trên 11 trang theo hướng tích cực | Đã kiểm thử, đã xuất bản | Nam đồng ý trong chat 28/12/2026 |
 | Phần đầu trang chủ theo đề xuất của Nam, 4 ô thông tin trên 3 trang | Đã kiểm thử, đã xuất bản | Nút chính dẫn xuống mục chọn nền tảng |
 | Nút Facebook, Shopee, Zalo theo màu nền tảng; nút phụ nổi hơn | Đã kiểm thử, đã xuất bản | Tương phản chữ từ 4,8 trở lên |
-| Đồng bộ "15 ngày làm việc", "đối soát chi phí", "khoảng 20 phút"; canh nút, chống tách dòng | Đã kiểm thử, đã xuất bản | |
+| Đồng bộ "15 ngày làm việc", "đối soát chi phí", "khoảng 20 đến 30 phút"; canh nút, chống tách dòng | Đã kiểm thử, đã xuất bản | |
 | Ảnh chia sẻ trang chủ, Shopee, Checklist (`og-image.jpg`, `og-shopee-ads.jpg`, `og-checklist.jpg`) | Đã xuất bản | Facebook, Zalo có thể còn hiện ảnh cũ một thời gian sau khi đăng |
 | Form gửi lead thật, nút chép dán sang AI | Đã kiểm thử trên web thật | Nam thử ngày 28/12/2026, đều chạy |
 | Bản in PDF chữ đậm, có Zalo và số trang; trang cảm ơn mời nhắn Zalo trước | Đã kiểm thử, đã xuất bản | Lượt 5. Safari không hiện chân trang in, vẫn có mã QR ở cuối |
