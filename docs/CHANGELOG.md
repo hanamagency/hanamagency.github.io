@@ -4,9 +4,23 @@ Ghi mới nhất ở trên cùng. Mỗi lần sửa web thêm một mục gồm:
 
 Phiên bản CSS và JS hiện tại: `site.css?v=10`, `site.js?v=10` (biến `asset_v` trong `_config.yml` dùng cho mục Kiến thức).
 
+## 2026-12-28 (lượt 3): Dò lại toàn web, đồng bộ câu chữ, làm lại 2 ảnh chia sẻ, xuất bản
+
+Nam yêu cầu trong chat ngày 28/12/2026: tự quyết và đồng bộ chỗ "15 ngày", dò lại hình ảnh, câu chữ, bố cục, nút bấm; ổn hết thì đăng. Lượt này xuất bản luôn lượt 1 và lượt 2 cùng ngày. Bản trước đợt này: `0063ba1`. Muốn quay lại thì hoàn tác commit gộp (`git revert -m 1 <mã commit gộp>`).
+
+- Thời hạn báo trước: 3 trang có 4 ô thông tin đều ghi "15 ngày làm việc" ngay ở dòng chữ lớn, khớp trang Chính sách và phần hỏi đáp.
+- Trang Facebook: "đối soát tiền" đổi thành "đối soát chi phí" ở 7 chỗ, khớp trang chủ. Trang Chính sách giữ "Đối soát tiền quảng cáo" vì là văn bản điều khoản.
+- "20 phút" trong câu văn đổi thành "khoảng 20 phút" ở mọi trang.
+- Ghi chú trong khung tính phí (Facebook, Shopee): bỏ câu trùng với dòng ngay bên dưới.
+- `chinh-sach.html`: ghi "Cập nhật tháng 12 năm 2026" vì nội dung Pixel sửa trong tháng 12; phiên bản văn bản đồng ý giữ `v2-2026-10` vì form không đổi. Dòng mô tả Checklist trong menu khớp 5 trang kia.
+- `assets/og-image.jpg`: làm lại theo tiêu đề mới của trang chủ. `assets/og-checklist.jpg`: "Checklist 30 mục khi chạy quảng cáo" (trước là "trước khi chạy").
+- `assets/site.js`: nút nổi "Nhắn tin tư vấn" chỉ hiện sau khi cuộn xuống 480px, để không che ô thông tin và thanh tiến độ. Câu mở đầu của đoạn chép từ Checklist: "Shop tôi vừa làm Checklist".
+- `assets/site.css`: nút ở 3 gói giá và link cuối thẻ giai đoạn thẳng hàng; cột nhãn liên hệ rộng hơn; số liệu trong phiếu mẫu, số điện thoại, mã số hộ kinh doanh, tên HÀ NAM AGENCY không bị tách dòng; đoạn văn không còn dòng cuối đúng một chữ; tiêu đề trang Checklist trên máy tính rộng hơn.
+- Kiểm thử trên máy chủ thử: `jekyll build --safe` không lỗi; 13 trang x 6 khổ 360, 390, 768, 900, 1280, 1440px không tràn ngang, không ảnh hỏng, không lỗi JavaScript; 508 link nội bộ không hỏng; chế độ tối; nút nổi, menu điện thoại, tính phí 10 mức, chọn gói, tự kiểm tra 5 câu, báo lỗi form, tick và lưu Checklist, chép danh sách, đổi tab đều đạt. Chưa gửi form thật (đợt này không đổi form).
+
 ## 2026-12-28 (lượt 2): Viết lại phần đầu trang chủ
 
-Nam gửi bản đề xuất sửa phần đầu trang chủ ngày 28/12/2026. Cùng nhánh `claude/cau-chu-tich-cuc-2026-12-28`, cùng chờ Nam trả lời "duyệt".
+Nam gửi bản đề xuất sửa phần đầu trang chủ ngày 28/12/2026. Cùng nhánh `claude/cau-chu-tich-cuc-2026-12-28`, xuất bản ở lượt 3.
 
 - `index.html`, tiêu đề. Trước: "Quảng cáo đúng chính sách, đo được từng đồng". Sau: "Quảng cáo bài bản, rõ chi phí, rõ kết quả". Lý do: dễ hiểu, không hàm ý đo chính xác tuyệt đối.
 - `index.html`, mô tả tách 2 đoạn ngắn: làm gì cho ai, và cách làm (thống nhất kế hoạch, chi phí, nội dung trước khi chạy; mỗi tuần biết chi phí, khách hỏi, đơn hàng).
@@ -19,7 +33,7 @@ Nam gửi bản đề xuất sửa phần đầu trang chủ ngày 28/12/2026. C
 
 ## 2026-12-28: Câu chữ theo hướng tích cực, màu nút theo nền tảng
 
-Nam nhận xét ngày 28/12/2026: nhiều câu gây cảm giác tiêu cực, thừa hoặc nghe như máy viết; nút của nền tảng nào nên mang màu nền tảng đó. Nhánh `claude/cau-chu-tich-cuc-2026-12-28`, chờ Nam trả lời "duyệt" rồi gộp vào `main`. Bản trước đợt này: `0063ba1`.
+Nam nhận xét ngày 28/12/2026: nhiều câu gây cảm giác tiêu cực, thừa hoặc nghe như máy viết; nút của nền tảng nào nên mang màu nền tảng đó. Nhánh `claude/cau-chu-tich-cuc-2026-12-28`, xuất bản ở lượt 3. Bản trước đợt này: `0063ba1`.
 
 - `qua-tang.html`: viết lại tiêu đề và nội dung các mục theo điều chủ shop đạt được. Trước: "Biết một đơn được tốn tối đa bao nhiêu tiền quảng cáo", dòng "Chưa đạt". Sau: "Xác định ngân sách quảng cáo phù hợp cho mỗi đơn hàng để tối ưu lợi nhuận", dòng gợi ý để làm tốt hơn. Mục 4 Facebook có cách tính ngân sách thử: số mẫu quảng cáo x 3 x chi phí mục tiêu. Số thứ tự, con số ví dụ và phép tính của các mục khác giữ nguyên.
 - `index.html`, `facebook-ads.html`, `shopee-ads.html`, `cam-on.html`, `404.html`, `kien-thuc/index.html`: viết lại câu nói về nỗi lo, khoản mất, lỗi thành điều chủ shop muốn có. Phần "Chưa đạt" trong ví dụ minh họa đổi tên "Điều chỉnh trong kỳ", số liệu giữ nguyên.

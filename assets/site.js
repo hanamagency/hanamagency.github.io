@@ -616,6 +616,10 @@
     b.setAttribute('aria-label', 'Nhắn tin cho HÀ NAM AGENCY qua Zalo hoặc Messenger');
     b.innerHTML = ICON.chat + '<span>Nhắn tin tư vấn</span>';
     b.addEventListener('click', function () { openSheet(b); });
+    // Mới mở trang thì ẩn, cuộn xuống mới hiện, để không che ô thông tin và nút ở màn hình đầu
+    function hien() { b.classList.toggle('cho', window.scrollY < 480); }
+    hien();
+    window.addEventListener('scroll', hien, { passive: true });
     document.body.appendChild(b);
   }
 
@@ -760,7 +764,7 @@
         text.textContent = say('low', 'Bạn bổ sung thêm {n} mục nhé. Nhóm 1 của Checklist 30 mục có sẵn cách tính kèm ví dụ.', missing);
       }
       unsureEl.hidden = !unsure;
-      unsureEl.textContent = unsure ? 'Với ' + unsure + ' câu bạn chưa rõ, buổi kiểm tra 20 phút sẽ cùng bạn tìm câu trả lời.' : '';
+      unsureEl.textContent = unsure ? 'Với ' + unsure + ' câu bạn chưa rõ, buổi kiểm tra khoảng 20 phút sẽ cùng bạn tìm câu trả lời.' : '';
       if (fromUser && answered === total && !reported) {
         reported = true;
         dl({ event: 'self_check_complete', score: yes, unsure_count: unsure });
@@ -820,7 +824,7 @@
       });
       if (!todo.length) { note.textContent = 'Bạn đã tick đủ ' + boxes.length + ' mục rồi. Mỗi tháng bạn xem lại một lần nhé.'; return; }
       var name = platform === 'shopee' ? 'Shopee' : 'Facebook';
-      var out = 'Shop tôi vừa tự chấm Checklist 30 mục cho quảng cáo ' + name + ' của HÀ NAM AGENCY, xong ' + (boxes.length - todo.length) + '/' + boxes.length + '. Các mục cần làm tiếp:\n\n' + todo.join('\n') +
+      var out = 'Shop tôi vừa làm Checklist 30 mục cho quảng cáo ' + name + ' của HÀ NAM AGENCY, xong ' + (boxes.length - todo.length) + '/' + boxes.length + '. Các mục cần làm tiếp:\n\n' + todo.join('\n') +
         '\n\nHãy giúp tôi:\n1. Hỏi tôi những con số cần có (giá bán, giá vốn, tỷ lệ hoàn, chi phí quảng cáo) trước khi lập kế hoạch, không tự bịa số.\n2. Xếp các mục trên theo thứ tự nên làm trước, kèm lý do ngắn.\n3. Chia thành kế hoạch 7 ngày, mỗi ngày tối đa 2 việc, mỗi việc ghi mở mục nào và làm xong thì thấy gì.';
       copyText(out).then(function () { note.textContent = 'Đã chép ' + todo.length + ' mục. Mở ứng dụng AI bạn hay dùng rồi dán vào.'; },
         function () { note.textContent = 'Trình duyệt chưa cho chép. Bạn mở trang này bằng Chrome hoặc Safari rồi bấm lại.'; });
@@ -867,7 +871,7 @@
         t.tabIndex = on ? 0 : -1;
       });
       var r = lists[p].root;
-      if (title && r.getAttribute('data-title')) title.textContent = r.getAttribute('data-title');
+      if (title && r.getAttribute('data-title')) title.textContent = r.getAttribute('data-title').replace(/quảng cáo/g, 'quảng\u00a0cáo');
       if (r.getAttribute('data-doc-title')) document.title = r.getAttribute('data-doc-title');
       // Nút đăng ký ở đầu trang và màu nút theo nền tảng của tab đang mở
       if (r.getAttribute('data-signup')) each('[data-ck-signup]', function (a) { a.setAttribute('href', r.getAttribute('data-signup')); });

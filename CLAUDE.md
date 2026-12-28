@@ -24,7 +24,7 @@ Repo công khai trên GitHub, Nam quyết định giữ công khai (13/10/2026).
 1. Đọc mã thật trước khi kết luận. Không mặc định bản trên máy giống bản trên web.
 2. Đề xuất trước với thay đổi lớn (kiến trúc, CMS, thiết kế lại, quy trình thanh toán thật).
 3. Làm trên nhánh riêng, mở PR nháp vào `main`, gửi ảnh chụp các phần đã sửa.
-4. Chỉ gộp vào `main` khi Nam trả lời đúng chữ "duyệt" (ngoại lệ đã dùng: phiên ngày 16/10/2026 và đợt làm lại web 27/12/2026, Nam đồng ý trong chat cho tự kiểm thử và xuất bản; phiên khác vẫn hỏi).
+4. Chỉ gộp vào `main` khi Nam trả lời đúng chữ "duyệt" (ngoại lệ đã dùng: phiên ngày 16/10/2026 và hai đợt 27/12, 28/12/2026, Nam đồng ý trong chat cho tự kiểm thử và xuất bản; phiên khác vẫn hỏi).
 5. Cập nhật `docs/CHANGELOG.md` và `docs/IMPLEMENTATION_STATUS.md` sau mỗi đợt sửa.
 
 Trước khi sửa luôn `git fetch` và xem nhánh mới nhất, vì có hơn một phiên Claude cùng làm trên repo này. Không ghi đè việc của phiên khác.
@@ -51,15 +51,17 @@ Cách trả lời Nam: tiếng Việt, không dùng ký tự markdown (dấu sao
 - Tài khoản agency: có kênh hỗ trợ riêng của Facebook nên khi có sự cố có thể được xử lý nhanh hơn tài khoản cá nhân (Nam xác nhận 27/12/2026). Luôn kèm ý thời gian và kết quả do Facebook quyết định, không hứa thời gian xử lý.
 - Pixel theo tình huống: shop đã có thì shop giữ và cấp quyền; chưa có thì HÀ NAM AGENCY tạo và quản lý khi chạy quảng cáo; shop chỉ chốt đơn qua tin nhắn thì chưa cần Pixel.
 - Checklist và bài viết phải thực tế: mỗi mục nêu xem ở đâu, số nào là ổn, gợi ý để làm tốt hơn. Không khuyên điều ai cũng biết, không bắt chủ shop ghi chép mỗi ngày.
-- Thương hiệu viết `HÀ&nbsp;NAM&nbsp;AGENCY` trong HTML.
+- Thông tin phải giống nhau ở mọi trang, sửa một chỗ thì tìm và sửa hết: buổi kiểm tra "khoảng 20 phút", miễn phí, 5 suất mỗi tuần, gửi 1 trang nhận xét; bạn duyệt 2 lần (kế hoạch, nội dung); báo cáo và "bảng đối soát chi phí" mỗi thứ Hai; ngừng hợp tác "báo trước 15 ngày làm việc", hoàn trả tiền quảng cáo chưa dùng; bảng giá khớp hàm `feeFor` trong `site.js`.
+- Thương hiệu viết `HÀ&nbsp;NAM&nbsp;AGENCY` trong HTML. Số điện thoại, "20&nbsp;phút" và mã số hộ kinh doanh cũng giữ liền một dòng (`&nbsp;` hoặc `<span class="nb">`). Trong bài viết Markdown gõ bình thường, khuôn bài tự xử lý.
 
 ## Giao diện và mã
 
 - Biến màu ở đầu `assets/site.css`, có chế độ tối. `[hidden] { display: none !important; }` áp toàn web: muốn phần tử có `hidden` vẫn hiện ở một cỡ màn hình thì dùng `!important` trong media query.
 - Màu nút theo nền tảng (Nam chốt 28/12/2026): nút dẫn tới nội dung Facebook dùng `btn-fb` (#0866FF), Shopee dùng `btn-shopee` (#D73211), Zalo dùng `btn-zalo`. Nút phụ `btn-ghost` lấy màu chữ và viền theo `body[data-platform]` qua biến `--nut-phu`; trang chung dùng xanh cổ vịt. Mỗi khung chỉ một nút nổi nhất. Chữ trên nút giữ tương phản từ 4,5 trở lên ở cả chế độ sáng và tối.
 - Menu "Dịch vụ" (`.nav-drop`, mỗi mục có `data-menu`) chép tay ở 5 trang .html và ở `_includes/dau-trang.html`. Sửa menu thì sửa đủ 6 chỗ.
-- Nút liên hệ nổi do `site.js` tạo. Thêm `data-no-float` vào `<body>` để tắt ở một trang.
+- Nút liên hệ nổi do `site.js` tạo, chỉ hiện sau khi cuộn xuống 480px. Thêm `data-no-float` vào `<body>` để tắt ở một trang.
 - Sửa `site.css` hoặc `site.js` thì tăng `?v=` ở mọi trang .html và `asset_v` trong `_config.yml`, trừ khi số hiện tại chưa từng được xuất bản.
+- Ảnh chia sẻ `og-*.jpg` (1200 x 630) có chữ: đổi tiêu đề trang thì làm lại ảnh và sửa `og:image:alt`.
 - Không đổi tên sự kiện đo lường khi chưa hỏi Nam.
 
 ## Kiểm tra trước khi gửi Nam

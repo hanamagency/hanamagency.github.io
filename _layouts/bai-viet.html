@@ -17,7 +17,7 @@ Khuôn một bài viết. Biến trong phần khai báo đầu bài: title, desc
     <nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a> <span aria-hidden="true">›</span> <a href="/kien-thuc/">Kiến thức</a> <span aria-hidden="true">›</span> <span>{{ page.chu_de }}</span></nav>
     <header class="post-head">
       <p class="eyebrow">{{ page.chu_de }}</p>
-      <h1>{{ page.title }}</h1>
+      <h1>{{ page.title | replace: 'quảng cáo', 'quảng&nbsp;cáo' | replace: 'Tết 2027', 'Tết&nbsp;2027' | replace: 'lợi nhuận', 'lợi&nbsp;nhuận' }}</h1>
       <p class="lead">{{ page.description }}</p>
       <div class="post-meta">
         <img src="/assets/nam.jpg" alt="" width="40" height="40" loading="lazy" decoding="async">
@@ -31,7 +31,7 @@ Khuôn một bài viết. Biến trong phần khai báo đầu bài: title, desc
     </header>
 
     <div class="prose">
-{{ content }}
+{{ content | replace: 'HÀ NAM AGENCY', 'HÀ&nbsp;NAM&nbsp;AGENCY' | replace: '0986 219 360', '0986&nbsp;219&nbsp;360' }}
     </div>
 
     <aside class="post-cta" aria-label="Bước tiếp theo">
@@ -53,7 +53,7 @@ Khuôn một bài viết. Biến trong phần khai báo đầu bài: title, desc
         {%- for p in khac limit: 3 %}
         <a class="post-card" href="{{ p.url }}">
           <span class="post-tag">{{ p.chu_de }}</span>
-          <b>{{ p.title }}</b>
+          <b>{{ p.title | replace: 'quảng cáo', 'quảng&nbsp;cáo' | replace: 'Tết 2027', 'Tết&nbsp;2027' | replace: 'lợi nhuận', 'lợi&nbsp;nhuận' }}</b>
           <span class="muted">{{ p.description | strip_html }}</span>
         </a>
         {%- endfor %}

@@ -57,6 +57,7 @@ Tài liệu cho mọi phiên Claude và người làm web sau này. Repo công k
 | Tác giả bài viết | "Lê Nam, HÀ NAM AGENCY". Không ghi "admin" vì người đọc cần biết ai viết. Mục giới thiệu ở trang dịch vụ vẫn ghi "người sáng lập" | 27/12/2026 |
 | Cách viết | Mọi câu chữ của HÀ NAM AGENCY viết theo hướng tích cực, tự nhiên, để khách đọc thấy vui và muốn làm. Bỏ câu gây lo, câu thừa, giọng máy. Cặp câu mẫu ở `CLAUDE.md` mục Quy ước nội dung | 28/12/2026 |
 | Màu nút | Nút Facebook màu Facebook, nút Shopee màu Shopee để dễ nhận ra. Nút khác nổi vừa phải, theo tông kênh | 28/12/2026 |
+| Thời hạn báo trước | Mọi nơi ghi "15 ngày làm việc", khớp trang Chính sách. Không viết gọn thành "15 ngày" | 28/12/2026 |
 | Hướng nội dung | Làm bài Facebook trước, sau đó Shopee, rồi TikTok, Google. Bài phải áp dụng được cho người từng dùng AI: có câu lệnh chép sẵn kèm đáp số để kiểm AI | 27/12/2026 |
 
 ## Cách diễn đạt ưu tiên

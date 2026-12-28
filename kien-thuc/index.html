@@ -9,14 +9,14 @@ page_type: blog_index
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">Kiến thức</p>
-      <h1>{{ page.title }}</h1>
+      <h1>{{ page.title | replace: 'quảng cáo', 'quảng&nbsp;cáo' | replace: 'Tết 2027', 'Tết&nbsp;2027' | replace: 'lợi nhuận', 'lợi&nbsp;nhuận' }}</h1>
       <p class="lead">Viết từ việc vận hành quảng cáo hằng ngày cho chủ shop: cách đọc số liệu, việc nên làm trước, cách giữ tài khoản an toàn. Bài mới được đăng định kỳ.</p>
     </div>
     <div class="post-list">
       {%- for p in site.posts %}
       <a class="post-card" href="{{ p.url }}">
         <span class="post-tag">{{ p.chu_de }}</span>
-        <b>{{ p.title }}</b>
+        <b>{{ p.title | replace: 'quảng cáo', 'quảng&nbsp;cáo' | replace: 'Tết 2027', 'Tết&nbsp;2027' | replace: 'lợi nhuận', 'lợi&nbsp;nhuận' }}</b>
         <span class="muted">{{ p.description | strip_html }}</span>
         <span class="post-date"><time datetime="{{ p.date | date: '%Y-%m-%d' }}">{{ p.date | date: '%d/%m/%Y' }}</time></span>
       </a>
