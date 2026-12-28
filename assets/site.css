@@ -661,6 +661,8 @@ a.sample-tag { text-decoration: none; }
 .prose ul, .prose ol { padding-left: 1.3em; }
 .prose li { margin: 0.4em 0; }
 .prose a { color: var(--brand); text-underline-offset: 3px; }
+.prose img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: var(--r); }
+.prose p:has(> img) { margin: 1.4em 0; }
 .prose blockquote { margin: 1.4em 0; padding: 14px 18px; border-left: 4px solid var(--gold); background: var(--surface-2); border-radius: 0 var(--r) var(--r) 0; }
 .prose blockquote p { margin: 0 0 0.6em; } .prose blockquote p:last-child { margin: 0; }
 .prose table { display: block; width: 100%; overflow-x: auto; border-collapse: collapse; font-size: 0.95rem; margin: 1.4em 0; }

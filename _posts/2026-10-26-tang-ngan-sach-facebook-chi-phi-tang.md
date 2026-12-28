@@ -8,6 +8,7 @@ nen_tang: facebook
 tags: [ngân sách, giai đoạn máy học, chi phí mỗi đơn]
 image: /assets/og-facebook-ads.jpg
 image_alt: Quảng cáo Facebook và Instagram của HÀ NAM AGENCY
+lien_quan: [3-con-so-truoc-khi-tang-ngan-sach, khi-nao-nen-chinh-quang-cao, lam-moi-mau-quang-cao]
 ---
 Chiến dịch đang ra đơn đều, chi phí mỗi đơn ổn là lúc hợp để tăng ngân sách. Khi chi nhiều hơn, chi phí mỗi đơn thường nhích lên. Biết vì sao và biết xem ở đâu, shop sẽ dễ giữ con số này trong mức có lãi.
 

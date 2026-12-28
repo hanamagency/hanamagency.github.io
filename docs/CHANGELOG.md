@@ -2,7 +2,19 @@
 
 Ghi mới nhất ở trên cùng. Mỗi lần sửa web thêm một mục gồm: ngày, file đã sửa, nội dung trước và sau (tóm tắt), lý do, kết quả kiểm thử, trạng thái và việc còn lại. Chỉ ghi "đã xong" khi đã kiểm thử. Thư mục `docs` không xuất bản lên web (khai báo trong `_config.yml`), nhưng vẫn đọc được trên GitHub vì repo công khai. Trước ngày 13/10/2026 file này nằm ở `_ghi_chu/LICH_SU.md`.
 
-Phiên bản CSS và JS hiện tại: `site.css?v=14`, `site.js?v=14` (biến `asset_v` trong `_config.yml` dùng cho mục Kiến thức).
+Phiên bản CSS và JS hiện tại: `site.css?v=15`, `site.js?v=15` (biến `asset_v` trong `_config.yml` dùng cho mục Kiến thức).
+
+## 2026-12-29 (lượt 10): 11 bài Kiến thức về quảng cáo Facebook, hình minh họa, bài liên quan
+
+Nam giao viết và đồng ý đăng luôn trong chat tối 28/12/2026. Bản trước: `a0008a8`.
+
+- 11 bài mới trong `_posts`: báo cáo tuần, tài khoản bị hạn chế, 3 con số trước khi tăng ngân sách, 15 phút mỗi tuần, rà quyền Fanpage, khi nào nên chỉnh, Facebook lệch số kho, nút Quảng cáo bài viết, làm mới mẫu, Pixel, từ tin nhắn đến đơn hàng.
+- `assets/kien-thuc/`: mỗi bài 1 hình minh họa `<slug>.webp` (1080x810) và 1 ảnh chia sẻ `og-<slug>.jpg` (1200x630). Hình tự làm, không dùng logo hay giao diện của nền tảng.
+- `_layouts/bai-viet.html`: thêm `lien_quan: [slug-1, slug-2, slug-3]` ở đầu bài để chọn bài liên quan; hình trong `assets/kien-thuc/` tự có kích thước và tải chậm.
+- `kien-thuc/index.html`, `index.html`: thêm `ghim: true` để giữ một bài đứng đầu danh sách. Đang ghim bài Tết 2027, sau Tết bỏ dòng này.
+- `assets/site.css`: khung hình trong bài. `?v=15`, `asset_v: 15`.
+- Giữ nguyên: giá, form, đo lường, đường dẫn, nội dung các trang dịch vụ.
+- Kiểm thử trên máy: `jekyll build --safe` không lỗi; 11 bài và trang mục lục ở 360, 390, 1280px không tràn ngang, hình hiện đủ; phép tính trong bài tính lại khớp; link nội bộ không hỏng; soát từ cấm đạt.
 
 ## 2026-12-28 (lượt 9): Viết lại nội dung theo bản đề xuất của Nam, đồng bộ các trang còn lại
 

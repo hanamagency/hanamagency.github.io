@@ -8,6 +8,7 @@ nen_tang: facebook
 tags: [phân quyền, bảo mật, Business Manager]
 image: /assets/og-facebook-ads.jpg
 image_alt: Quảng cáo Facebook và Instagram của HÀ NAM AGENCY
+lien_quan: [ra-lai-quyen-quan-tri-fanpage, tai-khoan-quang-cao-bi-han-che, doc-bao-cao-quang-cao-hang-tuan]
 ---
 Khi thuê agency hoặc nhờ người xem giúp tài khoản quảng cáo, bạn chỉ cần cấp đúng quyền họ cần, còn mật khẩu Facebook vẫn do bạn giữ. Mỗi người dùng tài khoản của chính họ, nên shop dễ biết ai đang có quyền gì.
 

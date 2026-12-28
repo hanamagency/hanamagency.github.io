@@ -8,6 +8,8 @@ nen_tang: facebook
 tags: [Tết, ngân sách, lịch chạy quảng cáo]
 image: /assets/og-facebook-ads.jpg
 image_alt: Quảng cáo Facebook và Instagram của HÀ NAM AGENCY
+lien_quan: [3-con-so-truoc-khi-tang-ngan-sach, tang-ngan-sach-facebook-chi-phi-tang, khi-nao-nen-chinh-quang-cao]
+ghim: true
 ---
 Mùng 1 Tết Đinh Mùi là thứ Bảy, 06/02/2027. Với shop giao hàng tận nơi, lịch quảng cáo nên tính theo một mốc sớm hơn: ngày cuối cùng khách đặt mà hàng còn tới kịp trước Tết. Dành phần lớn ngân sách cho những ngày trước mốc này thì đơn giao kịp, khách nhận hàng đúng dịp.
 
