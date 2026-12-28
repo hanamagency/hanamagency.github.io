@@ -2,7 +2,49 @@
 
 Ghi mới nhất ở trên cùng. Mỗi lần sửa web thêm một mục gồm: ngày, file đã sửa, nội dung trước và sau (tóm tắt), lý do, kết quả kiểm thử, trạng thái và việc còn lại. Chỉ ghi "đã xong" khi đã kiểm thử. Thư mục `docs` không xuất bản lên web (khai báo trong `_config.yml`), nhưng vẫn đọc được trên GitHub vì repo công khai. Trước ngày 13/10/2026 file này nằm ở `_ghi_chu/LICH_SU.md`.
 
-Phiên bản CSS và JS hiện tại: `site.css?v=9`, `site.js?v=9` (biến `asset_v` trong `_config.yml` dùng cho mục Kiến thức).
+Phiên bản CSS và JS hiện tại: `site.css?v=10`, `site.js?v=10` (biến `asset_v` trong `_config.yml` dùng cho mục Kiến thức).
+
+## 2026-12-28 (lượt 3): Dò lại toàn web, đồng bộ câu chữ, làm lại 2 ảnh chia sẻ, xuất bản
+
+Nam yêu cầu trong chat ngày 28/12/2026: tự quyết và đồng bộ chỗ "15 ngày", dò lại hình ảnh, câu chữ, bố cục, nút bấm; ổn hết thì đăng. Lượt này xuất bản luôn lượt 1 và lượt 2 cùng ngày. Bản trước đợt này: `0063ba1`. Muốn quay lại thì hoàn tác commit gộp (`git revert -m 1 <mã commit gộp>`).
+
+- Thời hạn báo trước: 3 trang có 4 ô thông tin đều ghi "15 ngày làm việc" ngay ở dòng chữ lớn, khớp trang Chính sách và phần hỏi đáp.
+- Trang Facebook: "đối soát tiền" đổi thành "đối soát chi phí" ở 7 chỗ, khớp trang chủ. Trang Chính sách giữ "Đối soát tiền quảng cáo" vì là văn bản điều khoản.
+- "20 phút" trong câu văn đổi thành "khoảng 20 phút" ở mọi trang.
+- Ghi chú trong khung tính phí (Facebook, Shopee): bỏ câu trùng với dòng ngay bên dưới.
+- `chinh-sach.html`: ghi "Cập nhật tháng 12 năm 2026" vì nội dung Pixel sửa trong tháng 12; phiên bản văn bản đồng ý giữ `v2-2026-10` vì form không đổi. Dòng mô tả Checklist trong menu khớp 5 trang kia.
+- `assets/og-image.jpg`: làm lại theo tiêu đề mới của trang chủ. `assets/og-checklist.jpg`: "Checklist 30 mục khi chạy quảng cáo" (trước là "trước khi chạy").
+- `assets/site.js`: nút nổi "Nhắn tin tư vấn" chỉ hiện sau khi cuộn xuống 480px, để không che ô thông tin và thanh tiến độ. Câu mở đầu của đoạn chép từ Checklist: "Shop tôi vừa làm Checklist".
+- `assets/site.css`: nút ở 3 gói giá và link cuối thẻ giai đoạn thẳng hàng; cột nhãn liên hệ rộng hơn; số liệu trong phiếu mẫu, số điện thoại, mã số hộ kinh doanh, tên HÀ NAM AGENCY không bị tách dòng; đoạn văn không còn dòng cuối đúng một chữ; tiêu đề trang Checklist trên máy tính rộng hơn.
+- Kiểm thử trên máy chủ thử: `jekyll build --safe` không lỗi; 13 trang x 6 khổ 360, 390, 768, 900, 1280, 1440px không tràn ngang, không ảnh hỏng, không lỗi JavaScript; 508 link nội bộ không hỏng; chế độ tối; nút nổi, menu điện thoại, tính phí 10 mức, chọn gói, tự kiểm tra 5 câu, báo lỗi form, tick và lưu Checklist, chép danh sách, đổi tab đều đạt. Chưa gửi form thật (đợt này không đổi form).
+
+## 2026-12-28 (lượt 2): Viết lại phần đầu trang chủ
+
+Nam gửi bản đề xuất sửa phần đầu trang chủ ngày 28/12/2026. Cùng nhánh `claude/cau-chu-tich-cuc-2026-12-28`, xuất bản ở lượt 3.
+
+- `index.html`, tiêu đề. Trước: "Quảng cáo đúng chính sách, đo được từng đồng". Sau: "Quảng cáo bài bản, rõ chi phí, rõ kết quả". Lý do: dễ hiểu, không hàm ý đo chính xác tuyệt đối.
+- `index.html`, mô tả tách 2 đoạn ngắn: làm gì cho ai, và cách làm (thống nhất kế hoạch, chi phí, nội dung trước khi chạy; mỗi tuần biết chi phí, khách hỏi, đơn hàng).
+- `index.html`, nút chính. Trước: "Xem dịch vụ quảng cáo Facebook" dẫn tới `facebook-ads.html`. Sau: "Tìm hiểu dịch vụ quảng cáo" dẫn xuống `#nen-tang` (4 nền tảng, Facebook đứng đầu), màu vàng của thương hiệu vì nút không thuộc riêng nền tảng nào.
+- `index.html`, phiếu minh họa đổi tên "Phiếu rà soát trước khi chạy quảng cáo", kết quả màu xanh khi đạt, màu cam đậm khi cần chỉnh (`.report dd.dat`, `.report dd.chinh`).
+- `index.html`, `facebook-ads.html`, `shopee-ads.html`, 4 ô thông tin: viết thành câu trọn ý, ghi rõ 2 lần duyệt là kế hoạch và nội dung. Giữ "15 ngày làm việc" đúng trang Chính sách.
+- `index.html`: mô tả Google, thẻ chia sẻ (og), dữ liệu cấu trúc theo thông điệp mới; `og:image:alt` ghi đúng chữ trên ảnh.
+- `assets/site.css`: chữ trong 4 ô thẳng hàng, mã số không ngắt dòng, `#nen-tang` không bị thanh trên che.
+- Kiểm thử trên máy chủ thử: `jekyll build --safe` không lỗi; 3 trang x 6 khổ 360, 390, 768, 900, 1280, 1440px không tràn ngang; 508 link nội bộ không hỏng; hai nút dẫn đúng chỗ; chế độ tối đọc được.
+
+## 2026-12-28: Câu chữ theo hướng tích cực, màu nút theo nền tảng
+
+Nam nhận xét ngày 28/12/2026: nhiều câu gây cảm giác tiêu cực, thừa hoặc nghe như máy viết; nút của nền tảng nào nên mang màu nền tảng đó. Nhánh `claude/cau-chu-tich-cuc-2026-12-28`, xuất bản ở lượt 3. Bản trước đợt này: `0063ba1`.
+
+- `qua-tang.html`: viết lại tiêu đề và nội dung các mục theo điều chủ shop đạt được. Trước: "Biết một đơn được tốn tối đa bao nhiêu tiền quảng cáo", dòng "Chưa đạt". Sau: "Xác định ngân sách quảng cáo phù hợp cho mỗi đơn hàng để tối ưu lợi nhuận", dòng gợi ý để làm tốt hơn. Mục 4 Facebook có cách tính ngân sách thử: số mẫu quảng cáo x 3 x chi phí mục tiêu. Số thứ tự, con số ví dụ và phép tính của các mục khác giữ nguyên.
+- `index.html`, `facebook-ads.html`, `shopee-ads.html`, `cam-on.html`, `404.html`, `kien-thuc/index.html`: viết lại câu nói về nỗi lo, khoản mất, lỗi thành điều chủ shop muốn có. Phần "Chưa đạt" trong ví dụ minh họa đổi tên "Điều chỉnh trong kỳ", số liệu giữ nguyên.
+- `_posts/`: viết gọn 4 bài, giữ nguyên đường dẫn và phép tính. Đổi tên 2 bài: "Cách tăng ngân sách quảng cáo Facebook mà vẫn giữ được lợi nhuận", "Quảng cáo Facebook dịp Tết 2027: lịch tăng, nghỉ và chạy lại".
+- `assets/site.css`: thêm biến `--fb-text`, `--shopee-text`, `--nut-phu`; `btn-ghost` có nền, chữ và viền theo nền tảng của trang; tab Checklist và thanh tiến độ theo màu nền tảng.
+- Nút: "Xem dịch vụ quảng cáo Facebook", "Checklist Facebook", "Đăng ký kiểm tra" màu Facebook; "Checklist Shopee" màu Shopee; nút cuối bài viết theo nền tảng của bài, nút Zalo màu Zalo; nút ở trang 404 theo nền tảng.
+- `assets/site.js`: chữ nhận xét của Checklist và tự kiểm tra. Khóa lưu, ngưỡng 16 và 24, tên sự kiện đo lường giữ nguyên.
+- `assets/og-shopee-ads.jpg`: chữ mới "Nắm rõ lợi nhuận từng sản phẩm".
+- `?v=10`, `asset_v: 10`; `sitemap.xml` cập nhật ngày sửa.
+- Giữ nguyên: giá, số điện thoại, form, `consent_version`, menu, 2 cách thanh toán, đo lường, ý không hứa kết quả.
+- Kiểm thử trên máy chủ thử: `jekyll build --safe` không lỗi; 13 trang x 5 khổ 360, 390, 900, 1280, 1440px không tràn ngang; 508 link nội bộ không hỏng; tick, lưu sau khi tải lại, chép danh sách, đổi tab, tự kiểm tra 5 câu, báo lỗi form đều đạt; soát từ cấm đạt; đọc lại bằng mắt 421 chỗ đổi. Chưa gửi form thật, chưa kiểm link ngoài ở đợt này.
 
 ## 2026-12-27: Làm lại Checklist, tự kiểm tra, bài viết; Pixel theo tình huống
 
