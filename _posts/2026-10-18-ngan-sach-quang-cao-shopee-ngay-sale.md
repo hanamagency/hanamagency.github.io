@@ -115,5 +115,3 @@ Sau đó xếp sản phẩm vào 3 nhóm: nên đẩy ngày sale, chỉ giữ nh
 - Dịch Vụ Hiển Thị Shopee: [Cách tính doanh số trong báo cáo quảng cáo](https://ads.shopee.vn/learn/faq/396/2187)
 
 Shopee thay đổi tính năng và phí khá thường xuyên, nên xem lại trong Kênh Người Bán trước mỗi đợt sale.
-
-*Cập nhật 28/12/2026: viết gọn và dễ đọc hơn. Ngày 27/12/2026: viết lại theo cách chạy Tối đa Doanh thu hiện nay (đặt ROAS mục tiêu thay cho giá thầu từng từ khóa), thêm bảng tính hòa vốn ngày sale và câu lệnh nhờ AI tính giúp.*

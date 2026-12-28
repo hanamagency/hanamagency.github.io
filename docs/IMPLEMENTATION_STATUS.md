@@ -1,10 +1,17 @@
 # Trạng thái triển khai
 
-Cập nhật: 28/12/2026, lượt 5 (Checklist, bản in PDF, trang cảm ơn, đã xuất bản, xem `CHANGELOG.md`). Đợt 16/10 (nhánh `claude/xac-nhan-lead-va-noi-dung-2026-10-16`) Nam giao toàn quyền, Claude tự kiểm thử và xuất bản. PR số 3 đã gộp ngày 13/10/2026.
+Cập nhật: 28/12/2026, lượt 9 (viết lại nội dung theo bản đề xuất của Nam, xem `CHANGELOG.md`). Đợt 16/10 (nhánh `claude/xac-nhan-lead-va-noi-dung-2026-10-16`) Nam giao toàn quyền, Claude tự kiểm thử và xuất bản. PR số 3 đã gộp ngày 13/10/2026.
 
 Ý nghĩa trạng thái: Đã kiểm tra (đã đọc mã, đối chiếu), Đã sửa (đã đổi mã), Đã kiểm thử (đã chạy thử và đạt), Chờ xác nhận (chờ Nam quyết), Chờ quyền truy cập (cần tài khoản Nam), Chưa triển khai.
 
 "Đã kiểm thử" ở đây là kiểm trên máy chủ thử trước khi gộp. Các hạng mục trong bảng "Trên web" đã lên web thật cùng PR số 3.
+
+## Đợt 28/12/2026, lượt 9: nội dung theo bản đề xuất của Nam
+
+| Hạng mục | Trạng thái | Ghi chú |
+|---|---|---|
+| Trang chủ, Facebook, Shopee, Checklist mục 11 và 14, Chính sách, 3 bài Kiến thức | Đã kiểm thử, đã xuất bản | Nam đồng ý trong chat 28/12/2026 |
+| Tài khoản agency, đợt chuyển ngân sách 10 ngày, hoàn trả sau đối soát, quyền theo dõi Pixel | Đã kiểm thử, đã xuất bản | Theo lời Nam 28/12/2026 |
 
 ## Đợt 28/12/2026: câu chữ tích cực, màu nút theo nền tảng
 

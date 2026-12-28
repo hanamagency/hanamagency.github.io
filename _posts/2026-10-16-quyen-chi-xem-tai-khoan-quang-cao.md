@@ -82,9 +82,9 @@ Gỡ quyền cũng ở chính chỗ này. Theo Meta, thay đổi trên tài kho�
 ## Khi thuê chạy quảng cáo thì cấp gì
 
 - **Chạy trên tài khoản quảng cáo của bạn:** cấp Quản lý chiến dịch là đủ. Quyền đổi thanh toán và thêm người vẫn do bạn giữ.
-- **Chạy trên tài khoản của agency:** bạn chỉ cần cấp quyền quảng cáo cho Fanpage.
+- **Chạy trên tài khoản của agency:** bạn chỉ cần cấp quyền quảng cáo cho Fanpage, Fanpage vẫn đứng tên bạn.
 - **Shop đã có mã theo dõi (Pixel):** giữ Pixel trong tài khoản của mình, cấp quyền cho bên chạy dùng.
-- **Shop bán qua website mà chưa có Pixel:** để bên chạy tạo và quản lý trong lúc hợp tác sẽ gọn hơn, vì họ cập nhật được ngay khi cần. Hỏi trước một câu: khi ngừng hợp tác thì Pixel và dữ liệu được bàn giao thế nào.
+- **Shop bán qua website mà chưa có Pixel:** để bên chạy tạo trong tài khoản của họ và cấp quyền cho shop theo dõi cùng sẽ gọn hơn, vì họ cập nhật được ngay khi cần. Hỏi trước một câu: khi ngừng hợp tác thì Pixel và dữ liệu được bàn giao thế nào.
 
 Với quảng cáo Shopee, Kênh Người Bán có tính năng tài khoản phụ để phân quyền theo từng việc. Shop chưa dùng được tính năng này thì xem cùng nhau qua chia sẻ màn hình: bạn mở shop trên máy của mình, mật khẩu vẫn do bạn giữ.
 
@@ -96,5 +96,3 @@ Với quảng cáo Shopee, Kênh Người Bán có tính năng tài khoản ph�
 - Trung tâm trợ giúp doanh nghiệp của Meta: [Trang chủ hỗ trợ doanh nghiệp](https://www.facebook.com/business/help/28817317414622604)
 
 Tên nút và vị trí mục có thể khác đôi chút tùy phiên bản giao diện.
-
-*Cập nhật 28/12/2026: viết gọn và dễ đọc hơn. Ngày 27/12/2026: sửa các bước theo giao diện hiện tại của Meta, thêm tình huống hay gặp, quyền truy cập tạm thời và tin nhắn mẫu.*

@@ -31,7 +31,7 @@
   --cta: var(--gold); --cta-ink: var(--gold-ink);
   --fb-text: #0A55CF; --shopee-text: #B92A0D; /* chữ và viền nút phụ trên trang Facebook, Shopee */
   --nut-phu: var(--brand);
-  --f-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --f-display: "Fraunces", "Times New Roman", Georgia, serif;
   --f-body: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   --f-data: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   --ng-nen: 93%; --ng-vien: 80%; --ng-chu: 23%; /* ngành hàng: độ sáng nền, viền, chữ */
@@ -407,6 +407,8 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .ck-item b { display: block; }
 .ck-item b::before { content: counter(ck) ". "; }
 .ck-item span { display: block; color: var(--muted); font-size: 0.92rem; }
+.ck-item .ck-xem { margin-top: 4px; padding-left: 18px; }
+.ck-item .ck-xem > span { display: list-item; list-style: disc outside; }
 .ck-item .fix { margin-top: 8px; padding-left: 10px; border-left: 3px solid var(--gold); color: var(--ink); }
 .ck-item .fix em { font-style: normal; font-weight: 600; }
 .ck-item:has(input:checked) .fix { display: none; }
