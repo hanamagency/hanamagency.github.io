@@ -51,8 +51,8 @@ Cách trả lời Nam: tiếng Việt, không dùng ký tự markdown (dấu sao
 - Tài khoản agency: có kênh hỗ trợ riêng của Facebook nên khi có sự cố có thể được xử lý nhanh hơn tài khoản cá nhân (Nam xác nhận 27/12/2026). Luôn kèm ý thời gian và kết quả do Facebook quyết định, không hứa thời gian xử lý.
 - Pixel theo tình huống: shop đã có thì shop giữ và cấp quyền; chưa có thì HÀ NAM AGENCY tạo và quản lý khi chạy quảng cáo; shop chỉ chốt đơn qua tin nhắn thì chưa cần Pixel.
 - Checklist và bài viết phải thực tế: mỗi mục nêu xem ở đâu, số nào là ổn, gợi ý để làm tốt hơn. Không khuyên điều ai cũng biết, không bắt chủ shop ghi chép mỗi ngày.
-- Thông tin phải giống nhau ở mọi trang, sửa một chỗ thì tìm và sửa hết: buổi kiểm tra "khoảng 20 phút", miễn phí, 5 suất mỗi tuần, gửi 1 trang nhận xét; bạn duyệt 2 lần (kế hoạch, nội dung); báo cáo và "bảng đối soát chi phí" mỗi thứ Hai; ngừng hợp tác "báo trước 15 ngày làm việc", hoàn trả tiền quảng cáo chưa dùng; bảng giá khớp hàm `feeFor` trong `site.js`.
-- Thương hiệu viết `HÀ&nbsp;NAM&nbsp;AGENCY` trong HTML. Số điện thoại, "20&nbsp;phút" và mã số hộ kinh doanh cũng giữ liền một dòng (`&nbsp;` hoặc `<span class="nb">`). Trong bài viết Markdown gõ bình thường, khuôn bài tự xử lý.
+- Thông tin phải giống nhau ở mọi trang, sửa một chỗ thì tìm và sửa hết: buổi kiểm tra "khoảng 20 đến 30 phút", miễn phí, 5 suất mỗi tuần, gửi 1 trang nhận xét; bạn duyệt 2 lần (kế hoạch, nội dung); báo cáo và "bảng đối soát chi phí" mỗi thứ Hai; ngừng hợp tác "báo trước 15 ngày làm việc", hoàn trả tiền quảng cáo chưa dùng; bảng giá khớp hàm `feeFor` trong `site.js`.
+- Thương hiệu viết `HÀ&nbsp;NAM&nbsp;AGENCY` trong HTML. Số điện thoại, "30&nbsp;phút" và mã số hộ kinh doanh cũng giữ liền một dòng (`&nbsp;` hoặc `<span class="nb">`). Trong bài viết Markdown gõ bình thường, khuôn bài tự xử lý.
 
 ## Giao diện và mã
 

@@ -764,7 +764,7 @@
         text.textContent = say('low', 'Bạn bổ sung thêm {n} mục nhé. Nhóm 1 của Checklist 30 mục có sẵn cách tính kèm ví dụ.', missing);
       }
       unsureEl.hidden = !unsure;
-      unsureEl.textContent = unsure ? 'Với ' + unsure + ' câu bạn chưa rõ, buổi kiểm tra khoảng 20 phút sẽ cùng bạn tìm câu trả lời.' : '';
+      unsureEl.textContent = unsure ? 'Với ' + unsure + ' câu bạn chưa rõ, buổi kiểm tra khoảng 20 đến 30 phút sẽ cùng bạn tìm câu trả lời.' : '';
       if (fromUser && answered === total && !reported) {
         reported = true;
         dl({ event: 'self_check_complete', score: yes, unsure_count: unsure });
