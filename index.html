@@ -40,7 +40,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16.png">
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<link rel="stylesheet" href="assets/site.css?v=14">
+<link rel="stylesheet" href="assets/site.css?v=15">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -354,7 +354,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <p class="lead">Viết từ việc vận hành quảng cáo hằng ngày: cách đọc số liệu, việc nên làm trước, cách giữ tài khoản an toàn.</p>
       </div>
       <div class="post-list">
-        {%- for p in site.posts limit: 3 %}
+        {%- comment -%} ghim: true ở đầu bài thì bài đó đứng đầu danh sách {%- endcomment -%}
+        {%- assign ghim = site.posts | where: "ghim", true -%}{%- assign con_lai = site.posts | where_exp: "p", "p.ghim != true" -%}{%- assign ds = ghim | concat: con_lai -%}
+        {%- for p in ds limit: 3 %}
         <a class="post-card" href="{{ p.url }}">
           <span class="post-tag">{{ p.chu_de }}</span>
           <b>{{ p.title | replace: 'quảng cáo', 'quảng&nbsp;cáo' | replace: 'Tết 2027', 'Tết&nbsp;2027' | replace: 'lợi nhuận', 'lợi&nbsp;nhuận' }}</b>
@@ -507,6 +509,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <a class="btn btn-cta" href="#lien-he">Nhận tư vấn</a>
 </nav>
 
-<script src="assets/site.js?v=14" defer></script>
+<script src="assets/site.js?v=15" defer></script>
 </body>
 </html>

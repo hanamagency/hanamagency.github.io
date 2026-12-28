@@ -1,10 +1,17 @@
 # Trạng thái triển khai
 
-Cập nhật: 28/12/2026, lượt 9 (viết lại nội dung theo bản đề xuất của Nam, xem `CHANGELOG.md`). Đợt 16/10 (nhánh `claude/xac-nhan-lead-va-noi-dung-2026-10-16`) Nam giao toàn quyền, Claude tự kiểm thử và xuất bản. PR số 3 đã gộp ngày 13/10/2026.
+Cập nhật: 29/12/2026, lượt 10 (17 bài Kiến thức về quảng cáo Facebook, xem `CHANGELOG.md`). Đợt 16/10 (nhánh `claude/xac-nhan-lead-va-noi-dung-2026-10-16`) Nam giao toàn quyền, Claude tự kiểm thử và xuất bản. PR số 3 đã gộp ngày 13/10/2026.
 
 Ý nghĩa trạng thái: Đã kiểm tra (đã đọc mã, đối chiếu), Đã sửa (đã đổi mã), Đã kiểm thử (đã chạy thử và đạt), Chờ xác nhận (chờ Nam quyết), Chờ quyền truy cập (cần tài khoản Nam), Chưa triển khai.
 
 "Đã kiểm thử" ở đây là kiểm trên máy chủ thử trước khi gộp. Các hạng mục trong bảng "Trên web" đã lên web thật cùng PR số 3.
+
+## Đợt 29/12/2026, lượt 10: 17 bài Kiến thức về quảng cáo Facebook
+
+| Hạng mục | Trạng thái | Ghi chú |
+|---|---|---|
+| 17 bài mới, 17 hình minh họa, 17 ảnh chia sẻ | Đã kiểm thử, đã xuất bản | Nam giao viết và đăng trong chat 28/12/2026 |
+| Bài liên quan (`lien_quan`), ghim bài (`ghim`) | Đã kiểm thử, đã xuất bản | Sau Tết 2027 bỏ `ghim: true` ở bài Tết |
 
 ## Đợt 28/12/2026, lượt 9: nội dung theo bản đề xuất của Nam
 
@@ -35,7 +42,7 @@ Cập nhật: 28/12/2026, lượt 9 (viết lại nội dung theo bản đề xu
 | Pixel theo tình huống, câu tài khoản agency | Đã kiểm thử, xuất bản cùng đợt | |
 | Viết lại 3 bài cũ, thêm bài Tết | Đã kiểm thử, xuất bản cùng đợt | Sau Tết 2027 cần sửa hoặc gỡ bài Tết khỏi khối bài mới |
 | Lịch vận chuyển Tết 2027 trong bài Tết | Chờ thông tin | Đang ước lượng theo lịch GHN Tết 2026, có ghi rõ trong bài |
-| Bài "Từ tin nhắn đến đơn hàng" (tên mới 28/12) | Chờ xác nhận | Bản nháp ngoài repo, dự kiến 08/01/2027 |
+| Bài "Từ tin nhắn đến đơn hàng" (tên mới 28/12) | Đã xuất bản 29/12/2026 | Lượt 10 |
 | Ảnh chia sẻ của Checklist (`og-checklist.jpg`) | Đã xuất bản 28/12/2026 | Chữ mới "khi chạy quảng cáo" |
 | Đo lượt bấm nút chép | Chưa triển khai | Cần thêm trình kích hoạt trong GTM |
 

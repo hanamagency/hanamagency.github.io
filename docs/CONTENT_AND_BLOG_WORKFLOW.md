@@ -44,7 +44,9 @@ image_alt: Mô tả ảnh chia sẻ
 
 - `chu_de`: Facebook Ads, Shopee Ads, TikTok Ads, Google Ads, Đo lường, Bảo mật tài khoản, Kinh nghiệm chủ shop.
 - `nen_tang`: `facebook`, `shopee` hoặc `chung`. Quyết định khối "Bước tiếp theo" cuối bài dẫn tới đâu.
-- `image`: ảnh chia sẻ 1200x630. Chưa có ảnh riêng thì dùng ảnh của trang dịch vụ.
+- `lien_quan`: 3 slug bài liên quan, ví dụ `[pixel-shop-nao-nen-co, khi-nao-nen-chinh-quang-cao]`. Không khai thì web lấy 3 bài mới nhất.
+- `ghim: true`: giữ bài đứng đầu mục Kiến thức và trang chủ, chỉ dùng cho bài theo mùa, hết mùa thì bỏ.
+- `image`: ảnh chia sẻ 1200x630, tên `/assets/kien-thuc/og-<slug>.jpg`. Chưa có ảnh riêng thì dùng ảnh của trang dịch vụ.
 - Sửa nội dung bài đã đăng thì thêm `updated: 2026-11-01`.
 
 3. Ảnh trong bài: đặt ở `assets/kien-thuc/`, rộng tối đa 1200px, dạng .jpg hoặc .webp, dưới 200KB, luôn có mô tả: `![Mô tả ảnh](/assets/kien-thuc/ten-anh.jpg)`. Chỉ dùng ảnh tự chụp, tự làm hoặc có quyền dùng.

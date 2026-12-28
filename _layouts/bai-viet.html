@@ -31,7 +31,7 @@ Khuôn một bài viết. Biến trong phần khai báo đầu bài: title, desc
     </header>
 
     <div class="prose">
-{{ content | replace: 'HÀ NAM AGENCY', 'HÀ&nbsp;NAM&nbsp;AGENCY' | replace: '0986 219 360', '0986&nbsp;219&nbsp;360' }}
+{{ content | replace: 'HÀ NAM AGENCY', 'HÀ&nbsp;NAM&nbsp;AGENCY' | replace: '0986 219 360', '0986&nbsp;219&nbsp;360' | replace: '<img src="/assets/kien-thuc/', '<img width="1080" height="810" loading="lazy" decoding="async" src="/assets/kien-thuc/' }}
     </div>
 
     <aside class="post-cta" aria-label="Bước tiếp theo">
@@ -45,10 +45,12 @@ Khuôn một bài viết. Biến trong phần khai báo đầu bài: title, desc
       <p class="muted">Xem thêm: <a href="{{ dv_trang }}">{{ dv_trang_ten }}</a> · <a href="/qua-tang.html{% if page.nen_tang == 'shopee' %}#shopee{% elsif page.nen_tang == 'facebook' %}#facebook{% endif %}">Checklist 30 mục miễn phí</a></p>
     </aside>
 
-    {%- assign khac = site.posts | where_exp: "p", "p.url != page.url" -%}
+    {%- comment -%} lien_quan: danh sách slug bài liên quan ở đầu bài, ví dụ [slug-1, slug-2]. Không khai thì lấy 3 bài mới nhất. {%- endcomment -%}
+    {%- if page.lien_quan -%}{%- assign khac = "" | split: "" -%}{%- for s in page.lien_quan -%}{%- assign tim = site.posts | where: "slug", s -%}{%- assign khac = khac | concat: tim -%}{%- endfor -%}
+    {%- else -%}{%- assign khac = site.posts | where_exp: "p", "p.url != page.url" -%}{%- endif -%}
     {%- if khac.size > 0 %}
     <section class="post-more" aria-labelledby="bai-khac">
-      <h2 id="bai-khac">Bài viết khác</h2>
+      <h2 id="bai-khac">{% if page.lien_quan %}Bài liên quan{% else %}Bài viết khác{% endif %}</h2>
       <div class="post-list">
         {%- for p in khac limit: 3 %}
         <a class="post-card" href="{{ p.url }}">
