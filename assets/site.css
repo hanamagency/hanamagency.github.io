@@ -197,7 +197,7 @@ p { margin: 0; }
 .hero .eyebrow { color: var(--gold); }
 .hero h1 { color: var(--band-ink); }
 .hero h1 em { font-style: normal; color: var(--gold); }
-.hero .lead { color: var(--band-muted); }
+.hero .lead { color: var(--band-muted); text-wrap: pretty; }
 .hero-copy { display: grid; gap: 20px; min-width: 0; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
 .chips li { display: inline-flex; align-items: center; gap: 6px; font-size: 0.88rem; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--band-line); color: var(--band-ink); }
@@ -212,6 +212,8 @@ p { margin: 0; }
 .report .row { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 1px dashed var(--line); font-size: 0.93rem; }
 .report dt { color: var(--muted); }
 .report dd { margin: 0; font-family: var(--f-data); font-variant-numeric: tabular-nums; font-weight: 500; text-align: right; }
+.report dd.dat { color: var(--ok); }
+.report dd.chinh { color: var(--warn); }
 .report .delta { font-size: 0.78rem; margin-left: 6px; }
 .report .delta.up { color: var(--ok); }
 .report .next { margin-top: 12px; font-size: 0.85rem; background: var(--surface-2); border-radius: 8px; padding: 10px 92px 10px 12px; min-height: 64px; }
@@ -231,7 +233,7 @@ p { margin: 0; }
 
 .facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
 @media (min-width: 800px) { .facts { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-.fact { background: var(--surface); padding: 18px 16px; display: grid; gap: 4px; }
+.fact { background: var(--surface); padding: 18px 16px; display: grid; gap: 8px; align-content: start; }
 .fact b { font-family: var(--f-display); font-size: 1.9rem; line-height: 1; color: var(--brand); }
 .fact span { font-size: 0.9rem; color: var(--muted); }
 
@@ -556,7 +558,8 @@ a.sample-tag { text-decoration: none; }
 .trust-line { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 16px; font-size: 0.9rem; color: var(--muted); list-style: none; padding: 0; }
 .trust-line li { display: inline-flex; align-items: center; gap: 8px; }
 .trust-line svg { width: 18px; height: 18px; color: var(--ok); flex: none; }
-.trust-line b { color: var(--ink); font-weight: 600; }
+.trust-line b { color: var(--ink); font-weight: 600; white-space: nowrap; }
+#nen-tang { scroll-margin-top: 32px; }
 
 /* Đăng ký nhanh 2 ô */
 .quick { display: grid; gap: 24px; }

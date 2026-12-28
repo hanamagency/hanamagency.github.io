@@ -11,6 +11,7 @@ Cập nhật: 28/12/2026 (viết lại câu chữ theo hướng tích cực, mà
 | Hạng mục | Trạng thái | Ghi chú |
 |---|---|---|
 | Viết lại 421 chỗ trên 11 trang theo hướng tích cực | Đã kiểm thử, chờ xác nhận | Chờ Nam trả lời "duyệt" rồi gộp vào `main` |
+| Phần đầu trang chủ theo đề xuất của Nam, 4 ô thông tin trên 3 trang | Đã kiểm thử, chờ xác nhận | Nút chính dẫn xuống mục chọn nền tảng |
 | Nút Facebook, Shopee, Zalo theo màu nền tảng; nút phụ nổi hơn | Đã kiểm thử, chờ xác nhận | Tương phản chữ từ 4,8 trở lên |
 | Ảnh chia sẻ trang Shopee (`og-shopee-ads.jpg`) | Đã sửa, chờ xác nhận | Facebook, Zalo có thể còn hiện ảnh cũ một thời gian sau khi đăng |
 | Form gửi lead thật sau đợt này | Chưa kiểm thử | Không đổi form. Nên gửi thử 1 lead trước khi chạy quảng cáo |

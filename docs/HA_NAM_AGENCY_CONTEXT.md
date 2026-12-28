@@ -7,6 +7,8 @@ Tài liệu cho mọi phiên Claude và người làm web sau này. Repo công k
 - HÀ NAM AGENCY (đăng ký: HỘ KINH DOANH HÀ NAM) chạy quảng cáo Facebook và Instagram, Shopee, TikTok, Google cho chủ shop, cửa hàng và doanh nghiệp nhỏ.
 - Khẩu hiệu: "Đồng hành tăng trưởng".
 - Người sáng lập là Lê Nam (trên web gọi ngắn là Nam), trực tiếp tư vấn, lên chiến dịch, soát nội dung và viết báo cáo. Quy mô nhỏ, làm việc trực tiếp với chủ shop. Không trình bày như một đội ngũ lớn.
+- Ba giá trị web cần truyền tải (Nam, 28/12/2026): minh bạch (rõ ngân sách, chi phí, kết quả), có quy trình (kế hoạch, rà soát, trao đổi trước khi chạy, theo dõi khi chạy), có số liệu (báo cáo tới đơn hàng và chi phí thực tế khi có dữ liệu đo phù hợp).
+- Thông điệp đầu trang chủ: "Quảng cáo bài bản, rõ chi phí, rõ kết quả". Không viết câu hàm ý đo chính xác tuyệt đối như "đo được từng đồng".
 - Điểm khác biệt đang nói trên web: đo được quảng cáo ra bao nhiêu đơn, soát nội dung theo chính sách trước khi chạy (2 lần duyệt), báo cáo và bảng đối soát mỗi thứ Hai, tăng ngân sách từng bước theo số liệu.
 
 ## Khách hàng mục tiêu

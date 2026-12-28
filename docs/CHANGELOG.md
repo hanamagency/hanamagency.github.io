@@ -4,6 +4,19 @@ Ghi mới nhất ở trên cùng. Mỗi lần sửa web thêm một mục gồm:
 
 Phiên bản CSS và JS hiện tại: `site.css?v=10`, `site.js?v=10` (biến `asset_v` trong `_config.yml` dùng cho mục Kiến thức).
 
+## 2026-12-28 (lượt 2): Viết lại phần đầu trang chủ
+
+Nam gửi bản đề xuất sửa phần đầu trang chủ ngày 28/12/2026. Cùng nhánh `claude/cau-chu-tich-cuc-2026-12-28`, cùng chờ Nam trả lời "duyệt".
+
+- `index.html`, tiêu đề. Trước: "Quảng cáo đúng chính sách, đo được từng đồng". Sau: "Quảng cáo bài bản, rõ chi phí, rõ kết quả". Lý do: dễ hiểu, không hàm ý đo chính xác tuyệt đối.
+- `index.html`, mô tả tách 2 đoạn ngắn: làm gì cho ai, và cách làm (thống nhất kế hoạch, chi phí, nội dung trước khi chạy; mỗi tuần biết chi phí, khách hỏi, đơn hàng).
+- `index.html`, nút chính. Trước: "Xem dịch vụ quảng cáo Facebook" dẫn tới `facebook-ads.html`. Sau: "Tìm hiểu dịch vụ quảng cáo" dẫn xuống `#nen-tang` (4 nền tảng, Facebook đứng đầu), màu vàng của thương hiệu vì nút không thuộc riêng nền tảng nào.
+- `index.html`, phiếu minh họa đổi tên "Phiếu rà soát trước khi chạy quảng cáo", kết quả màu xanh khi đạt, màu cam đậm khi cần chỉnh (`.report dd.dat`, `.report dd.chinh`).
+- `index.html`, `facebook-ads.html`, `shopee-ads.html`, 4 ô thông tin: viết thành câu trọn ý, ghi rõ 2 lần duyệt là kế hoạch và nội dung. Giữ "15 ngày làm việc" đúng trang Chính sách.
+- `index.html`: mô tả Google, thẻ chia sẻ (og), dữ liệu cấu trúc theo thông điệp mới; `og:image:alt` ghi đúng chữ trên ảnh.
+- `assets/site.css`: chữ trong 4 ô thẳng hàng, mã số không ngắt dòng, `#nen-tang` không bị thanh trên che.
+- Kiểm thử trên máy chủ thử: `jekyll build --safe` không lỗi; 3 trang x 6 khổ 360, 390, 768, 900, 1280, 1440px không tràn ngang; 508 link nội bộ không hỏng; hai nút dẫn đúng chỗ; chế độ tối đọc được.
+
 ## 2026-12-28: Câu chữ theo hướng tích cực, màu nút theo nền tảng
 
 Nam nhận xét ngày 28/12/2026: nhiều câu gây cảm giác tiêu cực, thừa hoặc nghe như máy viết; nút của nền tảng nào nên mang màu nền tảng đó. Nhánh `claude/cau-chu-tich-cuc-2026-12-28`, chờ Nam trả lời "duyệt" rồi gộp vào `main`. Bản trước đợt này: `0063ba1`.
