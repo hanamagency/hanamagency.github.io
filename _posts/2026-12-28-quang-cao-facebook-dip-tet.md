@@ -1,7 +1,7 @@
 ---
 title: "Quảng cáo Facebook dịp Tết 2027: lịch tăng, nghỉ và chạy lại"
 description: Lấy ngày cuối còn giao kịp hàng làm mốc, rồi tính ngược ra ngân sách, lịch duyệt mẫu, ngày nghỉ và ngày chạy lại quảng cáo Facebook dịp Tết 2027.
-date: 2026-12-27 21:00:00 +0700
+date: 2026-12-28 08:00:00 +0700
 updated: 2026-12-28
 chu_de: Facebook Ads
 nen_tang: facebook

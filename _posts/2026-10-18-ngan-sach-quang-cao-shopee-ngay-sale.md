@@ -1,7 +1,7 @@
 ---
 title: Chia ngân sách quảng cáo Shopee trước, trong và sau ngày sale
 description: Cách tính ROAS hòa vốn theo giá sale, đặt hai tính năng tự động của Shopee và chia ngân sách quảng cáo trước, trong, sau ngày sale, kèm ví dụ bằng số.
-date: 2026-10-13 08:10:00 +0700
+date: 2026-10-18 08:10:00 +0700
 updated: 2026-12-28
 chu_de: Shopee Ads
 nen_tang: shopee
@@ -79,7 +79,7 @@ Shop dùng bảng này làm điểm bắt đầu rồi chỉnh theo số của m
 
 ### Sau ngày sale
 
-- **Kiểm ROAS mục tiêu và ngân sách của từng sản phẩm** đã về mức ngày thường chưa. Trang chi tiết quảng cáo có Lịch sử Hoạt động, xem được lần nào do hệ thống tự chỉnh.
+- **Kiểm ROAS mục tiêu và ngân sách của từng sản phẩm** đã về mức ngày thường chưa. Xem kỹ hơn ở các quảng cáo có bật tính năng tự tăng ngân sách trong ngày sale.
 - **Đổi lại giá thì đổi lại ROAS.** Hết voucher, mức hòa vốn quay về 4 như ví dụ ở bước 1.
 - **Tính lợi nhuận sau khoảng 7 ngày.** Đơn hủy và đơn trả của đợt sale về sau, nên chờ ít ngày thì con số sát thực tế hơn.
 - **Ghi lại 4 con số cho đợt sau:** tiền quảng cáo, số đơn giao thành công, giờ có nhiều đơn nhất, phân loại hết hàng sớm nhất.

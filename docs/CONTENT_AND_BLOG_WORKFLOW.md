@@ -16,7 +16,7 @@ Forum (người dùng tự đăng, bình luận) không làm: web tĩnh không c
 
 ## Cấu trúc file
 
-- `_posts/NĂM-THÁNG-NGÀY-ten-bai-khong-dau.md`: mỗi bài một file. Phần sau ngày là đường dẫn bài, ví dụ `_posts/2026-10-13-quyen-chi-xem-tai-khoan-quang-cao.md` thành `/kien-thuc/quyen-chi-xem-tai-khoan-quang-cao/`. Đã đăng thì không đổi tên file, vì đổi tên là đổi đường dẫn.
+- `_posts/NĂM-THÁNG-NGÀY-ten-bai-khong-dau.md`: mỗi bài một file. Phần sau ngày là đường dẫn bài, ví dụ `_posts/2026-10-16-quyen-chi-xem-tai-khoan-quang-cao.md` thành `/kien-thuc/quyen-chi-xem-tai-khoan-quang-cao/`. Đã đăng thì không đổi tên file, vì đổi tên là đổi đường dẫn.
 - `_layouts/bai-viet.html`: khuôn bài viết (đường dẫn, tác giả, thời gian đọc, khối Bước tiếp theo theo nền tảng, bài viết khác).
 - `_layouts/trang.html`: khuôn chung (thẻ meta, Open Graph, schema.org BlogPosting và BreadcrumbList, GTM).
 - `_includes/dau-trang.html`, `_includes/chan-trang.html`: đầu trang, chân trang. Menu Dịch vụ ở đây phải giống menu trong 5 trang .html.
@@ -72,8 +72,8 @@ image_alt: Mô tả ảnh chia sẻ
 ## Chủ đề
 
 Đã đăng:
-- 13/10/2026, viết lại 27/12 và 28/12/2026: tăng ngân sách Facebook; chia ngân sách Shopee ngày sale; quyền chỉ xem tài khoản quảng cáo
-- 27/12/2026: quảng cáo Facebook dịp Tết (sau Tết 2027 sửa tiêu đề, bảng ngày hoặc gỡ khỏi khối bài mới)
+- 16/10/2026: quyền chỉ xem tài khoản quảng cáo; 18/10/2026: chia ngân sách Shopee ngày sale; 26/10/2026: tăng ngân sách Facebook (cả 3 bài viết lại 27/12 và 28/12/2026)
+- 28/12/2026: quảng cáo Facebook dịp Tết (sau Tết 2027 sửa tiêu đề, bảng ngày hoặc gỡ khỏi khối bài mới)
 
 Tiêu chí mỗi bài: người từng dùng AI đọc xong làm được ngay; có số ví dụ tự tính lại được; việc phải làm gắn với thứ shop đã có sẵn (sổ đơn, hộp thư, báo cáo), không bắt lập sổ mới; tên nút, tên cột theo giao diện tiếng Việt hiện tại.
 

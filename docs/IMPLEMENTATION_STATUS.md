@@ -1,6 +1,6 @@
 # Trạng thái triển khai
 
-Cập nhật: 28/12/2026 (câu chữ theo hướng tích cực, màu nút theo nền tảng, dò lại toàn web, đã xuất bản, xem `CHANGELOG.md`). Đợt 16/10 (nhánh `claude/xac-nhan-lead-va-noi-dung-2026-10-16`) Nam giao toàn quyền, Claude tự kiểm thử và xuất bản. PR số 3 đã gộp ngày 13/10/2026.
+Cập nhật: 28/12/2026, lượt 5 (Checklist, bản in PDF, trang cảm ơn, đã xuất bản, xem `CHANGELOG.md`). Đợt 16/10 (nhánh `claude/xac-nhan-lead-va-noi-dung-2026-10-16`) Nam giao toàn quyền, Claude tự kiểm thử và xuất bản. PR số 3 đã gộp ngày 13/10/2026.
 
 Ý nghĩa trạng thái: Đã kiểm tra (đã đọc mã, đối chiếu), Đã sửa (đã đổi mã), Đã kiểm thử (đã chạy thử và đạt), Chờ xác nhận (chờ Nam quyết), Chờ quyền truy cập (cần tài khoản Nam), Chưa triển khai.
 
@@ -15,7 +15,9 @@ Cập nhật: 28/12/2026 (câu chữ theo hướng tích cực, màu nút theo n
 | Nút Facebook, Shopee, Zalo theo màu nền tảng; nút phụ nổi hơn | Đã kiểm thử, đã xuất bản | Tương phản chữ từ 4,8 trở lên |
 | Đồng bộ "15 ngày làm việc", "đối soát chi phí", "khoảng 20 phút"; canh nút, chống tách dòng | Đã kiểm thử, đã xuất bản | |
 | Ảnh chia sẻ trang chủ, Shopee, Checklist (`og-image.jpg`, `og-shopee-ads.jpg`, `og-checklist.jpg`) | Đã xuất bản | Facebook, Zalo có thể còn hiện ảnh cũ một thời gian sau khi đăng |
-| Form gửi lead thật sau đợt này | Chưa kiểm thử | Không đổi form. Nên gửi thử 1 lead trước khi chạy quảng cáo |
+| Form gửi lead thật, nút chép dán sang AI | Đã kiểm thử trên web thật | Nam thử ngày 28/12/2026, đều chạy |
+| Bản in PDF chữ đậm, có Zalo và số trang; trang cảm ơn mời nhắn Zalo trước | Đã kiểm thử, đã xuất bản | Lượt 5. Safari không hiện chân trang in, vẫn có mã QR ở cuối |
+| Apps Script 2.7 (link Google Sheet, nhãn rõ nghĩa, nhắc khách chờ, email khớp web) | Chờ triển khai | Đã kiểm thử bằng Node, Nam triển khai trong tài khoản Google |
 
 ## Đợt 27/12/2026: làm lại nội dung web
 
@@ -26,7 +28,7 @@ Cập nhật: 28/12/2026 (câu chữ theo hướng tích cực, màu nút theo n
 | Pixel theo tình huống, câu tài khoản agency | Đã kiểm thử, xuất bản cùng đợt | |
 | Viết lại 3 bài cũ, thêm bài Tết | Đã kiểm thử, xuất bản cùng đợt | Sau Tết 2027 cần sửa hoặc gỡ bài Tết khỏi khối bài mới |
 | Lịch vận chuyển Tết 2027 trong bài Tết | Chờ thông tin | Đang ước lượng theo lịch GHN Tết 2026, có ghi rõ trong bài |
-| Bài "Từ tin nhắn đến đơn hàng" (tên mới 28/12) | Chờ xác nhận | Bản nháp ngoài repo, dự kiến 13/01/2027 |
+| Bài "Từ tin nhắn đến đơn hàng" (tên mới 28/12) | Chờ xác nhận | Bản nháp ngoài repo, dự kiến 08/01/2027 |
 | Ảnh chia sẻ của Checklist (`og-checklist.jpg`) | Đã xuất bản 28/12/2026 | Chữ mới "khi chạy quảng cáo" |
 | Đo lượt bấm nút chép | Chưa triển khai | Cần thêm trình kích hoạt trong GTM |
 
