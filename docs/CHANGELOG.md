@@ -2,7 +2,18 @@
 
 Ghi mới nhất ở trên cùng. Mỗi lần sửa web thêm một mục gồm: ngày, file đã sửa, nội dung trước và sau (tóm tắt), lý do, kết quả kiểm thử, trạng thái và việc còn lại. Chỉ ghi "đã xong" khi đã kiểm thử. Thư mục `docs` không xuất bản lên web (khai báo trong `_config.yml`), nhưng vẫn đọc được trên GitHub vì repo công khai. Trước ngày 13/10/2026 file này nằm ở `_ghi_chu/LICH_SU.md`.
 
-Phiên bản CSS và JS hiện tại: `site.css?v=15`, `site.js?v=15` (biến `asset_v` trong `_config.yml` dùng cho mục Kiến thức).
+Phiên bản CSS và JS hiện tại: `site.css?v=16`, `site.js?v=16` (biến `asset_v` trong `_config.yml` dùng cho mục Kiến thức).
+
+## 2026-12-29 (lượt 13): Mục "Kiến thức" đổi tên thành "Kiến thức quảng cáo"
+
+Nam đồng ý sửa và đăng trong chat 29/12/2026. Bản trước: `e674fb6`. (Lượt 12 chỉ thay ảnh fanpage, web không đổi.)
+
+- Menu, chân trang, khối bài viết trên trang chủ: "Kiến thức" thành "Kiến thức quảng cáo". Dòng mô tả trong menu Dịch vụ thành "Bài viết, ví dụ và cách làm cho chủ shop".
+- `index.html`: thêm mục Kiến thức quảng cáo vào thanh menu trên cùng.
+- `kien-thuc/index.html`: dòng nhỏ trên tiêu đề thành "Blog HÀ NAM AGENCY".
+- `assets/site.css`: từ 900 đến 1079px ẩn phần đuôi trong `.nav-dai` (còn "Kiến thức", "Checklist") để menu nằm một dòng; từ 900 đến 959px thu khoảng cách menu (trang Facebook trước đó xuống 2 dòng); đầu trang gọn hơn áp tới 399px, trước là 379px (nút menu mục Kiến thức sát mép phải). `?v=16`, `asset_v: 16`.
+- Giữ nguyên: địa chỉ `/kien-thuc/`, dòng đường dẫn đầu bài "Trang chủ › Kiến thức › ..." (tên dài xuống 2 dòng ở 360px), mã `data-menu="kien_thuc"`, giá, form, đo lường.
+- Kiểm thử trên máy: `jekyll build --safe` không lỗi; 9 trang ở 14 cỡ màn hình 360 đến 1280px không tràn, menu một dòng; link nội bộ không hỏng.
 
 ## 2026-12-29 (lượt 11): Viết lại bài dịp Tết, ghi đủ tên HÀ NAM AGENCY
 

@@ -118,13 +118,16 @@ p { margin: 0; }
 @media (max-width: 519px) { body:has(.mobile-bar) .site-header .btn { display: none; } }
 @media (max-width: 519px) { .site-header .wrap { gap: 10px; } .site-header .btn-sm { padding: 0 12px; } .hide-xs { display: none; } }
 @media (max-width: 419px) { .site-header .wrap { gap: 8px; } .site-header .btn-sm { padding: 0 10px; font-size: 0.85rem; } }
-@media (max-width: 379px) { .site-header .wrap { gap: 6px; } .site-header .btn-sm { padding: 0 8px; font-size: 0.8rem; } .brand { gap: 6px; } .brand-name { font-size: 1rem; } .brand-mark { width: 34px; height: 34px; } }
+@media (max-width: 399px) { .site-header .wrap { gap: 6px; } .site-header .btn-sm { padding: 0 8px; font-size: 0.8rem; } .brand { gap: 6px; } .brand-name { font-size: 1rem; } .brand-mark { width: 34px; height: 34px; } }
 @media (max-width: 359px) { .site-header .btn { display: none; } }
 .brand-name small { display: block; font-family: var(--f-body); font-weight: 500; font-size: 0.72rem; color: var(--muted); letter-spacing: 0.02em; }
 .nav { display: none; gap: 20px; }
 .nav a { color: var(--ink); text-decoration: none; font-weight: 500; font-size: 0.95rem; }
 .nav a:hover { color: var(--brand); }
 @media (min-width: 900px) { .nav { display: flex; align-items: center; } }
+/* Màn hình vừa: ẩn phần đuôi của tên dài để thanh menu nằm một dòng */
+@media (min-width: 900px) and (max-width: 1079px) { .nav-dai { display: none; } }
+@media (min-width: 900px) and (max-width: 959px) { .nav { gap: 12px; } .nav > a, .nav .nav-drop-btn { font-size: 0.9rem; } }
 
 /* Menu Nền tảng xổ xuống */
 .nav-drop { position: relative; }
