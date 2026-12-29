@@ -36,7 +36,7 @@ Chỉ nhìn lượt bấm thì mẫu A có vẻ tốt hơn. Có thêm dòng đơ
 
 **Đã có Pixel.** Mã đang dùng đã ghi nhận khách của shop trong thời gian qua, nên giữ lại là có lợi nhất. Shop vẫn là chủ, bên chạy quảng cáo được cấp quyền để dùng. Khi đổi bên chạy, bạn chỉ cần gỡ quyền của bên cũ và cấp cho bên mới.
 
-**Chưa có Pixel.** Shop không cần tự tìm hiểu phần kỹ thuật. HÀ NAM tạo mã trong tài khoản của agency khi bắt đầu chạy, gắn lên web, kiểm đơn thử và cấp quyền để shop xem số liệu cùng. Khi ngừng hợp tác, việc bàn giao làm theo thỏa thuận trong hợp đồng.
+**Chưa có Pixel.** Shop không cần tự tìm hiểu phần kỹ thuật. HÀ NAM AGENCY tạo mã trong tài khoản của agency khi bắt đầu chạy, gắn lên web, kiểm đơn thử và cấp quyền để shop xem số liệu cùng. Khi ngừng hợp tác, việc bàn giao làm theo thỏa thuận trong hợp đồng.
 
 Với bên chạy quảng cáo nào cũng vậy, bạn nên hỏi 2 câu và ghi câu trả lời vào hợp đồng: mã này nằm ở tài khoản của ai, và khi ngừng hợp tác thì bàn giao thế nào.
 

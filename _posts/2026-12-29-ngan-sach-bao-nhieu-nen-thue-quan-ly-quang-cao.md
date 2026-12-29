@@ -62,7 +62,7 @@ Kho và người đóng gói lo được thêm 50 đơn thì hướng này hợp
 
 1. Phí đã gồm tiền quảng cáo chưa, đã gồm thuế chưa.
 2. Phí gồm bao nhiêu mẫu ảnh, bao nhiêu kịch bản video mỗi tháng.
-3. Ngân sách tăng qua mốc nào thì phí đổi cách tính. Ví dụ ở HÀ NAM, ngân sách 30 triệu phí 3 triệu, ngân sách 31 triệu phí 3,72 triệu.
+3. Ngân sách tăng qua mốc nào thì phí đổi cách tính. Ví dụ ở HÀ NAM AGENCY, ngân sách 30 triệu phí 3 triệu, ngân sách 31 triệu phí 3,72 triệu.
 4. Muốn ngừng thì báo trước bao lâu, tiền quảng cáo chưa dùng được trả lại thế nào.
 
 Phí và phần việc của từng gói ghi đủ ở [bảng giá quảng cáo Facebook](/facebook-ads.html), kèm ô tính thử phí theo ngân sách của bạn.

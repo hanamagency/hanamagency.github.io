@@ -62,7 +62,7 @@ Câu trả lời rõ trông như thế này: "Shop được cấp quyền chỉ 
 
 Số đã chi lấy từ Trình quản lý quảng cáo, chọn đúng khoảng ngày hợp tác. Có quyền chỉ xem thì shop tự mở và kiểm được con số này.
 
-Ở HÀ NAM, phần tiền chưa dùng được hoàn trả sau khi hoàn tất đối soát, Pixel do HÀ NAM tạo thì bàn giao theo thỏa thuận trong hợp đồng.
+Ở HÀ NAM AGENCY, phần tiền chưa dùng được hoàn trả sau khi hoàn tất đối soát, Pixel do agency tạo thì bàn giao theo thỏa thuận trong hợp đồng.
 
 ## Ngày ngừng hợp tác nên làm 4 việc
 

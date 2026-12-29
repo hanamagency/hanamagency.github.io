@@ -96,7 +96,7 @@ Mất khoảng 10 phút, làm khi mọi thứ đang bình thường:
 - Lưu một thư mục gồm ảnh bao bì, giấy công bố nếu có, và nội dung các quảng cáo đang chạy.
 - Mỗi tháng mở Trang chủ hỗ trợ doanh nghiệp một lần, xem có thông báo nào chưa xử lý.
 
-Với quảng cáo chạy trên tài khoản của HÀ NAM AGENCY, HÀ NAM kiểm tra và gửi yêu cầu qua các kênh hỗ trợ Meta phù hợp. Thời gian xử lý và quyết định cuối cùng thuộc về Meta. Phạm vi công việc có ở trang [quảng cáo Facebook](/facebook-ads.html).
+Với quảng cáo chạy trên tài khoản của HÀ NAM AGENCY, agency kiểm tra và gửi yêu cầu qua các kênh hỗ trợ Meta phù hợp. Thời gian xử lý và quyết định cuối cùng thuộc về Meta. Phạm vi công việc có ở trang [quảng cáo Facebook](/facebook-ads.html).
 
 ## Việc làm được ngay hôm nay
 

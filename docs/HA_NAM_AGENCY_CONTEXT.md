@@ -32,6 +32,7 @@ Tài liệu cho mọi phiên Claude và người làm web sau này. Repo công k
 | Quy trình | Đề xuất, xem trước, chỉ gộp vào `main` khi Nam trả lời "duyệt" | 09/2026 |
 | Email | Chỉ dùng hanamagency@gmail.com trên web | 29/09/2026 |
 | Câu chữ | "Trao đổi" thay "nói chuyện"; "trường hợp" thay "chuyện" | 13/10/2026 |
+| Tên thương hiệu | Luôn ghi đủ "HÀ NAM AGENCY", không viết "HÀ NAM" đứng một mình. Nhắc lại trong cùng câu thì viết "agency". Giữ nguyên tên pháp lý "HỘ KINH DOANH HÀ NAM" | 29/12/2026 |
 | Người sáng lập | Dòng nhỏ "Người trực tiếp đồng hành cùng bạn", tiêu đề "Lê Nam, người sáng lập HÀ NAM AGENCY". Tác giả bài viết: Lê Nam. Câu văn gọi ngắn là "Nam" | 13/10/2026 |
 | BM Meta | Tài khoản doanh nghiệp của HÀ NAM AGENCY đã được Meta xác minh (Nam xác nhận) | 13/10/2026 |
 | Tài khoản quảng cáo | Thường chạy trên tài khoản agency; khách muốn thì chạy trên tài khoản đứng tên khách | 13/10/2026 |
@@ -52,7 +53,7 @@ Tài liệu cho mọi phiên Claude và người làm web sau này. Repo công k
 | Số điện thoại | Giữ cả 2 số: 0986 219 360 (Zalo, điện thoại, đang là số chính) và 0356 256 128 (điện thoại). Nam sẽ chuyển dần sang số 0356 256 128 đặt tên HÀ NAM AGENCY | 13/10/2026 |
 | Đầu trang | Trang nào cũng có đủ mục điều hướng, không thu gọn còn mỗi nút Dịch vụ (trừ trang cảm ơn và 404 giữ tối giản) | 13/10/2026 |
 | Pixel | Theo tình huống. Shop đã có Pixel: shop giữ, cấp quyền cho HÀ NAM AGENCY. Shop chưa có: HÀ NAM AGENCY tạo mới trong tài khoản agency và cấp quyền để shop theo dõi cùng, lúc ngừng hợp tác bàn giao dữ liệu theo thỏa thuận trong hợp đồng | 28/12/2026 |
-| Tài khoản agency | Khi phát sinh sự cố, HÀ NAM kiểm tra và gửi yêu cầu qua các kênh hỗ trợ Meta phù hợp; thời gian xử lý và quyết định cuối cùng thuộc về Meta. Không viết "kênh hỗ trợ riêng", "xử lý nhanh hơn" | 28/12/2026 |
+| Tài khoản agency | Khi phát sinh sự cố, HÀ NAM AGENCY kiểm tra và gửi yêu cầu qua các kênh hỗ trợ Meta phù hợp; thời gian xử lý và quyết định cuối cùng thuộc về Meta. Không viết "kênh hỗ trợ riêng", "xử lý nhanh hơn" | 28/12/2026 |
 | Chuyển trước ngân sách quảng cáo | Theo đợt 10 ngày hoặc theo tháng; phần chưa dùng hoàn trả sau khi hoàn tất đối soát | 28/12/2026 |
 | Checklist 30 mục | Viết lại cả 60 mục (Facebook, Shopee): mỗi mục mở máy ra kiểm được, có số ví dụ và cách sửa khi chưa đạt. Nam yêu cầu thực tế, không lý thuyết suông | 27/12/2026 |
 | Tác giả bài viết | "Lê Nam, HÀ NAM AGENCY". Không ghi "admin" vì người đọc cần biết ai viết. Mục giới thiệu ở trang dịch vụ vẫn ghi "người sáng lập" | 27/12/2026 |
