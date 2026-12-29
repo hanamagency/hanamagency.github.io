@@ -59,6 +59,7 @@ Cách trả lời Nam: tiếng Việt, không dùng ký tự markdown (dấu sao
 
 - Biến màu ở đầu `assets/site.css`, có chế độ tối. `[hidden] { display: none !important; }` áp toàn web: muốn phần tử có `hidden` vẫn hiện ở một cỡ màn hình thì dùng `!important` trong media query.
 - Màu nút theo nền tảng (Nam chốt 28/12/2026): nút dẫn tới nội dung Facebook dùng `btn-fb` (#0866FF), Shopee dùng `btn-shopee` (#D73211), Zalo dùng `btn-zalo`. Nút phụ `btn-ghost` lấy màu chữ và viền theo `body[data-platform]` qua biến `--nut-phu`; trang chung dùng xanh cổ vịt. Mỗi khung chỉ một nút nổi nhất. Chữ trên nút giữ tương phản từ 4,5 trở lên ở cả chế độ sáng và tối.
+- Mục blog hiển thị là "Kiến thức quảng cáo" (Nam chốt 29/12/2026), địa chỉ giữ `/kien-thuc/`, dòng đường dẫn đầu bài giữ "Kiến thức" cho gọn. Tên dài trên thanh menu bọc phần đuôi trong `<span class="nav-dai">` để tự ẩn ở 900 đến 1079px.
 - Menu "Dịch vụ" (`.nav-drop`, mỗi mục có `data-menu`) chép tay ở 5 trang .html và ở `_includes/dau-trang.html`. Sửa menu thì sửa đủ 6 chỗ.
 - Câu hướng dẫn phải gọi đúng tên nút trong ngoặc kép và nói nút nằm ở đâu, ví dụ: Bấm nút “Chép danh sách việc cần làm” ngay dưới dòng này. Không viết "bấm nút dưới đây", "nút bên dưới" mà thiếu tên nút. Đổi chữ trên nút thì sửa luôn câu nhắc tới nút đó. Nhiều thao tác thì chia bước, nút đặt ngay trong bước của nó (Nam chốt 28/12/2026).
 - Checklist và bài viết ghi việc làm được ngay, tránh tên tính năng, giới hạn số lượng hay thế hệ mạng dễ đổi theo nền tảng; cần nhắc thì viết theo mục đích để câu vẫn đúng khi nền tảng đổi.
