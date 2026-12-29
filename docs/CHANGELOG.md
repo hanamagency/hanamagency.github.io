@@ -4,6 +4,16 @@ Ghi mới nhất ở trên cùng. Mỗi lần sửa web thêm một mục gồm:
 
 Phiên bản CSS và JS hiện tại: `site.css?v=16`, `site.js?v=16` (biến `asset_v` trong `_config.yml` dùng cho mục Kiến thức).
 
+## 2026-12-29 (lượt 14): Viết lại bài "bao nhiêu tin nhắn ra một đơn"
+
+Nam duyệt đăng trong chat 29/12/2026. Bản trước: `5944fd6`.
+
+- `_posts/2026-12-29-quang-cao-tin-nhan-bao-nhieu-thanh-don.md`: viết lại toàn bài, đổi tiêu đề, giữ nguyên địa chỉ. Thêm tỷ lệ chốt hòa vốn, chi phí mỗi đơn giao thành công, cách tính theo ngày khách nhắn, bảng theo dõi 4 cột, hỏi đáp. Câu hỏi gợi sẵn của hai mẫu cùng một ý hỏi. Khung mời đứng trước Nguồn tham khảo.
+- Điều kiện tối ưu theo lượt mua sửa theo Trung tâm trợ giúp Meta (xem 29/12/2026): chung là 10 sự kiện trong 30 ngày, Việt Nam và Thái Lan chưa cần gửi sự kiện với quảng cáo tới Messenger. Trang giới thiệu của Meta còn ghi 5.
+- `assets/kien-thuc/`: làm lại hình và ảnh chia sẻ của bài, thêm hình 4 ô `-4-o.webp`.
+- Giữ nguyên: giá, form, đo lường, `site.css` và `site.js` (`?v=16`).
+- Kiểm thử trên máy: `jekyll build --safe` không lỗi; bài ở 360, 768, 1280px không tràn; phép tính khớp; link nội bộ không hỏng; soát từ không dùng đạt. Chưa xem chế độ tối, bản in.
+
 ## 2026-12-29 (lượt 13): Mục "Kiến thức" đổi tên thành "Kiến thức quảng cáo"
 
 Nam đồng ý sửa và đăng trong chat 29/12/2026. Bản trước: `e674fb6`. (Lượt 12 chỉ thay ảnh fanpage, web không đổi.)

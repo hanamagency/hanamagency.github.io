@@ -6,6 +6,12 @@ Cập nhật: 29/12/2026, lượt 10 (17 bài Kiến thức về quảng cáo Fa
 
 "Đã kiểm thử" ở đây là kiểm trên máy chủ thử trước khi gộp. Các hạng mục trong bảng "Trên web" đã lên web thật cùng PR số 3.
 
+## Đợt 29/12/2026, lượt 14: viết lại bài "bao nhiêu tin nhắn ra một đơn"
+
+| Hạng mục | Trạng thái | Ghi chú |
+|---|---|---|
+| Bài viết lại, 2 hình minh họa, ảnh chia sẻ | Đã kiểm thử, đã xuất bản | Nam duyệt trong chat 29/12/2026. Địa chỉ bài giữ nguyên |
+
 ## Đợt 29/12/2026, lượt 10: 17 bài Kiến thức về quảng cáo Facebook
 
 | Hạng mục | Trạng thái | Ghi chú |
