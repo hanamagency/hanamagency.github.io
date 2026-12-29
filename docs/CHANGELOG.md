@@ -4,6 +4,17 @@ Ghi mới nhất ở trên cùng. Mỗi lần sửa web thêm một mục gồm:
 
 Phiên bản CSS và JS hiện tại: `site.css?v=15`, `site.js?v=15` (biến `asset_v` trong `_config.yml` dùng cho mục Kiến thức).
 
+## 2026-12-29 (lượt 11): Viết lại bài dịp Tết, ghi đủ tên HÀ NAM AGENCY
+
+Nam duyệt đăng cả hai phần trong chat 29/12/2026. Bản trước: `7e6122b`.
+
+- `_posts/2026-12-28-quang-cao-facebook-dip-tet.md`: viết lại toàn bài, giữ nguyên địa chỉ. Thêm việc nên xong trước 04/01, mức chi theo đơn chốt và đơn giao thành công, bán theo bộ, tiền nhập hàng, chia 2 nhóm giao nhanh và tỉnh xa, bảng 3 ngày xem một lần, hỏi đáp. 2 hình và ảnh chia sẻ mới trong `assets/kien-thuc/`.
+- `_layouts/bai-viet.html`: thêm `cta_truoc_nguon: true` ở đầu bài để khung mời kiểm tra tài khoản đứng trước Nguồn tham khảo (đang dùng cho bài dịp Tết). Tên HÀ NAM AGENCY ở dòng tác giả có link về trang chủ.
+- `facebook-ads.html`, `shopee-ads.html`, `index.html`, 4 bài Kiến thức, `site.webmanifest`: đổi "HÀ NAM" đứng một mình thành "HÀ NAM AGENCY"; câu nhắc hai lần thì chỗ sau viết "agency". Tên pháp lý "HỘ KINH DOANH HÀ NAM" giữ nguyên.
+- Giữ nguyên: giá, form, đo lường, đường dẫn, `site.css` và `site.js` (`?v=15`).
+- Lịch vận chuyển trong bài dịp Tết quy đổi từ lịch GHN 2026. Có lịch 2027 thì thay bảng ngày và hình.
+- Kiểm thử trên máy: `jekyll build --safe` không lỗi; 8 trang ở 360, 390, 768, 1280px không tràn; quét chữ hiển thị 30 trang chỉ còn "HÀ NAM" trong tên pháp lý; phép tính trong bài tính lại khớp; link nội bộ không hỏng; soát từ cấm đạt.
+
 ## 2026-12-29 (lượt 10): 17 bài Kiến thức về quảng cáo Facebook, hình minh họa, bài liên quan
 
 Nam giao viết và đồng ý đăng luôn trong chat tối 28/12/2026. Bản trước: `a0008a8`.
